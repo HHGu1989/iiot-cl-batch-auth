@@ -1,0 +1,18 @@
+theory controlled_traceability
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma controlled_traceability:
+  "All ra eg pid rid #i.
+     TraceResult(ra,eg,pid,rid) @ i
+     ==> ((Ex trace_key d c t ep sig ta #j #k.
+           TraceAuthorized(ra,trace_key,eg,pid) @ i
+           & CredentialReady(d,rid,pid) @ j
+           & AuthAccepted(eg,pid,c,t,ep,sig,ta) @ k
+           & j < k & k < i)
+          & (All rid2 #l.
+             TraceResult(ra,eg,pid,rid2) @ l
+             ==> rid2 = rid))"
+
+end

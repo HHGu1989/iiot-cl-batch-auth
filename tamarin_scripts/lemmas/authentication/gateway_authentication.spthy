@@ -1,0 +1,13 @@
+theory gateway_authentication
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma gateway_authentication:
+  "All d e pid sid_value session_key b tr #i.
+     KeyConfirmed(d,e,pid,sid_value,session_key,b,tr) @ i
+     ==> (Ex #j.
+          EGResponseSent(e,pid,sid_value,session_key,b,tr) @ j
+          & j < i)"
+
+end

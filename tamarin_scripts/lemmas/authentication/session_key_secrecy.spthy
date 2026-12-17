@@ -1,0 +1,11 @@
+theory session_key_secrecy
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma session_key_secrecy:
+  "All e pid sid_value session_key #i.
+     EGKeyEstablished(e,pid,sid_value,session_key) @ i
+     ==> not (Ex #j. K(session_key) @ j)"
+
+end

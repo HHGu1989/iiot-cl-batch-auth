@@ -1,0 +1,44 @@
+theory device_anonymity
+begin
+
+builtins: hashing, symmetric-encryption
+
+functions: h1/2, h5/1, epk/1,
+           cdh/2 [private], clsign/2 [private]
+
+rule InitPrivacyEG:
+  [ Fr(~esk), Fr(~pe), Fr(~re), Fr(~pide) ]
+  --[ PrivacyEGReady($E) ]->
+  [ !PrivacyEG($E,~esk,epk(~pe),epk(~re),~pide),
+    Out(<'eg',~pide,epk(~pe),epk(~re),epk(~esk)>) ]
+
+rule AnonymityChallenge:
+  let PID = diff(~pid0,~pid1)
+      P   = epk(diff(~x0,~x1))
+      R   = epk(diff(~r0,~r1))
+      TI  = diff(~ti0,~ti1)
+      DT  = diff(~dt0,~dt1)
+      YE  = epk(ESK)
+      T   = epk(~a)
+      E   = epk(~e)
+      C   = senc(<PID,P,R,TI,DT>,h1(cdh(E,YE),~ta))
+      M   = <PID,PIDe,P,R,PEG,REG,T,E,C,~ta>
+      Nu  = h5(M)
+      Sig = clsign(<M,Nu>,PID)
+  in
+  [ !PrivacyEG(EG,ESK,PEG,REG,PIDe),
+    Fr(~pid0), Fr(~pid1), Fr(~x0), Fr(~x1),
+    Fr(~r0), Fr(~r1), Fr(~ti0), Fr(~ti1),
+    Fr(~dt0), Fr(~dt1), Fr(~a), Fr(~e), Fr(~ta) ]
+  --[ AnonymityRun() ]->
+  [ Out(<'auth',C,T,E,Sig,~ta>) ]
+
+lemma anonymity_executability [left]:
+  exists-trace
+  "Ex #i. AnonymityRun() @ i"
+
+lemma anonymity_executability [right]:
+  exists-trace
+  "Ex #i. AnonymityRun() @ i"
+
+end

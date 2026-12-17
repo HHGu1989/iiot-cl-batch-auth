@@ -1,0 +1,12 @@
+theory response_no_replay
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma response_no_replay:
+  "All d e1 e2 pid1 pid2 sid_value k1 k2 b1 b2 tr1 tr2 #i #j.
+     KeyConfirmed(d,e1,pid1,sid_value,k1,b1,tr1) @ i &
+     KeyConfirmed(d,e2,pid2,sid_value,k2,b2,tr2) @ j
+     ==> #i = #j"
+
+end

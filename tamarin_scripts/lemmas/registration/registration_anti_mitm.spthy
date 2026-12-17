@@ -1,0 +1,15 @@
+theory registration_anti_mitm
+begin
+
+#include "../../models/registration_rules.spthyinc"
+
+lemma registration_anti_mitm:
+  "All d rid pid p r dpart ti dt #i.
+     CredentialAccepted(d,rid,pid,p,r,dpart,ti,dt) @ i
+     ==> (Ex n tau #j #k #l.
+          RegSent(d,rid,p,n,tau) @ j
+          & RegAccepted(d,rid,p,n,tau) @ k
+          & CredentialIssued(d,rid,pid,p,r,dpart,ti,dt) @ l
+          & j < k & k < l & l < i)"
+
+end

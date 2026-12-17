@@ -1,0 +1,18 @@
+# macOS & editor artifacts
+.DS_Store
+*.swp
+*~
+
+# Compiled benchmark & demo binaries
+benchmark/bench_device_all
+benchmark/bench_gateway_all
+benchmark/bench_r2_experiments
+demo/demo_gateway
+demo/demo_device
+*.o
+
+# Build / plotting temporary artifacts
+benchmark/_fig_build/
+benchmark/figs/
+__pycache__/
+*.pyc

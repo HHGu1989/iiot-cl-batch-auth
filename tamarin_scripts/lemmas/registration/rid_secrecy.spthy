@@ -1,0 +1,11 @@
+theory rid_secrecy
+begin
+
+#include "../../models/registration_rules.spthyinc"
+
+lemma rid_secrecy:
+  "All d rid boot #i.
+     Provisioned(d,rid,boot) @ i
+     ==> not (Ex #j. K(rid) @ j)"
+
+end

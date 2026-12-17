@@ -1,0 +1,11 @@
+theory protocol_executability
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma protocol_executability:
+  exists-trace
+  "Ex d e pid sid_value session_key #i.
+     ProtocolCompleted(d,e,pid,sid_value,session_key) @ i"
+
+end

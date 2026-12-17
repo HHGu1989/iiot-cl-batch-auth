@@ -1,0 +1,71 @@
+builtins: hashing, symmetric-encryption
+
+functions: h1/2, h2/2, h3/2, h7/2, mask/2, epk/1,
+           cdh/2 [private]
+
+rule Setup:
+  [ Fr(~s), Fr(~t) ]
+  --[ SetupDone() ]->
+  [ !KGC(~s), !KGCPublic(epk(~s)),
+    !RA(~t), !RAPublic(epk(~t)),
+    Out(<epk(~s),epk(~t)>) ]
+
+rule InitDevice:
+  [ Fr(~rid), Fr(~boot) ]
+  --[ Provisioned($D,~rid,~boot) ]->
+  [ !Device($D,~rid,~boot) ]
+
+rule DeviceRegister:
+  let P    = epk(~x)
+      Mask = h1(cdh(P,PR),<~n,~tau>)
+      KReg = h7(K,<'reg',~n,~tau>)
+      Auth = h2(KReg,<RID,P,~n,~tau>)
+  in
+  [ Fr(~x), Fr(~n), Fr(~tau),
+    !Device(D,RID,K), !RAPublic(PR) ]
+  --[ RegSent(D,RID,P,~n,~tau) ]->
+  [ StReg(D,RID,~x,P,~n,~tau),
+    Out(<'reg',P,mask(RID,Mask),~n,Auth,~tau>) ]
+
+rule RAAccept:
+  let Mask = h1(cdh(P,epk(T)),<N,Tau>)
+      KReg = h7(K,<'reg',N,Tau>)
+      Auth = h2(KReg,<RID,P,N,Tau>)
+      PID  = mask(RID,h3(cdh(P,epk(T)),<~ti,~dt>))
+  in
+  [ In(<'reg',P,mask(RID,Mask),N,Auth,Tau>),
+    !Device(D,RID,K), !RA(T), Fr(~ti), Fr(~dt) ]
+  --[ RegAccepted(D,RID,P,N,Tau),
+      RegistrationNonceUsed(D,N) ]->
+  [ IssueRequest(D,RID,PID,P,N,Tau,~ti,~dt) ]
+
+restriction UniqueRegistrationNonce:
+  "All d n #i #j.
+     RegistrationNonceUsed(d,n) @ i &
+     RegistrationNonceUsed(d,n) @ j
+     ==> #i = #j"
+
+rule KGCIssue:
+  let R    = epk(~r)
+      KDF  = h1(cdh(P,epk(S)),<N,Tau>)
+      Cred = <PID,R,~dpart,TI,DT>
+  in
+  [ IssueRequest(D,RID,PID,P,N,Tau,TI,DT),
+    !KGC(S), Fr(~dpart), Fr(~r) ]
+  --[ CredentialIssued(D,RID,PID,P,R,~dpart,TI,DT) ]->
+  [ Out(<'cred',senc(Cred,KDF),h2(KDF,Cred)>) ]
+
+rule DeviceCredentialAccept:
+  let KDF   = h1(cdh(P,PK),<N,Tau>)
+      Plain = sdec(Cipher,KDF)
+      PID   = fst(Plain)
+      R     = fst(snd(Plain))
+      DPart = fst(snd(snd(Plain)))
+      TI    = fst(snd(snd(snd(Plain))))
+      DT    = snd(snd(snd(snd(Plain))))
+  in
+  [ StReg(D,RID,X,P,N,Tau), !KGCPublic(PK),
+    In(<'cred',Cipher,h2(KDF,Plain)>) ]
+  --[ CredentialAccepted(D,RID,PID,P,R,DPart,TI,DT),
+      RegistrationCompleted(D,RID,PID) ]->
+  [ ]

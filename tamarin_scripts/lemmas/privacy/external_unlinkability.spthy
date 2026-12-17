@@ -1,0 +1,58 @@
+theory external_unlinkability
+begin
+
+builtins: hashing, symmetric-encryption
+
+functions: h1/2, h5/1, epk/1,
+           cdh/2 [private], clsign/2 [private]
+
+rule InitPrivacyEG:
+  [ Fr(~esk), Fr(~pe), Fr(~re), Fr(~pide) ]
+  --[ PrivacyEGReady($E) ]->
+  [ !PrivacyEG($E,~esk,epk(~pe),epk(~re),~pide),
+    Out(<'eg',~pide,epk(~pe),epk(~re),epk(~esk)>) ]
+
+rule UnlinkabilityChallenge:
+  let YE   = epk(ESK)
+      PID1 = ~pid0
+      P1   = epk(~x0)
+      R1   = epk(~r0)
+      TI1  = ~ti0
+      DT1  = ~dt0
+      T1   = epk(~a1)
+      E1   = epk(~e1)
+      C1   = senc(<PID1,P1,R1,TI1,DT1>,h1(cdh(E1,YE),~ta1))
+      M1   = <PID1,PIDe,P1,R1,PEG,REG,T1,E1,C1,~ta1>
+      Nu1  = h5(M1)
+      Sig1 = clsign(<M1,Nu1>,PID1)
+
+      PID2 = diff(~pid0,~pid1)
+      P2   = epk(diff(~x0,~x1))
+      R2   = epk(diff(~r0,~r1))
+      TI2  = diff(~ti0,~ti1)
+      DT2  = diff(~dt0,~dt1)
+      T2   = epk(~a2)
+      E2   = epk(~e2)
+      C2   = senc(<PID2,P2,R2,TI2,DT2>,h1(cdh(E2,YE),~ta2))
+      M2   = <PID2,PIDe,P2,R2,PEG,REG,T2,E2,C2,~ta2>
+      Nu2  = h5(M2)
+      Sig2 = clsign(<M2,Nu2>,PID2)
+  in
+  [ !PrivacyEG(EG,ESK,PEG,REG,PIDe),
+    Fr(~pid0), Fr(~pid1), Fr(~x0), Fr(~x1),
+    Fr(~r0), Fr(~r1), Fr(~ti0), Fr(~ti1),
+    Fr(~dt0), Fr(~dt1), Fr(~a1), Fr(~e1), Fr(~a2), Fr(~e2),
+    Fr(~ta1), Fr(~ta2) ]
+  --[ UnlinkabilityRun() ]->
+  [ Out(<'auth',C1,T1,E1,Sig1,~ta1>),
+    Out(<'auth',C2,T2,E2,Sig2,~ta2>) ]
+
+lemma unlinkability_executability [left]:
+  exists-trace
+  "Ex #i. UnlinkabilityRun() @ i"
+
+lemma unlinkability_executability [right]:
+  exists-trace
+  "Ex #i. UnlinkabilityRun() @ i"
+
+end

@@ -1,0 +1,14 @@
+theory pfs_post_compromise_executability
+begin
+
+#include "../../models/pfs_rules.spthyinc"
+
+lemma pfs_post_compromise_executability:
+  exists-trace
+  "Ex d e sid_value session_key #i #j #k.
+     PFSSecret(d,e,sid_value,session_key) @ i
+     & DeviceStaticRevealed(d) @ j
+     & EGStaticRevealed(e) @ k
+     & i < j & i < k"
+
+end

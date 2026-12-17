@@ -1,0 +1,11 @@
+theory registration_executability
+begin
+
+#include "../../models/registration_rules.spthyinc"
+
+lemma registration_executability:
+  exists-trace
+  "Ex d rid pid #i.
+     RegistrationCompleted(d,rid,pid) @ i"
+
+end

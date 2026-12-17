@@ -1,0 +1,11 @@
+theory registration_request_authenticity
+begin
+
+#include "../../models/registration_rules.spthyinc"
+
+lemma registration_request_authenticity:
+  "All d rid p n tau #i.
+     RegAccepted(d,rid,p,n,tau) @ i
+     ==> (Ex #j. RegSent(d,rid,p,n,tau) @ j & j < i)"
+
+end

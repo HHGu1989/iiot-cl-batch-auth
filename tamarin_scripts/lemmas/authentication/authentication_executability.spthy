@@ -1,0 +1,11 @@
+theory authentication_executability
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma authentication_executability:
+  exists-trace
+  "Ex eg pid c t ep sig ta #i.
+     AuthAccepted(eg,pid,c,t,ep,sig,ta) @ i"
+
+end

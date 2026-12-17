@@ -1,0 +1,12 @@
+theory authentication_no_replay
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma authentication_no_replay:
+  "All eg pid1 pid2 c1 c2 t ep sig1 sig2 ta #i #j.
+     AuthAccepted(eg,pid1,c1,t,ep,sig1,ta) @ i &
+     AuthAccepted(eg,pid2,c2,t,ep,sig2,ta) @ j
+     ==> #i = #j"
+
+end

@@ -1,0 +1,3342 @@
+curve,scheme_strategy,rho,trial,g,e2e_goodput_rps
+secp160r1,Ours (Ind.),0.00,0,1,2110.992
+secp160r1,Ours (MSM, Split),0.00,0,128,3794.504
+secp160r1,Ours (MSM, Adapt.),0.00,0,128,3794.279
+secp160r1,Ours (Ind.),0.00,1,1,2106.198
+secp160r1,Ours (MSM, Split),0.00,1,128,3769.806
+secp160r1,Ours (MSM, Adapt.),0.00,1,128,3763.267
+secp160r1,Ours (Ind.),0.00,2,1,2112.525
+secp160r1,Ours (MSM, Split),0.00,2,128,3790.795
+secp160r1,Ours (MSM, Adapt.),0.00,2,128,3781.947
+secp160r1,Ours (Ind.),0.00,3,1,2112.525
+secp160r1,Ours (MSM, Split),0.00,3,128,3808.050
+secp160r1,Ours (MSM, Adapt.),0.00,3,128,3793.042
+secp160r1,Ours (Ind.),0.00,4,1,2121.172
+secp160r1,Ours (MSM, Split),0.00,4,128,3784.855
+secp160r1,Ours (MSM, Adapt.),0.00,4,128,3777.037
+secp160r1,Ours (Ind.),0.00,5,1,2102.911
+secp160r1,Ours (MSM, Split),0.00,5,128,3781.835
+secp160r1,Ours (MSM, Adapt.),0.00,5,128,3780.272
+secp160r1,Ours (Ind.),0.00,6,1,2104.398
+secp160r1,Ours (MSM, Split),0.00,6,128,3776.257
+secp160r1,Ours (MSM, Adapt.),0.00,6,128,3784.743
+secp160r1,Ours (Ind.),0.00,7,1,2109.600
+secp160r1,Ours (MSM, Split),0.00,7,128,3767.698
+secp160r1,Ours (MSM, Adapt.),0.00,7,128,3788.664
+secp160r1,Ours (Ind.),0.00,8,1,2099.221
+secp160r1,Ours (MSM, Split),0.00,8,128,3751.575
+secp160r1,Ours (MSM, Adapt.),0.00,8,128,3782.282
+secp160r1,Ours (Ind.),0.00,9,1,2107.204
+secp160r1,Ours (MSM, Split),0.00,9,128,3776.257
+secp160r1,Ours (MSM, Adapt.),0.00,9,128,3774.809
+secp160r1,Ours (Ind.),0.00,10,1,2097.914
+secp160r1,Ours (MSM, Split),0.00,10,128,3780.048
+secp160r1,Ours (MSM, Adapt.),0.00,10,128,3772.918
+secp160r1,Ours (Ind.),0.00,11,1,2100.771
+secp160r1,Ours (MSM, Split),0.00,11,128,3806.805
+secp160r1,Ours (MSM, Adapt.),0.00,11,128,3808.050
+secp160r1,Ours (Ind.),0.00,12,1,2122.614
+secp160r1,Ours (MSM, Split),0.00,12,128,3793.492
+secp160r1,Ours (MSM, Adapt.),0.00,12,128,3791.357
+secp160r1,Ours (Ind.),0.00,13,1,2139.967
+secp160r1,Ours (MSM, Split),0.00,13,128,3823.292
+secp160r1,Ours (MSM, Adapt.),0.00,13,128,3808.504
+secp160r1,Ours (Ind.),0.00,14,1,2103.568
+secp160r1,Ours (MSM, Split),0.00,14,128,3800.588
+secp160r1,Ours (MSM, Adapt.),0.00,14,128,3801.604
+secp160r1,Ours (Ind.),0.00,15,1,2098.464
+secp160r1,Ours (MSM, Split),0.00,15,128,3799.460
+secp160r1,Ours (MSM, Adapt.),0.00,15,128,3783.960
+secp160r1,Ours (Ind.),0.00,16,1,2102.393
+secp160r1,Ours (MSM, Split),0.00,16,128,3776.591
+secp160r1,Ours (MSM, Adapt.),0.00,16,128,3765.038
+secp160r1,Ours (Ind.),0.00,17,1,2126.846
+secp160r1,Ours (MSM, Split),0.00,17,128,3817.591
+secp160r1,Ours (MSM, Adapt.),0.00,17,128,3819.413
+secp160r1,Ours (Ind.),0.00,18,1,2117.382
+secp160r1,Ours (MSM, Split),0.00,18,128,3812.247
+secp160r1,Ours (MSM, Adapt.),0.00,18,128,3777.260
+secp160r1,Ours (Ind.),0.00,19,1,2111.062
+secp160r1,Ours (MSM, Split),0.00,19,128,3797.431
+secp160r1,Ours (MSM, Adapt.),0.00,19,128,3792.480
+secp160r1,Ours (Ind.),0.00,20,1,2110.853
+secp160r1,Ours (MSM, Split),0.00,20,128,3776.814
+secp160r1,Ours (MSM, Adapt.),0.00,20,128,3778.932
+secp160r1,Ours (Ind.),0.00,21,1,2114.095
+secp160r1,Ours (MSM, Split),0.00,21,128,3806.125
+secp160r1,Ours (MSM, Adapt.),0.00,21,128,3787.094
+secp160r1,Ours (Ind.),0.00,22,1,2105.229
+secp160r1,Ours (MSM, Split),0.00,22,128,3777.929
+secp160r1,Ours (MSM, Adapt.),0.00,22,128,3790.346
+secp160r1,Ours (Ind.),0.00,23,1,2102.462
+secp160r1,Ours (MSM, Split),0.00,23,128,3800.926
+secp160r1,Ours (MSM, Adapt.),0.00,23,128,3809.070
+secp160r1,Ours (Ind.),0.00,24,1,2105.367
+secp160r1,Ours (MSM, Split),0.00,24,128,3777.260
+secp160r1,Ours (MSM, Adapt.),0.00,24,128,3796.530
+secp160r1,Ours (Ind.),0.00,25,1,2109.114
+secp160r1,Ours (MSM, Split),0.00,25,128,3780.830
+secp160r1,Ours (MSM, Adapt.),0.00,25,128,3789.449
+secp160r1,Ours (Ind.),0.00,26,1,2101.806
+secp160r1,Ours (MSM, Split),0.00,26,128,3757.522
+secp160r1,Ours (MSM, Adapt.),0.00,26,128,3767.254
+secp160r1,Ours (Ind.),0.00,27,1,2104.294
+secp160r1,Ours (MSM, Split),0.00,27,128,3793.942
+secp160r1,Ours (MSM, Adapt.),0.00,27,128,3793.155
+secp160r1,Ours (Ind.),0.00,28,1,2103.948
+secp160r1,Ours (MSM, Split),0.00,28,128,3783.624
+secp160r1,Ours (MSM, Adapt.),0.00,28,128,3795.179
+secp160r1,Ours (Ind.),0.00,29,1,2123.635
+secp160r1,Ours (MSM, Split),0.00,29,128,3803.750
+secp160r1,Ours (MSM, Adapt.),0.00,29,128,3784.519
+secp160r1,Ours (Ind.),0.05,0,1,2032.283
+secp160r1,Ours (MSM, Split),0.05,0,128,2468.836
+secp160r1,Ours (MSM, Adapt.),0.05,0,4,2997.838
+secp160r1,Ours (Ind.),0.05,1,1,2042.593
+secp160r1,Ours (MSM, Split),0.05,1,128,2580.809
+secp160r1,Ours (MSM, Adapt.),0.05,1,4,2991.589
+secp160r1,Ours (Ind.),0.05,2,1,2065.661
+secp160r1,Ours (MSM, Split),0.05,2,128,2603.500
+secp160r1,Ours (MSM, Adapt.),0.05,2,4,2994.526
+secp160r1,Ours (Ind.),0.05,3,1,2031.945
+secp160r1,Ours (MSM, Split),0.05,3,128,2699.354
+secp160r1,Ours (MSM, Adapt.),0.05,3,4,3055.194
+secp160r1,Ours (Ind.),0.05,4,1,2027.521
+secp160r1,Ours (MSM, Split),0.05,4,128,2627.385
+secp160r1,Ours (MSM, Adapt.),0.05,4,4,3047.943
+secp160r1,Ours (Ind.),0.05,5,1,2034.859
+secp160r1,Ours (MSM, Split),0.05,5,128,2541.455
+secp160r1,Ours (MSM, Adapt.),0.05,5,4,2965.916
+secp160r1,Ours (Ind.),0.05,6,1,2049.559
+secp160r1,Ours (MSM, Split),0.05,6,128,2651.482
+secp160r1,Ours (MSM, Adapt.),0.05,6,4,3058.487
+secp160r1,Ours (Ind.),0.05,7,1,2036.116
+secp160r1,Ours (MSM, Split),0.05,7,128,2606.726
+secp160r1,Ours (MSM, Adapt.),0.05,7,4,3071.578
+secp160r1,Ours (Ind.),0.05,8,1,2037.204
+secp160r1,Ours (MSM, Split),0.05,8,128,2559.906
+secp160r1,Ours (MSM, Adapt.),0.05,8,4,3010.636
+secp160r1,Ours (Ind.),0.05,9,1,2035.097
+secp160r1,Ours (MSM, Split),0.05,9,128,2593.703
+secp160r1,Ours (MSM, Adapt.),0.05,9,4,2991.002
+secp160r1,Ours (Ind.),0.05,10,1,2049.043
+secp160r1,Ours (MSM, Split),0.05,10,128,2580.318
+secp160r1,Ours (MSM, Adapt.),0.05,10,4,3005.222
+secp160r1,Ours (Ind.),0.05,11,1,2062.797
+secp160r1,Ours (MSM, Split),0.05,11,128,2629.310
+secp160r1,Ours (MSM, Adapt.),0.05,11,4,2987.560
+secp160r1,Ours (Ind.),0.05,12,1,2037.136
+secp160r1,Ours (MSM, Split),0.05,12,128,2504.825
+secp160r1,Ours (MSM, Adapt.),0.05,12,4,3074.674
+secp160r1,Ours (Ind.),0.05,13,1,2048.595
+secp160r1,Ours (MSM, Split),0.05,13,128,2504.105
+secp160r1,Ours (MSM, Adapt.),0.05,13,4,3001.378
+secp160r1,Ours (Ind.),0.05,14,1,2054.737
+secp160r1,Ours (MSM, Split),0.05,14,128,2537.913
+secp160r1,Ours (MSM, Adapt.),0.05,14,4,3047.029
+secp160r1,Ours (Ind.),0.05,15,1,2029.342
+secp160r1,Ours (MSM, Split),0.05,15,128,2563.294
+secp160r1,Ours (MSM, Adapt.),0.05,15,4,3074.597
+secp160r1,Ours (Ind.),0.05,16,1,2031.471
+secp160r1,Ours (MSM, Split),0.05,16,128,2593.207
+secp160r1,Ours (MSM, Adapt.),0.05,16,4,3063.325
+secp160r1,Ours (Ind.),0.05,17,1,2051.627
+secp160r1,Ours (MSM, Split),0.05,17,128,2585.896
+secp160r1,Ours (MSM, Adapt.),0.05,17,4,3000.935
+secp160r1,Ours (Ind.),0.05,18,1,2043.004
+secp160r1,Ours (MSM, Split),0.05,18,128,2517.904
+secp160r1,Ours (MSM, Adapt.),0.05,18,4,3008.631
+secp160r1,Ours (Ind.),0.05,19,1,2031.268
+secp160r1,Ours (MSM, Split),0.05,19,128,2510.236
+secp160r1,Ours (MSM, Adapt.),0.05,19,4,2990.050
+secp160r1,Ours (Ind.),0.05,20,1,2051.420
+secp160r1,Ours (MSM, Split),0.05,20,128,2527.345
+secp160r1,Ours (MSM, Adapt.),0.05,20,4,2986.390
+secp160r1,Ours (Ind.),0.05,21,1,2043.654
+secp160r1,Ours (MSM, Split),0.05,21,128,2501.230
+secp160r1,Ours (MSM, Adapt.),0.05,21,4,3003.373
+secp160r1,Ours (Ind.),0.05,22,1,2046.877
+secp160r1,Ours (MSM, Split),0.05,22,128,2547.079
+secp160r1,Ours (MSM, Adapt.),0.05,22,4,3073.590
+secp160r1,Ours (Ind.),0.05,23,1,2050.248
+secp160r1,Ours (MSM, Split),0.05,23,128,2523.111
+secp160r1,Ours (MSM, Adapt.),0.05,23,4,2983.688
+secp160r1,Ours (Ind.),0.05,24,1,2052.559
+secp160r1,Ours (MSM, Split),0.05,24,128,2624.446
+secp160r1,Ours (MSM, Adapt.),0.05,24,4,3016.890
+secp160r1,Ours (Ind.),0.05,25,1,2039.656
+secp160r1,Ours (MSM, Split),0.05,25,128,2500.256
+secp160r1,Ours (MSM, Adapt.),0.05,25,4,2972.058
+secp160r1,Ours (Ind.),0.05,26,1,2040.748
+secp160r1,Ours (MSM, Split),0.05,26,128,2575.470
+secp160r1,Ours (MSM, Adapt.),0.05,26,4,2998.648
+secp160r1,Ours (Ind.),0.05,27,1,2039.043
+secp160r1,Ours (MSM, Split),0.05,27,128,2605.446
+secp160r1,Ours (MSM, Adapt.),0.05,27,4,3065.789
+secp160r1,Ours (Ind.),0.05,28,1,2058.169
+secp160r1,Ours (MSM, Split),0.05,28,128,2526.769
+secp160r1,Ours (MSM, Adapt.),0.05,28,4,3001.452
+secp160r1,Ours (Ind.),0.05,29,1,2035.912
+secp160r1,Ours (MSM, Split),0.05,29,128,2825.840
+secp160r1,Ours (MSM, Adapt.),0.05,29,4,3080.497
+secp160r1,Ours (Ind.),0.10,0,1,1980.130
+secp160r1,Ours (MSM, Split),0.10,0,128,2095.481
+secp160r1,Ours (MSM, Adapt.),0.10,0,2,2716.493
+secp160r1,Ours (Ind.),0.10,1,1,1961.186
+secp160r1,Ours (MSM, Split),0.10,1,128,2088.744
+secp160r1,Ours (MSM, Adapt.),0.10,1,2,2705.309
+secp160r1,Ours (Ind.),0.10,2,1,1953.689
+secp160r1,Ours (MSM, Split),0.10,2,128,2096.512
+secp160r1,Ours (MSM, Adapt.),0.10,2,2,2705.946
+secp160r1,Ours (Ind.),0.10,3,1,1966.720
+secp160r1,Ours (MSM, Split),0.10,3,128,2270.932
+secp160r1,Ours (MSM, Adapt.),0.10,3,2,2802.486
+secp160r1,Ours (Ind.),0.10,4,1,1974.317
+secp160r1,Ours (MSM, Split),0.10,4,128,2120.754
+secp160r1,Ours (MSM, Adapt.),0.10,4,2,2701.877
+secp160r1,Ours (Ind.),0.10,5,1,1966.014
+secp160r1,Ours (MSM, Split),0.10,5,128,2138.500
+secp160r1,Ours (MSM, Adapt.),0.10,5,2,2736.206
+secp160r1,Ours (Ind.),0.10,6,1,1967.864
+secp160r1,Ours (MSM, Split),0.10,6,128,2184.941
+secp160r1,Ours (MSM, Adapt.),0.10,6,2,2780.061
+secp160r1,Ours (Ind.),0.10,7,1,1966.417
+secp160r1,Ours (MSM, Split),0.10,7,128,2132.512
+secp160r1,Ours (MSM, Adapt.),0.10,7,2,2756.009
+secp160r1,Ours (Ind.),0.10,8,1,1968.066
+secp160r1,Ours (MSM, Split),0.10,8,128,2139.137
+secp160r1,Ours (MSM, Adapt.),0.10,8,2,2732.500
+secp160r1,Ours (Ind.),0.10,9,1,1965.006
+secp160r1,Ours (MSM, Split),0.10,9,128,2140.570
+secp160r1,Ours (MSM, Adapt.),0.10,9,2,2750.275
+secp160r1,Ours (Ind.),0.10,10,1,1972.793
+secp160r1,Ours (MSM, Split),0.10,10,128,2090.757
+secp160r1,Ours (MSM, Adapt.),0.10,10,2,2726.152
+secp160r1,Ours (Ind.),0.10,11,1,1974.351
+secp160r1,Ours (MSM, Split),0.10,11,128,2118.566
+secp160r1,Ours (MSM, Adapt.),0.10,11,2,2693.839
+secp160r1,Ours (Ind.),0.10,12,1,1957.180
+secp160r1,Ours (MSM, Split),0.10,12,128,2292.938
+secp160r1,Ours (MSM, Adapt.),0.10,12,2,2800.166
+secp160r1,Ours (Ind.),0.10,13,1,1969.853
+secp160r1,Ours (MSM, Split),0.10,13,128,2111.409
+secp160r1,Ours (MSM, Adapt.),0.10,13,2,2739.073
+secp160r1,Ours (Ind.),0.10,14,1,1967.898
+secp160r1,Ours (MSM, Split),0.10,14,128,2231.060
+secp160r1,Ours (MSM, Adapt.),0.10,14,2,2742.928
+secp160r1,Ours (Ind.),0.10,15,1,1956.481
+secp160r1,Ours (MSM, Split),0.10,15,128,2220.077
+secp160r1,Ours (MSM, Adapt.),0.10,15,2,2777.644
+secp160r1,Ours (Ind.),0.10,16,1,1981.187
+secp160r1,Ours (MSM, Split),0.10,16,128,2178.897
+secp160r1,Ours (MSM, Adapt.),0.10,16,2,2702.449
+secp160r1,Ours (Ind.),0.10,17,1,1950.144
+secp160r1,Ours (MSM, Split),0.10,17,128,2125.850
+secp160r1,Ours (MSM, Adapt.),0.10,17,2,2714.313
+secp160r1,Ours (Ind.),0.10,18,1,1955.583
+secp160r1,Ours (MSM, Split),0.10,18,128,2147.365
+secp160r1,Ours (MSM, Adapt.),0.10,18,2,2740.052
+secp160r1,Ours (Ind.),0.10,19,1,1961.085
+secp160r1,Ours (MSM, Split),0.10,19,128,2284.920
+secp160r1,Ours (MSM, Adapt.),0.10,19,2,2780.128
+secp160r1,Ours (Ind.),0.10,20,1,1973.741
+secp160r1,Ours (MSM, Split),0.10,20,128,2107.771
+secp160r1,Ours (MSM, Adapt.),0.10,20,2,2749.223
+secp160r1,Ours (Ind.),0.10,21,1,1964.402
+secp160r1,Ours (MSM, Split),0.10,21,128,2152.309
+secp160r1,Ours (MSM, Adapt.),0.10,21,2,2712.328
+secp160r1,Ours (Ind.),0.10,22,1,1976.081
+secp160r1,Ours (MSM, Split),0.10,22,128,2298.988
+secp160r1,Ours (MSM, Adapt.),0.10,22,2,2776.504
+secp160r1,Ours (Ind.),0.10,23,1,1968.369
+secp160r1,Ours (MSM, Split),0.10,23,128,2191.520
+secp160r1,Ours (MSM, Adapt.),0.10,23,2,2732.500
+secp160r1,Ours (Ind.),0.10,24,1,1958.013
+secp160r1,Ours (MSM, Split),0.10,24,128,2156.911
+secp160r1,Ours (MSM, Adapt.),0.10,24,2,2735.425
+secp160r1,Ours (Ind.),0.10,25,1,1969.347
+secp160r1,Ours (MSM, Split),0.10,25,128,2127.896
+secp160r1,Ours (MSM, Adapt.),0.10,25,2,2702.195
+secp160r1,Ours (Ind.),0.10,26,1,1974.181
+secp160r1,Ours (MSM, Split),0.10,26,128,2136.554
+secp160r1,Ours (MSM, Adapt.),0.10,26,2,2724.150
+secp160r1,Ours (Ind.),0.10,27,1,1962.390
+secp160r1,Ours (MSM, Split),0.10,27,128,2256.628
+secp160r1,Ours (MSM, Adapt.),0.10,27,2,2756.868
+secp160r1,Ours (Ind.),0.10,28,1,1981.495
+secp160r1,Ours (MSM, Split),0.10,28,128,2206.828
+secp160r1,Ours (MSM, Adapt.),0.10,28,2,2721.378
+secp160r1,Ours (Ind.),0.10,29,1,1974.893
+secp160r1,Ours (MSM, Split),0.10,29,128,2162.467
+secp160r1,Ours (MSM, Adapt.),0.10,29,2,2756.075
+secp160r1,Ours (Ind.),0.15,0,1,1897.533
+secp160r1,Ours (MSM, Split),0.15,0,128,1944.276
+secp160r1,Ours (MSM, Adapt.),0.15,0,2,2529.061
+secp160r1,Ours (Ind.),0.15,1,1,1901.340
+secp160r1,Ours (MSM, Split),0.15,1,128,1905.661
+secp160r1,Ours (MSM, Adapt.),0.15,1,2,2521.047
+secp160r1,Ours (Ind.),0.15,2,1,1911.778
+secp160r1,Ours (MSM, Split),0.15,2,128,1916.888
+secp160r1,Ours (MSM, Adapt.),0.15,2,2,2395.025
+secp160r1,Ours (Ind.),0.15,3,1,1894.400
+secp160r1,Ours (MSM, Split),0.15,3,128,1894.762
+secp160r1,Ours (MSM, Adapt.),0.15,3,2,2505.171
+secp160r1,Ours (Ind.),0.15,4,1,1893.906
+secp160r1,Ours (MSM, Split),0.15,4,128,1819.912
+secp160r1,Ours (MSM, Adapt.),0.15,4,2,2469.024
+secp160r1,Ours (Ind.),0.15,5,1,1919.893
+secp160r1,Ours (MSM, Split),0.15,5,128,1908.297
+secp160r1,Ours (MSM, Adapt.),0.15,5,2,2495.878
+secp160r1,Ours (Ind.),0.15,6,1,1898.756
+secp160r1,Ours (MSM, Split),0.15,6,128,1885.683
+secp160r1,Ours (MSM, Adapt.),0.15,6,2,2492.340
+secp160r1,Ours (Ind.),0.15,7,1,1887.577
+secp160r1,Ours (MSM, Split),0.15,7,128,1853.521
+secp160r1,Ours (MSM, Adapt.),0.15,7,2,2444.385
+secp160r1,Ours (Ind.),0.15,8,1,1890.621
+secp160r1,Ours (MSM, Split),0.15,8,128,1859.085
+secp160r1,Ours (MSM, Adapt.),0.15,8,2,2470.031
+secp160r1,Ours (Ind.),0.15,9,1,1905.761
+secp160r1,Ours (MSM, Split),0.15,9,128,1954.070
+secp160r1,Ours (MSM, Adapt.),0.15,9,2,2493.252
+secp160r1,Ours (Ind.),0.15,10,1,1905.661
+secp160r1,Ours (MSM, Split),0.15,10,128,1877.239
+secp160r1,Ours (MSM, Adapt.),0.15,10,2,2486.030
+secp160r1,Ours (Ind.),0.15,11,1,1891.639
+secp160r1,Ours (MSM, Split),0.15,11,128,1877.142
+secp160r1,Ours (MSM, Adapt.),0.15,11,2,2493.480
+secp160r1,Ours (Ind.),0.15,12,1,1885.585
+secp160r1,Ours (MSM, Split),0.15,12,128,1873.593
+secp160r1,Ours (MSM, Adapt.),0.15,12,2,2455.840
+secp160r1,Ours (Ind.),0.15,13,1,1895.059
+secp160r1,Ours (MSM, Split),0.15,13,128,1925.761
+secp160r1,Ours (MSM, Adapt.),0.15,13,2,2475.472
+secp160r1,Ours (Ind.),0.15,14,1,1892.525
+secp160r1,Ours (MSM, Split),0.15,14,128,1926.272
+secp160r1,Ours (MSM, Adapt.),0.15,14,2,2494.907
+secp160r1,Ours (Ind.),0.15,15,1,1902.103
+secp160r1,Ours (MSM, Split),0.15,15,128,1873.979
+secp160r1,Ours (MSM, Adapt.),0.15,15,2,2485.180
+secp160r1,Ours (Ind.),0.15,16,1,1884.118
+secp160r1,Ours (MSM, Split),0.15,16,128,1860.227
+secp160r1,Ours (MSM, Adapt.),0.15,16,2,2472.160
+secp160r1,Ours (Ind.),0.15,17,1,1872.756
+secp160r1,Ours (MSM, Split),0.15,17,128,1887.348
+secp160r1,Ours (MSM, Adapt.),0.15,17,2,2428.158
+secp160r1,Ours (Ind.),0.15,18,1,1900.279
+secp160r1,Ours (MSM, Split),0.15,18,128,1880.607
+secp160r1,Ours (MSM, Adapt.),0.15,18,2,2472.048
+secp160r1,Ours (Ind.),0.15,19,1,1425.843
+secp160r1,Ours (MSM, Split),0.15,19,128,1541.900
+secp160r1,Ours (MSM, Adapt.),0.15,19,2,1862.102
+secp160r1,Ours (Ind.),0.15,20,1,1250.703
+secp160r1,Ours (MSM, Split),0.15,20,128,1152.293
+secp160r1,Ours (MSM, Adapt.),0.15,20,2,1544.894
+secp160r1,Ours (Ind.),0.15,21,1,1254.243
+secp160r1,Ours (MSM, Split),0.15,21,128,1574.212
+secp160r1,Ours (MSM, Adapt.),0.15,21,2,2016.278
+secp160r1,Ours (Ind.),0.15,22,1,1392.562
+secp160r1,Ours (MSM, Split),0.15,22,128,1350.765
+secp160r1,Ours (MSM, Adapt.),0.15,22,2,1701.503
+secp160r1,Ours (Ind.),0.15,23,1,1174.063
+secp160r1,Ours (MSM, Split),0.15,23,128,1012.249
+secp160r1,Ours (MSM, Adapt.),0.15,23,2,2025.458
+secp160r1,Ours (Ind.),0.15,24,1,1903.132
+secp160r1,Ours (MSM, Split),0.15,24,128,1867.846
+secp160r1,Ours (MSM, Adapt.),0.15,24,2,2496.107
+secp160r1,Ours (Ind.),0.15,25,1,1898.459
+secp160r1,Ours (MSM, Split),0.15,25,128,1934.888
+secp160r1,Ours (MSM, Adapt.),0.15,25,2,2510.942
+secp160r1,Ours (Ind.),0.15,26,1,1902.169
+secp160r1,Ours (MSM, Split),0.15,26,128,1916.450
+secp160r1,Ours (MSM, Adapt.),0.15,26,2,2580.676
+secp160r1,Ours (Ind.),0.15,27,1,1865.320
+secp160r1,Ours (MSM, Split),0.15,27,128,1629.224
+secp160r1,Ours (MSM, Adapt.),0.15,27,2,2494.222
+secp160r1,Ours (Ind.),0.15,28,1,1921.348
+secp160r1,Ours (MSM, Split),0.15,28,128,1787.589
+secp160r1,Ours (MSM, Adapt.),0.15,28,2,2510.595
+secp160r1,Ours (Ind.),0.15,29,1,1910.739
+secp160r1,Ours (MSM, Split),0.15,29,128,1881.549
+secp160r1,Ours (MSM, Adapt.),0.15,29,2,2379.549
+secp160r1,Ours (Ind.),0.20,0,1,1823.806
+secp160r1,Ours (MSM, Split),0.20,0,128,1696.043
+secp160r1,Ours (MSM, Adapt.),0.20,0,2,2210.088
+secp160r1,Ours (Ind.),0.20,1,1,1804.320
+secp160r1,Ours (MSM, Split),0.20,1,128,1697.821
+secp160r1,Ours (MSM, Adapt.),0.20,1,2,2272.474
+secp160r1,Ours (Ind.),0.20,2,1,1836.151
+secp160r1,Ours (MSM, Split),0.20,2,128,1694.296
+secp160r1,Ours (MSM, Adapt.),0.20,2,2,2266.062
+secp160r1,Ours (Ind.),0.20,3,1,1815.722
+secp160r1,Ours (MSM, Split),0.20,3,128,1687.847
+secp160r1,Ours (MSM, Adapt.),0.20,3,2,2226.977
+secp160r1,Ours (Ind.),0.20,4,1,1795.301
+secp160r1,Ours (MSM, Split),0.20,4,128,1658.671
+secp160r1,Ours (MSM, Adapt.),0.20,4,2,2219.611
+secp160r1,Ours (Ind.),0.20,5,1,1802.502
+secp160r1,Ours (MSM, Split),0.20,5,128,1657.243
+secp160r1,Ours (MSM, Adapt.),0.20,5,2,2212.677
+secp160r1,Ours (Ind.),0.20,6,1,1822.861
+secp160r1,Ours (MSM, Split),0.20,6,128,1659.346
+secp160r1,Ours (MSM, Adapt.),0.20,6,2,2245.064
+secp160r1,Ours (Ind.),0.20,7,1,1804.799
+secp160r1,Ours (MSM, Split),0.20,7,128,1637.818
+secp160r1,Ours (MSM, Adapt.),0.20,7,2,2230.727
+secp160r1,Ours (Ind.),0.20,8,1,1770.157
+secp160r1,Ours (MSM, Split),0.20,8,128,1669.695
+secp160r1,Ours (MSM, Adapt.),0.20,8,2,2287.868
+secp160r1,Ours (Ind.),0.20,9,1,1801.770
+secp160r1,Ours (MSM, Split),0.20,9,128,1715.843
+secp160r1,Ours (MSM, Adapt.),0.20,9,2,2270.703
+secp160r1,Ours (Ind.),0.20,10,1,1807.389
+secp160r1,Ours (MSM, Split),0.20,10,128,1734.281
+secp160r1,Ours (MSM, Adapt.),0.20,10,2,2339.074
+secp160r1,Ours (Ind.),0.20,11,1,1808.703
+secp160r1,Ours (MSM, Split),0.20,11,128,1682.141
+secp160r1,Ours (MSM, Adapt.),0.20,11,2,2292.186
+secp160r1,Ours (Ind.),0.20,12,1,1806.525
+secp160r1,Ours (MSM, Split),0.20,12,128,1681.420
+secp160r1,Ours (MSM, Adapt.),0.20,12,2,2268.128
+secp160r1,Ours (Ind.),0.20,13,1,1801.738
+secp160r1,Ours (MSM, Split),0.20,13,128,1659.751
+secp160r1,Ours (MSM, Adapt.),0.20,13,2,2250.910
+secp160r1,Ours (Ind.),0.20,14,1,1826.484
+secp160r1,Ours (MSM, Split),0.20,14,128,1640.320
+secp160r1,Ours (MSM, Adapt.),0.20,14,2,2234.686
+secp160r1,Ours (Ind.),0.20,15,1,1799.608
+secp160r1,Ours (MSM, Split),0.20,15,128,1620.231
+secp160r1,Ours (MSM, Adapt.),0.20,15,2,2224.452
+secp160r1,Ours (Ind.),0.20,16,1,1784.558
+secp160r1,Ours (MSM, Split),0.20,16,128,1635.244
+secp160r1,Ours (MSM, Adapt.),0.20,16,2,2258.436
+secp160r1,Ours (Ind.),0.20,17,1,1772.341
+secp160r1,Ours (MSM, Split),0.20,17,128,1609.036
+secp160r1,Ours (MSM, Adapt.),0.20,17,2,2306.544
+secp160r1,Ours (Ind.),0.20,18,1,1832.127
+secp160r1,Ours (MSM, Split),0.20,18,128,1601.885
+secp160r1,Ours (MSM, Adapt.),0.20,18,2,2246.597
+secp160r1,Ours (Ind.),0.20,19,1,1807.261
+secp160r1,Ours (MSM, Split),0.20,19,128,1669.149
+secp160r1,Ours (MSM, Adapt.),0.20,19,2,2250.414
+secp160r1,Ours (Ind.),0.20,20,1,1810.662
+secp160r1,Ours (MSM, Split),0.20,20,128,1646.011
+secp160r1,Ours (MSM, Adapt.),0.20,20,2,2269.794
+secp160r1,Ours (Ind.),0.20,21,1,1799.831
+secp160r1,Ours (MSM, Split),0.20,21,128,1618.534
+secp160r1,Ours (MSM, Adapt.),0.20,21,2,2206.264
+secp160r1,Ours (Ind.),0.20,22,1,1806.397
+secp160r1,Ours (MSM, Split),0.20,22,128,1661.157
+secp160r1,Ours (MSM, Adapt.),0.20,22,2,2241.758
+secp160r1,Ours (Ind.),0.20,23,1,1816.595
+secp160r1,Ours (MSM, Split),0.20,23,128,1707.999
+secp160r1,Ours (MSM, Adapt.),0.20,23,2,2277.243
+secp160r1,Ours (Ind.),0.20,24,1,1793.501
+secp160r1,Ours (MSM, Split),0.20,24,128,1418.657
+secp160r1,Ours (MSM, Adapt.),0.20,24,2,1967.972
+secp160r1,Ours (Ind.),0.20,25,1,1791.863
+secp160r1,Ours (MSM, Split),0.20,25,128,1637.160
+secp160r1,Ours (MSM, Adapt.),0.20,25,2,2248.876
+secp160r1,Ours (Ind.),0.20,26,1,1742.190
+secp160r1,Ours (MSM, Split),0.20,26,128,1643.094
+secp160r1,Ours (MSM, Adapt.),0.20,26,2,2196.619
+secp160r1,Ours (Ind.),0.20,27,1,1783.872
+secp160r1,Ours (MSM, Split),0.20,27,128,1644.101
+secp160r1,Ours (MSM, Adapt.),0.20,27,2,2094.284
+secp160r1,Ours (Ind.),0.20,28,1,1793.722
+secp160r1,Ours (MSM, Split),0.20,28,128,1639.397
+secp160r1,Ours (MSM, Adapt.),0.20,28,2,2030.214
+secp160r1,Ours (Ind.),0.20,29,1,1625.731
+secp160r1,Ours (MSM, Split),0.20,29,128,1689.581
+secp160r1,Ours (MSM, Adapt.),0.20,29,2,2286.329
+secp160r1,BAEC (MSM, Split),0.00,0,128,35476.718
+secp160r1,BAEC (MSM, Split),0.00,1,128,35068.493
+secp160r1,BAEC (MSM, Split),0.00,2,128,36097.010
+secp160r1,BAEC (MSM, Split),0.00,3,128,36117.381
+secp160r1,BAEC (MSM, Split),0.00,4,128,33943.251
+secp160r1,BAEC (MSM, Split),0.00,5,128,34669.556
+secp160r1,BAEC (MSM, Split),0.00,6,128,35271.425
+secp160r1,BAEC (MSM, Split),0.00,7,128,35874.440
+secp160r1,BAEC (MSM, Split),0.00,8,128,35754.190
+secp160r1,BAEC (MSM, Split),0.00,9,128,36137.775
+secp160r1,BAEC (MSM, Split),0.00,10,128,36322.361
+secp160r1,BAEC (MSM, Split),0.00,11,128,34547.908
+secp160r1,BAEC (MSM, Split),0.00,12,128,30947.776
+secp160r1,BAEC (MSM, Split),0.00,13,128,36342.987
+secp160r1,BAEC (MSM, Split),0.00,14,128,36056.338
+secp160r1,BAEC (MSM, Split),0.00,15,128,36529.680
+secp160r1,BAEC (MSM, Split),0.00,16,128,36107.193
+secp160r1,BAEC (MSM, Split),0.00,17,128,35934.868
+secp160r1,BAEC (MSM, Split),0.00,18,128,35834.266
+secp160r1,BAEC (MSM, Split),0.00,19,128,35985.381
+secp160r1,BAEC (MSM, Split),0.00,20,128,21805.792
+secp160r1,BAEC (MSM, Split),0.00,21,128,34033.502
+secp160r1,BAEC (MSM, Split),0.00,22,128,36291.466
+secp160r1,BAEC (MSM, Split),0.00,23,128,35595.106
+secp160r1,BAEC (MSM, Split),0.00,24,128,35684.416
+secp160r1,BAEC (MSM, Split),0.00,25,128,35814.214
+secp160r1,BAEC (MSM, Split),0.00,26,128,35894.560
+secp160r1,BAEC (MSM, Split),0.00,27,128,36117.381
+secp160r1,BAEC (MSM, Split),0.00,28,128,36219.581
+secp160r1,BAEC (MSM, Split),0.00,29,128,35744.206
+secp160r1,BAEC (MSM, Split),0.05,0,128,5648.671
+secp160r1,BAEC (MSM, Split),0.05,1,128,6415.987
+secp160r1,BAEC (MSM, Split),0.05,2,128,6145.477
+secp160r1,BAEC (MSM, Split),0.05,3,128,6323.209
+secp160r1,BAEC (MSM, Split),0.05,4,128,6549.632
+secp160r1,BAEC (MSM, Split),0.05,5,128,5595.560
+secp160r1,BAEC (MSM, Split),0.05,6,128,5632.502
+secp160r1,BAEC (MSM, Split),0.05,7,128,5759.063
+secp160r1,BAEC (MSM, Split),0.05,8,128,5792.697
+secp160r1,BAEC (MSM, Split),0.05,9,128,5971.610
+secp160r1,BAEC (MSM, Split),0.05,10,128,6099.085
+secp160r1,BAEC (MSM, Split),0.05,11,128,5473.306
+secp160r1,BAEC (MSM, Split),0.05,12,128,5240.775
+secp160r1,BAEC (MSM, Split),0.05,13,128,5078.044
+secp160r1,BAEC (MSM, Split),0.05,14,128,5483.639
+secp160r1,BAEC (MSM, Split),0.05,15,128,7006.662
+secp160r1,BAEC (MSM, Split),0.05,16,128,5700.668
+secp160r1,BAEC (MSM, Split),0.05,17,128,6214.977
+secp160r1,BAEC (MSM, Split),0.05,18,128,5699.869
+secp160r1,BAEC (MSM, Split),0.05,19,128,5652.597
+secp160r1,BAEC (MSM, Split),0.05,20,128,5500.947
+secp160r1,BAEC (MSM, Split),0.05,21,128,6421.053
+secp160r1,BAEC (MSM, Split),0.05,22,128,5330.770
+secp160r1,BAEC (MSM, Split),0.05,23,128,5340.571
+secp160r1,BAEC (MSM, Split),0.05,24,128,5887.463
+secp160r1,BAEC (MSM, Split),0.05,25,128,5853.565
+secp160r1,BAEC (MSM, Split),0.05,26,128,5929.814
+secp160r1,BAEC (MSM, Split),0.05,27,128,6346.564
+secp160r1,BAEC (MSM, Split),0.05,28,128,5921.180
+secp160r1,BAEC (MSM, Split),0.05,29,128,5690.564
+secp160r1,BAEC (MSM, Split),0.10,0,128,3941.326
+secp160r1,BAEC (MSM, Split),0.10,1,128,3697.393
+secp160r1,BAEC (MSM, Split),0.10,2,128,4149.977
+secp160r1,BAEC (MSM, Split),0.10,3,128,4006.689
+secp160r1,BAEC (MSM, Split),0.10,4,128,4073.248
+secp160r1,BAEC (MSM, Split),0.10,5,128,4076.858
+secp160r1,BAEC (MSM, Split),0.10,6,128,4122.750
+secp160r1,BAEC (MSM, Split),0.10,7,128,3708.003
+secp160r1,BAEC (MSM, Split),0.10,8,128,4131.341
+secp160r1,BAEC (MSM, Split),0.10,9,128,4081.343
+secp160r1,BAEC (MSM, Split),0.10,10,128,3991.392
+secp160r1,BAEC (MSM, Split),0.10,11,128,3961.010
+secp160r1,BAEC (MSM, Split),0.10,12,128,3977.862
+secp160r1,BAEC (MSM, Split),0.10,13,128,4103.333
+secp160r1,BAEC (MSM, Split),0.10,14,128,3437.351
+secp160r1,BAEC (MSM, Split),0.10,15,128,3644.430
+secp160r1,BAEC (MSM, Split),0.10,16,128,4295.533
+secp160r1,BAEC (MSM, Split),0.10,17,128,3895.664
+secp160r1,BAEC (MSM, Split),0.10,18,128,3669.081
+secp160r1,BAEC (MSM, Split),0.10,19,128,3832.822
+secp160r1,BAEC (MSM, Split),0.10,20,128,4095.587
+secp160r1,BAEC (MSM, Split),0.10,21,128,4021.120
+secp160r1,BAEC (MSM, Split),0.10,22,128,4559.331
+secp160r1,BAEC (MSM, Split),0.10,23,128,4181.666
+secp160r1,BAEC (MSM, Split),0.10,24,128,3719.276
+secp160r1,BAEC (MSM, Split),0.10,25,128,3825.300
+secp160r1,BAEC (MSM, Split),0.10,26,128,3697.630
+secp160r1,BAEC (MSM, Split),0.10,27,128,3948.769
+secp160r1,BAEC (MSM, Split),0.10,28,128,3872.315
+secp160r1,BAEC (MSM, Split),0.10,29,128,3527.066
+secp160r1,BAEC (MSM, Split),0.15,0,128,3264.353
+secp160r1,BAEC (MSM, Split),0.15,1,128,3227.430
+secp160r1,BAEC (MSM, Split),0.15,2,128,3202.303
+secp160r1,BAEC (MSM, Split),0.15,3,128,3605.213
+secp160r1,BAEC (MSM, Split),0.15,4,128,3061.454
+secp160r1,BAEC (MSM, Split),0.15,5,128,3075.013
+secp160r1,BAEC (MSM, Split),0.15,6,128,3205.882
+secp160r1,BAEC (MSM, Split),0.15,7,128,3194.607
+secp160r1,BAEC (MSM, Split),0.15,8,128,3416.285
+secp160r1,BAEC (MSM, Split),0.15,9,128,3479.427
+secp160r1,BAEC (MSM, Split),0.15,10,128,2918.028
+secp160r1,BAEC (MSM, Split),0.15,11,128,3210.698
+secp160r1,BAEC (MSM, Split),0.15,12,128,3029.713
+secp160r1,BAEC (MSM, Split),0.15,13,128,3216.952
+secp160r1,BAEC (MSM, Split),0.15,14,128,3161.528
+secp160r1,BAEC (MSM, Split),0.15,15,128,3253.052
+secp160r1,BAEC (MSM, Split),0.15,16,128,3429.830
+secp160r1,BAEC (MSM, Split),0.15,17,128,3335.782
+secp160r1,BAEC (MSM, Split),0.15,18,128,3192.549
+secp160r1,BAEC (MSM, Split),0.15,19,128,3304.032
+secp160r1,BAEC (MSM, Split),0.15,20,128,3190.680
+secp160r1,BAEC (MSM, Split),0.15,21,128,3190.680
+secp160r1,BAEC (MSM, Split),0.15,22,128,3190.026
+secp160r1,BAEC (MSM, Split),0.15,23,128,3362.330
+secp160r1,BAEC (MSM, Split),0.15,24,128,3246.173
+secp160r1,BAEC (MSM, Split),0.15,25,128,3333.028
+secp160r1,BAEC (MSM, Split),0.15,26,128,3383.517
+secp160r1,BAEC (MSM, Split),0.15,27,128,3287.985
+secp160r1,BAEC (MSM, Split),0.15,28,128,3299.431
+secp160r1,BAEC (MSM, Split),0.15,29,128,3330.278
+secp160r1,BAEC (MSM, Split),0.20,0,128,2658.188
+secp160r1,BAEC (MSM, Split),0.20,1,128,2625.618
+secp160r1,BAEC (MSM, Split),0.20,2,128,2827.051
+secp160r1,BAEC (MSM, Split),0.20,3,128,2764.752
+secp160r1,BAEC (MSM, Split),0.20,4,128,2622.782
+secp160r1,BAEC (MSM, Split),0.20,5,128,2710.747
+secp160r1,BAEC (MSM, Split),0.20,6,128,2753.854
+secp160r1,BAEC (MSM, Split),0.20,7,128,2692.430
+secp160r1,BAEC (MSM, Split),0.20,8,128,2634.502
+secp160r1,BAEC (MSM, Split),0.20,9,128,2721.161
+secp160r1,BAEC (MSM, Split),0.20,10,128,2593.968
+secp160r1,BAEC (MSM, Split),0.20,11,128,2760.711
+secp160r1,BAEC (MSM, Split),0.20,12,128,2631.307
+secp160r1,BAEC (MSM, Split),0.20,13,128,2681.529
+secp160r1,BAEC (MSM, Split),0.20,14,128,2659.713
+secp160r1,BAEC (MSM, Split),0.20,15,128,2798.431
+secp160r1,BAEC (MSM, Split),0.20,16,128,2625.077
+secp160r1,BAEC (MSM, Split),0.20,17,128,2663.116
+secp160r1,BAEC (MSM, Split),0.20,18,128,2754.672
+secp160r1,BAEC (MSM, Split),0.20,19,128,2628.934
+secp160r1,BAEC (MSM, Split),0.20,20,128,2675.971
+secp160r1,BAEC (MSM, Split),0.20,21,128,2776.190
+secp160r1,BAEC (MSM, Split),0.20,22,128,2742.525
+secp160r1,BAEC (MSM, Split),0.20,23,128,2772.191
+secp160r1,BAEC (MSM, Split),0.20,24,128,2707.006
+secp160r1,BAEC (MSM, Split),0.20,25,128,2723.341
+secp160r1,BAEC (MSM, Split),0.20,26,128,2772.568
+secp160r1,BAEC (MSM, Split),0.20,27,128,2715.727
+secp160r1,BAEC (MSM, Split),0.20,28,128,2695.774
+secp160r1,BAEC (MSM, Split),0.20,29,128,2762.805
+secp160r1,BAME (MSM, Split),0.00,0,128,24601.192
+secp160r1,BAME (MSM, Split),0.00,1,128,24422.820
+secp160r1,BAME (MSM, Split),0.00,2,128,24265.403
+secp160r1,BAME (MSM, Split),0.00,3,128,24343.857
+secp160r1,BAME (MSM, Split),0.00,4,128,24753.433
+secp160r1,BAME (MSM, Split),0.00,5,128,24182.883
+secp160r1,BAME (MSM, Split),0.00,6,128,24806.202
+secp160r1,BAME (MSM, Split),0.00,7,128,24811.010
+secp160r1,BAME (MSM, Split),0.00,8,128,24502.297
+secp160r1,BAME (MSM, Split),0.00,9,128,24705.655
+secp160r1,BAME (MSM, Split),0.00,10,128,24772.595
+secp160r1,BAME (MSM, Split),0.00,11,128,24888.198
+secp160r1,BAME (MSM, Split),0.00,12,128,24743.862
+secp160r1,BAME (MSM, Split),0.00,13,128,24634.334
+secp160r1,BAME (MSM, Split),0.00,14,128,24643.820
+secp160r1,BAME (MSM, Split),0.00,15,128,24469.509
+secp160r1,BAME (MSM, Split),0.00,16,128,24820.632
+secp160r1,BAME (MSM, Split),0.00,17,128,24782.188
+secp160r1,BAME (MSM, Split),0.00,18,128,24535.173
+secp160r1,BAME (MSM, Split),0.00,19,128,24786.987
+secp160r1,BAME (MSM, Split),0.00,20,128,24563.424
+secp160r1,BAME (MSM, Split),0.00,21,128,24516.376
+secp160r1,BAME (MSM, Split),0.00,22,128,24371.668
+secp160r1,BAME (MSM, Split),0.00,23,128,24432.144
+secp160r1,BAME (MSM, Split),0.00,24,128,24260.804
+secp160r1,BAME (MSM, Split),0.00,25,128,24653.313
+secp160r1,BAME (MSM, Split),0.00,26,128,24710.425
+secp160r1,BAME (MSM, Split),0.00,27,128,24367.028
+secp160r1,BAME (MSM, Split),0.00,28,128,24385.597
+secp160r1,BAME (MSM, Split),0.00,29,128,24497.608
+secp160r1,BAME (MSM, Split),0.05,0,128,4142.755
+secp160r1,BAME (MSM, Split),0.05,1,128,4126.361
+secp160r1,BAME (MSM, Split),0.05,2,128,4207.477
+secp160r1,BAME (MSM, Split),0.05,3,128,3967.093
+secp160r1,BAME (MSM, Split),0.05,4,128,4885.863
+secp160r1,BAME (MSM, Split),0.05,5,128,4015.800
+secp160r1,BAME (MSM, Split),0.05,6,128,3923.587
+secp160r1,BAME (MSM, Split),0.05,7,128,4399.250
+secp160r1,BAME (MSM, Split),0.05,8,128,4166.951
+secp160r1,BAME (MSM, Split),0.05,9,128,4013.950
+secp160r1,BAME (MSM, Split),0.05,10,128,4034.258
+secp160r1,BAME (MSM, Split),0.05,11,128,4454.180
+secp160r1,BAME (MSM, Split),0.05,12,128,4684.560
+secp160r1,BAME (MSM, Split),0.05,13,128,4071.824
+secp160r1,BAME (MSM, Split),0.05,14,128,4113.700
+secp160r1,BAME (MSM, Split),0.05,15,128,4550.201
+secp160r1,BAME (MSM, Split),0.05,16,128,4318.584
+secp160r1,BAME (MSM, Split),0.05,17,128,4152.202
+secp160r1,BAME (MSM, Split),0.05,18,128,5234.479
+secp160r1,BAME (MSM, Split),0.05,19,128,4275.601
+secp160r1,BAME (MSM, Split),0.05,20,128,4057.470
+secp160r1,BAME (MSM, Split),0.05,21,128,4073.456
+secp160r1,BAME (MSM, Split),0.05,22,128,4319.501
+secp160r1,BAME (MSM, Split),0.05,23,128,4004.333
+secp160r1,BAME (MSM, Split),0.05,24,128,3984.584
+secp160r1,BAME (MSM, Split),0.05,25,128,4163.112
+secp160r1,BAME (MSM, Split),0.05,26,128,4245.398
+secp160r1,BAME (MSM, Split),0.05,27,128,4452.555
+secp160r1,BAME (MSM, Split),0.05,28,128,3958.854
+secp160r1,BAME (MSM, Split),0.05,29,128,4718.988
+secp160r1,BAME (MSM, Split),0.10,0,128,3058.348
+secp160r1,BAME (MSM, Split),0.10,1,128,2715.146
+secp160r1,BAME (MSM, Split),0.10,2,128,2729.776
+secp160r1,BAME (MSM, Split),0.10,3,128,2887.778
+secp160r1,BAME (MSM, Split),0.10,4,128,2887.706
+secp160r1,BAME (MSM, Split),0.10,5,128,2731.656
+secp160r1,BAME (MSM, Split),0.10,6,128,2996.665
+secp160r1,BAME (MSM, Split),0.10,7,128,2768.016
+secp160r1,BAME (MSM, Split),0.10,8,128,2882.639
+secp160r1,BAME (MSM, Split),0.10,9,128,2786.595
+secp160r1,BAME (MSM, Split),0.10,10,128,2893.883
+secp160r1,BAME (MSM, Split),0.10,11,128,3010.786
+secp160r1,BAME (MSM, Split),0.10,12,128,2887.633
+secp160r1,BAME (MSM, Split),0.10,13,128,3168.044
+secp160r1,BAME (MSM, Split),0.10,14,128,3188.245
+secp160r1,BAME (MSM, Split),0.10,15,128,2898.185
+secp160r1,BAME (MSM, Split),0.10,16,128,2738.291
+secp160r1,BAME (MSM, Split),0.10,17,128,2942.155
+secp160r1,BAME (MSM, Split),0.10,18,128,3010.392
+secp160r1,BAME (MSM, Split),0.10,19,128,2799.620
+secp160r1,BAME (MSM, Split),0.10,20,128,2903.747
+secp160r1,BAME (MSM, Split),0.10,21,128,2787.608
+secp160r1,BAME (MSM, Split),0.10,22,128,2956.982
+secp160r1,BAME (MSM, Split),0.10,23,128,2768.683
+secp160r1,BAME (MSM, Split),0.10,24,128,2829.446
+secp160r1,BAME (MSM, Split),0.10,25,128,2931.131
+secp160r1,BAME (MSM, Split),0.10,26,128,2776.369
+secp160r1,BAME (MSM, Split),0.10,27,128,2888.721
+secp160r1,BAME (MSM, Split),0.10,28,128,3325.814
+secp160r1,BAME (MSM, Split),0.10,29,128,2873.922
+secp160r1,BAME (MSM, Split),0.15,0,128,2286.266
+secp160r1,BAME (MSM, Split),0.15,1,128,2319.248
+secp160r1,BAME (MSM, Split),0.15,2,128,2318.902
+secp160r1,BAME (MSM, Split),0.15,3,128,2441.866
+secp160r1,BAME (MSM, Split),0.15,4,128,2430.161
+secp160r1,BAME (MSM, Split),0.15,5,128,2216.619
+secp160r1,BAME (MSM, Split),0.15,6,128,2279.762
+secp160r1,BAME (MSM, Split),0.15,7,128,2139.646
+secp160r1,BAME (MSM, Split),0.15,8,128,2244.137
+secp160r1,BAME (MSM, Split),0.15,9,128,2352.789
+secp160r1,BAME (MSM, Split),0.15,10,128,2384.494
+secp160r1,BAME (MSM, Split),0.15,11,128,2517.495
+secp160r1,BAME (MSM, Split),0.15,12,128,2391.505
+secp160r1,BAME (MSM, Split),0.15,13,128,2427.455
+secp160r1,BAME (MSM, Split),0.15,14,128,2341.820
+secp160r1,BAME (MSM, Split),0.15,15,128,2404.695
+secp160r1,BAME (MSM, Split),0.15,16,128,2427.401
+secp160r1,BAME (MSM, Split),0.15,17,128,2275.052
+secp160r1,BAME (MSM, Split),0.15,18,128,2198.112
+secp160r1,BAME (MSM, Split),0.15,19,128,2242.429
+secp160r1,BAME (MSM, Split),0.15,20,128,2385.434
+secp160r1,BAME (MSM, Split),0.15,21,128,2406.765
+secp160r1,BAME (MSM, Split),0.15,22,128,2288.618
+secp160r1,BAME (MSM, Split),0.15,23,128,2320.976
+secp160r1,BAME (MSM, Split),0.15,24,128,2346.357
+secp160r1,BAME (MSM, Split),0.15,25,128,2429.944
+secp160r1,BAME (MSM, Split),0.15,26,128,2194.705
+secp160r1,BAME (MSM, Split),0.15,27,128,2385.799
+secp160r1,BAME (MSM, Split),0.15,28,128,2340.010
+secp160r1,BAME (MSM, Split),0.15,29,128,2172.050
+secp160r1,BAME (MSM, Split),0.20,0,128,1952.116
+secp160r1,BAME (MSM, Split),0.20,1,128,1887.491
+secp160r1,BAME (MSM, Split),0.20,2,128,1973.646
+secp160r1,BAME (MSM, Split),0.20,3,128,1907.790
+secp160r1,BAME (MSM, Split),0.20,4,128,1850.609
+secp160r1,BAME (MSM, Split),0.20,5,128,1962.822
+secp160r1,BAME (MSM, Split),0.20,6,128,1879.803
+secp160r1,BAME (MSM, Split),0.20,7,128,1132.578
+secp160r1,BAME (MSM, Split),0.20,8,128,1212.726
+secp160r1,BAME (MSM, Split),0.20,9,128,1785.027
+secp160r1,BAME (MSM, Split),0.20,10,128,1929.370
+secp160r1,BAME (MSM, Split),0.20,11,128,1905.687
+secp160r1,BAME (MSM, Split),0.20,12,128,1779.142
+secp160r1,BAME (MSM, Split),0.20,13,128,1875.379
+secp160r1,BAME (MSM, Split),0.20,14,128,1908.433
+secp160r1,BAME (MSM, Split),0.20,15,128,1900.432
+secp160r1,BAME (MSM, Split),0.20,16,128,2024.894
+secp160r1,BAME (MSM, Split),0.20,17,128,1837.639
+secp160r1,BAME (MSM, Split),0.20,18,128,1846.588
+secp160r1,BAME (MSM, Split),0.20,19,128,1847.491
+secp160r1,BAME (MSM, Split),0.20,20,128,1915.421
+secp160r1,BAME (MSM, Split),0.20,21,128,1910.935
+secp160r1,BAME (MSM, Split),0.20,22,128,1861.348
+secp160r1,BAME (MSM, Split),0.20,23,128,1883.170
+secp160r1,BAME (MSM, Split),0.20,24,128,1880.184
+secp160r1,BAME (MSM, Split),0.20,25,128,1919.061
+secp160r1,BAME (MSM, Split),0.20,26,128,1950.473
+secp160r1,BAME (MSM, Split),0.20,27,128,1815.884
+secp160r1,BAME (MSM, Split),0.20,28,128,1817.534
+secp160r1,BAME (MSM, Split),0.20,29,128,1719.922
+secp160r1,PPT-CLAMA (Ind.),0.00,0,1,2162.637
+secp160r1,PPT-CLAMA (Ind.),0.00,1,1,2145.707
+secp160r1,PPT-CLAMA (Ind.),0.00,2,1,2146.895
+secp160r1,PPT-CLAMA (Ind.),0.00,3,1,2096.024
+secp160r1,PPT-CLAMA (Ind.),0.00,4,1,2151.984
+secp160r1,PPT-CLAMA (Ind.),0.00,5,1,2154.737
+secp160r1,PPT-CLAMA (Ind.),0.00,6,1,2168.646
+secp160r1,PPT-CLAMA (Ind.),0.00,7,1,2172.032
+secp160r1,PPT-CLAMA (Ind.),0.00,8,1,2169.602
+secp160r1,PPT-CLAMA (Ind.),0.00,9,1,2161.907
+secp160r1,PPT-CLAMA (Ind.),0.00,10,1,2167.838
+secp160r1,PPT-CLAMA (Ind.),0.00,11,1,2168.903
+secp160r1,PPT-CLAMA (Ind.),0.00,12,1,2149.238
+secp160r1,PPT-CLAMA (Ind.),0.00,13,1,2149.129
+secp160r1,PPT-CLAMA (Ind.),0.00,14,1,2156.879
+secp160r1,PPT-CLAMA (Ind.),0.00,15,1,2159.864
+secp160r1,PPT-CLAMA (Ind.),0.00,16,1,2159.281
+secp160r1,PPT-CLAMA (Ind.),0.00,17,1,2165.967
+secp160r1,PPT-CLAMA (Ind.),0.00,18,1,2167.544
+secp160r1,PPT-CLAMA (Ind.),0.00,19,1,2155.463
+secp160r1,PPT-CLAMA (Ind.),0.00,20,1,2143.551
+secp160r1,PPT-CLAMA (Ind.),0.00,21,1,2123.988
+secp160r1,PPT-CLAMA (Ind.),0.00,22,1,2164.722
+secp160r1,PPT-CLAMA (Ind.),0.00,23,1,2165.931
+secp160r1,PPT-CLAMA (Ind.),0.00,24,1,1800.535
+secp160r1,PPT-CLAMA (Ind.),0.00,25,1,2135.504
+secp160r1,PPT-CLAMA (Ind.),0.00,26,1,2154.991
+secp160r1,PPT-CLAMA (Ind.),0.00,27,1,2158.480
+secp160r1,PPT-CLAMA (Ind.),0.00,28,1,2160.739
+secp160r1,PPT-CLAMA (Ind.),0.00,29,1,2158.625
+secp160r1,PPT-CLAMA (Ind.),0.05,0,1,2094.241
+secp160r1,PPT-CLAMA (Ind.),0.05,1,1,2094.672
+secp160r1,PPT-CLAMA (Ind.),0.05,2,1,2092.840
+secp160r1,PPT-CLAMA (Ind.),0.05,3,1,2095.212
+secp160r1,PPT-CLAMA (Ind.),0.05,4,1,2097.409
+secp160r1,PPT-CLAMA (Ind.),0.05,5,1,2102.035
+secp160r1,PPT-CLAMA (Ind.),0.05,6,1,2098.816
+secp160r1,PPT-CLAMA (Ind.),0.05,7,1,2103.049
+secp160r1,PPT-CLAMA (Ind.),0.05,8,1,2098.022
+secp160r1,PPT-CLAMA (Ind.),0.05,9,1,2085.577
+secp160r1,PPT-CLAMA (Ind.),0.05,10,1,2084.366
+secp160r1,PPT-CLAMA (Ind.),0.05,11,1,2081.769
+secp160r1,PPT-CLAMA (Ind.),0.05,12,1,2104.428
+secp160r1,PPT-CLAMA (Ind.),0.05,13,1,2105.663
+secp160r1,PPT-CLAMA (Ind.),0.05,14,1,2105.263
+secp160r1,PPT-CLAMA (Ind.),0.05,15,1,2080.669
+secp160r1,PPT-CLAMA (Ind.),0.05,16,1,2092.445
+secp160r1,PPT-CLAMA (Ind.),0.05,17,1,2100.479
+secp160r1,PPT-CLAMA (Ind.),0.05,18,1,2102.614
+secp160r1,PPT-CLAMA (Ind.),0.05,19,1,2086.041
+secp160r1,PPT-CLAMA (Ind.),0.05,20,1,2094.205
+secp160r1,PPT-CLAMA (Ind.),0.05,21,1,2098.708
+secp160r1,PPT-CLAMA (Ind.),0.05,22,1,2103.775
+secp160r1,PPT-CLAMA (Ind.),0.05,23,1,2099.358
+secp160r1,PPT-CLAMA (Ind.),0.05,24,1,2082.658
+secp160r1,PPT-CLAMA (Ind.),0.05,25,1,2080.136
+secp160r1,PPT-CLAMA (Ind.),0.05,26,1,2079.250
+secp160r1,PPT-CLAMA (Ind.),0.05,27,1,2096.688
+secp160r1,PPT-CLAMA (Ind.),0.05,28,1,2097.301
+secp160r1,PPT-CLAMA (Ind.),0.05,29,1,2099.069
+secp160r1,PPT-CLAMA (Ind.),0.10,0,1,2007.261
+secp160r1,PPT-CLAMA (Ind.),0.10,1,1,2010.208
+secp160r1,PPT-CLAMA (Ind.),0.10,2,1,1983.306
+secp160r1,PPT-CLAMA (Ind.),0.10,3,1,2030.367
+secp160r1,PPT-CLAMA (Ind.),0.10,4,1,2024.256
+secp160r1,PPT-CLAMA (Ind.),0.10,5,1,2027.110
+secp160r1,PPT-CLAMA (Ind.),0.10,6,1,2024.256
+secp160r1,PPT-CLAMA (Ind.),0.10,7,1,1976.081
+secp160r1,PPT-CLAMA (Ind.),0.10,8,1,1947.601
+secp160r1,PPT-CLAMA (Ind.),0.10,9,1,1830.394
+secp160r1,PPT-CLAMA (Ind.),0.10,10,1,1994.416
+secp160r1,PPT-CLAMA (Ind.),0.10,11,1,2015.210
+secp160r1,PPT-CLAMA (Ind.),0.10,12,1,2013.023
+secp160r1,PPT-CLAMA (Ind.),0.10,13,1,1921.342
+secp160r1,PPT-CLAMA (Ind.),0.10,14,1,1995.454
+secp160r1,PPT-CLAMA (Ind.),0.10,15,1,1996.354
+secp160r1,PPT-CLAMA (Ind.),0.10,16,1,2000.174
+secp160r1,PPT-CLAMA (Ind.),0.10,17,1,1994.831
+secp160r1,PPT-CLAMA (Ind.),0.10,18,1,1999.896
+secp160r1,PPT-CLAMA (Ind.),0.10,19,1,1990.446
+secp160r1,PPT-CLAMA (Ind.),0.10,20,1,2030.045
+secp160r1,PPT-CLAMA (Ind.),0.10,21,1,2020.948
+secp160r1,PPT-CLAMA (Ind.),0.10,22,1,2010.771
+secp160r1,PPT-CLAMA (Ind.),0.10,23,1,2012.988
+secp160r1,PPT-CLAMA (Ind.),0.10,24,1,1998.610
+secp160r1,PPT-CLAMA (Ind.),0.10,25,1,1987.625
+secp160r1,PPT-CLAMA (Ind.),0.10,26,1,2009.401
+secp160r1,PPT-CLAMA (Ind.),0.10,27,1,2009.962
+secp160r1,PPT-CLAMA (Ind.),0.10,28,1,1960.885
+secp160r1,PPT-CLAMA (Ind.),0.10,29,1,1982.246
+secp160r1,PPT-CLAMA (Ind.),0.15,0,1,1927.873
+secp160r1,PPT-CLAMA (Ind.),0.15,1,1,1928.350
+secp160r1,PPT-CLAMA (Ind.),0.15,2,1,1885.096
+secp160r1,PPT-CLAMA (Ind.),0.15,3,1,1910.236
+secp160r1,PPT-CLAMA (Ind.),0.15,4,1,1929.784
+secp160r1,PPT-CLAMA (Ind.),0.15,5,1,1869.031
+secp160r1,PPT-CLAMA (Ind.),0.15,6,1,1876.269
+secp160r1,PPT-CLAMA (Ind.),0.15,7,1,1931.118
+secp160r1,PPT-CLAMA (Ind.),0.15,8,1,1950.574
+secp160r1,PPT-CLAMA (Ind.),0.15,9,1,1865.640
+secp160r1,PPT-CLAMA (Ind.),0.15,10,1,1904.063
+secp160r1,PPT-CLAMA (Ind.),0.15,11,1,1944.796
+secp160r1,PPT-CLAMA (Ind.),0.15,12,1,1941.575
+secp160r1,PPT-CLAMA (Ind.),0.15,13,1,1880.478
+secp160r1,PPT-CLAMA (Ind.),0.15,14,1,1933.687
+secp160r1,PPT-CLAMA (Ind.),0.15,15,1,1936.538
+secp160r1,PPT-CLAMA (Ind.),0.15,16,1,1932.145
+secp160r1,PPT-CLAMA (Ind.),0.15,17,1,1924.673
+secp160r1,PPT-CLAMA (Ind.),0.15,18,1,1922.941
+secp160r1,PPT-CLAMA (Ind.),0.15,19,1,1871.405
+secp160r1,PPT-CLAMA (Ind.),0.15,20,1,1914.834
+secp160r1,PPT-CLAMA (Ind.),0.15,21,1,1923.043
+secp160r1,PPT-CLAMA (Ind.),0.15,22,1,1931.836
+secp160r1,PPT-CLAMA (Ind.),0.15,23,1,1876.657
+secp160r1,PPT-CLAMA (Ind.),0.15,24,1,1923.586
+secp160r1,PPT-CLAMA (Ind.),0.15,25,1,1919.487
+secp160r1,PPT-CLAMA (Ind.),0.15,26,1,1919.961
+secp160r1,PPT-CLAMA (Ind.),0.15,27,1,1907.762
+secp160r1,PPT-CLAMA (Ind.),0.15,28,1,1913.221
+secp160r1,PPT-CLAMA (Ind.),0.15,29,1,1916.484
+secp160r1,PPT-CLAMA (Ind.),0.20,0,1,1829.137
+secp160r1,PPT-CLAMA (Ind.),0.20,1,1,1827.990
+secp160r1,PPT-CLAMA (Ind.),0.20,2,1,1830.450
+secp160r1,PPT-CLAMA (Ind.),0.20,3,1,1794.953
+secp160r1,PPT-CLAMA (Ind.),0.20,4,1,1834.169
+secp160r1,PPT-CLAMA (Ind.),0.20,5,1,1834.763
+secp160r1,PPT-CLAMA (Ind.),0.20,6,1,1833.741
+secp160r1,PPT-CLAMA (Ind.),0.20,7,1,1795.553
+secp160r1,PPT-CLAMA (Ind.),0.20,8,1,1840.524
+secp160r1,PPT-CLAMA (Ind.),0.20,9,1,1840.923
+secp160r1,PPT-CLAMA (Ind.),0.20,10,1,1793.344
+secp160r1,PPT-CLAMA (Ind.),0.20,11,1,1843.518
+secp160r1,PPT-CLAMA (Ind.),0.20,12,1,1856.098
+secp160r1,PPT-CLAMA (Ind.),0.20,13,1,1829.137
+secp160r1,PPT-CLAMA (Ind.),0.20,14,1,1791.674
+secp160r1,PPT-CLAMA (Ind.),0.20,15,1,1841.321
+secp160r1,PPT-CLAMA (Ind.),0.20,16,1,1845.820
+secp160r1,PPT-CLAMA (Ind.),0.20,17,1,1847.860
+secp160r1,PPT-CLAMA (Ind.),0.20,18,1,1846.321
+secp160r1,PPT-CLAMA (Ind.),0.20,19,1,1855.929
+secp160r1,PPT-CLAMA (Ind.),0.20,20,1,1865.774
+secp160r1,PPT-CLAMA (Ind.),0.20,21,1,1857.281
+secp160r1,PPT-CLAMA (Ind.),0.20,22,1,1837.010
+secp160r1,PPT-CLAMA (Ind.),0.20,23,1,1840.923
+secp160r1,PPT-CLAMA (Ind.),0.20,24,1,1843.418
+secp160r1,PPT-CLAMA (Ind.),0.20,25,1,1843.118
+secp160r1,PPT-CLAMA (Ind.),0.20,26,1,1833.049
+secp160r1,PPT-CLAMA (Ind.),0.20,27,1,1838.998
+secp160r1,PPT-CLAMA (Ind.),0.20,28,1,1838.103
+secp160r1,PPT-CLAMA (Ind.),0.20,29,1,1742.756
+secp224r1,Ours (Ind.),0.00,0,1,5056.490
+secp224r1,Ours (MSM, Split),0.00,0,128,6666.667
+secp224r1,Ours (MSM, Adapt.),0.00,0,128,6684.771
+secp224r1,Ours (Ind.),0.00,1,1,5050.306
+secp224r1,Ours (MSM, Split),0.00,1,128,6672.227
+secp224r1,Ours (MSM, Adapt.),0.00,1,128,6683.724
+secp224r1,Ours (Ind.),0.00,2,1,5059.889
+secp224r1,Ours (MSM, Split),0.00,2,128,6681.631
+secp224r1,Ours (MSM, Adapt.),0.00,2,128,6682.677
+secp224r1,Ours (Ind.),0.00,3,1,5053.296
+secp224r1,Ours (MSM, Split),0.00,3,128,6672.575
+secp224r1,Ours (MSM, Adapt.),0.00,3,128,6675.359
+secp224r1,Ours (Ind.),0.00,4,1,5061.890
+secp224r1,Ours (MSM, Split),0.00,4,128,6675.010
+secp224r1,Ours (MSM, Adapt.),0.00,4,128,6684.073
+secp224r1,Ours (Ind.),0.00,5,1,5060.089
+secp224r1,Ours (MSM, Split),0.00,5,128,6683.375
+secp224r1,Ours (MSM, Adapt.),0.00,5,128,6684.422
+secp224r1,Ours (Ind.),0.00,6,1,5057.889
+secp224r1,Ours (MSM, Split),0.00,6,128,6672.923
+secp224r1,Ours (MSM, Adapt.),0.00,6,128,6673.270
+secp224r1,Ours (Ind.),0.00,7,1,5061.289
+secp224r1,Ours (MSM, Split),0.00,7,128,6681.631
+secp224r1,Ours (MSM, Adapt.),0.00,7,128,6674.314
+secp224r1,Ours (Ind.),0.00,8,1,5063.091
+secp224r1,Ours (MSM, Split),0.00,8,128,6681.980
+secp224r1,Ours (MSM, Adapt.),0.00,8,128,6685.120
+secp224r1,Ours (Ind.),0.00,9,1,5064.694
+secp224r1,Ours (MSM, Split),0.00,9,128,6687.216
+secp224r1,Ours (MSM, Adapt.),0.00,9,128,6683.724
+secp224r1,Ours (Ind.),0.00,10,1,5059.889
+secp224r1,Ours (MSM, Split),0.00,10,128,6664.237
+secp224r1,Ours (MSM, Adapt.),0.00,10,128,6661.809
+secp224r1,Ours (Ind.),0.00,11,1,5055.891
+secp224r1,Ours (MSM, Split),0.00,11,128,6680.585
+secp224r1,Ours (MSM, Adapt.),0.00,11,128,6681.631
+secp224r1,Ours (Ind.),0.00,12,1,5064.694
+secp224r1,Ours (MSM, Split),0.00,12,128,6686.517
+secp224r1,Ours (MSM, Adapt.),0.00,12,128,6687.565
+secp224r1,Ours (Ind.),0.00,13,1,5050.306
+secp224r1,Ours (MSM, Split),0.00,13,128,6661.116
+secp224r1,Ours (MSM, Adapt.),0.00,13,128,6659.383
+secp224r1,Ours (Ind.),0.00,14,1,5056.690
+secp224r1,Ours (MSM, Split),0.00,14,128,6661.809
+secp224r1,Ours (MSM, Adapt.),0.00,14,128,6668.403
+secp224r1,Ours (Ind.),0.00,15,1,5063.692
+secp224r1,Ours (MSM, Split),0.00,15,128,6675.010
+secp224r1,Ours (MSM, Adapt.),0.00,15,128,6676.055
+secp224r1,Ours (Ind.),0.00,16,1,5050.306
+secp224r1,Ours (MSM, Split),0.00,16,128,6668.403
+secp224r1,Ours (MSM, Adapt.),0.00,16,128,6661.809
+secp224r1,Ours (Ind.),0.00,17,1,5056.091
+secp224r1,Ours (MSM, Split),0.00,17,128,6672.227
+secp224r1,Ours (MSM, Adapt.),0.00,17,128,6671.879
+secp224r1,Ours (Ind.),0.00,18,1,5061.689
+secp224r1,Ours (MSM, Split),0.00,18,128,6669.793
+secp224r1,Ours (MSM, Adapt.),0.00,18,128,6670.141
+secp224r1,Ours (Ind.),0.00,19,1,5062.290
+secp224r1,Ours (MSM, Split),0.00,19,128,6676.403
+secp224r1,Ours (MSM, Adapt.),0.00,19,128,6674.662
+secp224r1,Ours (Ind.),0.00,20,1,5062.490
+secp224r1,Ours (MSM, Split),0.00,20,128,6678.842
+secp224r1,Ours (MSM, Adapt.),0.00,20,128,6680.933
+secp224r1,Ours (Ind.),0.00,21,1,5063.892
+secp224r1,Ours (MSM, Split),0.00,21,128,6681.631
+secp224r1,Ours (MSM, Adapt.),0.00,21,128,6679.190
+secp224r1,Ours (Ind.),0.00,22,1,5059.489
+secp224r1,Ours (MSM, Split),0.00,22,128,6656.612
+secp224r1,Ours (MSM, Adapt.),0.00,22,128,6647.969
+secp224r1,Ours (Ind.),0.00,23,1,5017.050
+secp224r1,Ours (MSM, Split),0.00,23,128,6641.415
+secp224r1,Ours (MSM, Adapt.),0.00,23,128,6626.974
+secp224r1,Ours (Ind.),0.00,24,1,5014.495
+secp224r1,Ours (MSM, Split),0.00,24,128,6624.916
+secp224r1,Ours (MSM, Adapt.),0.00,24,128,6630.750
+secp224r1,Ours (Ind.),0.00,25,1,5034.019
+secp224r1,Ours (MSM, Split),0.00,25,128,6631.094
+secp224r1,Ours (MSM, Adapt.),0.00,25,128,6635.906
+secp224r1,Ours (Ind.),0.00,26,1,5019.017
+secp224r1,Ours (MSM, Split),0.00,26,128,6658.690
+secp224r1,Ours (MSM, Adapt.),0.00,26,128,6664.584
+secp224r1,Ours (Ind.),0.00,27,1,5052.299
+secp224r1,Ours (MSM, Split),0.00,27,128,6668.751
+secp224r1,Ours (MSM, Adapt.),0.00,27,128,6670.141
+secp224r1,Ours (Ind.),0.00,28,1,5060.489
+secp224r1,Ours (MSM, Split),0.00,28,128,6680.585
+secp224r1,Ours (MSM, Adapt.),0.00,28,128,6681.980
+secp224r1,Ours (Ind.),0.00,29,1,5021.577
+secp224r1,Ours (MSM, Split),0.00,29,128,6629.376
+secp224r1,Ours (MSM, Adapt.),0.00,29,128,6622.859
+secp224r1,Ours (Ind.),0.05,0,1,4890.564
+secp224r1,Ours (MSM, Split),0.05,0,128,4237.877
+secp224r1,Ours (MSM, Adapt.),0.05,0,4,5555.050
+secp224r1,Ours (Ind.),0.05,1,1,4889.780
+secp224r1,Ours (MSM, Split),0.05,1,128,3879.667
+secp224r1,Ours (MSM, Adapt.),0.05,1,4,5656.004
+secp224r1,Ours (Ind.),0.05,2,1,4891.544
+secp224r1,Ours (MSM, Split),0.05,2,128,3945.411
+secp224r1,Ours (MSM, Adapt.),0.05,2,4,5654.955
+secp224r1,Ours (Ind.),0.05,3,1,4892.329
+secp224r1,Ours (MSM, Split),0.05,3,128,4097.535
+secp224r1,Ours (MSM, Adapt.),0.05,3,4,5733.352
+secp224r1,Ours (Ind.),0.05,4,1,4891.152
+secp224r1,Ours (MSM, Split),0.05,4,128,3624.695
+secp224r1,Ours (MSM, Adapt.),0.05,4,4,5654.693
+secp224r1,Ours (Ind.),0.05,5,1,4880.781
+secp224r1,Ours (MSM, Split),0.05,5,128,3668.842
+secp224r1,Ours (MSM, Adapt.),0.05,5,4,5580.459
+secp224r1,Ours (Ind.),0.05,6,1,4891.936
+secp224r1,Ours (MSM, Split),0.05,6,128,3674.367
+secp224r1,Ours (MSM, Adapt.),0.05,6,4,5579.949
+secp224r1,Ours (Ind.),0.05,7,1,4892.132
+secp224r1,Ours (MSM, Split),0.05,7,128,3809.286
+secp224r1,Ours (MSM, Adapt.),0.05,7,4,5579.949
+secp224r1,Ours (Ind.),0.05,8,1,4890.760
+secp224r1,Ours (MSM, Split),0.05,8,128,3617.065
+secp224r1,Ours (MSM, Adapt.),0.05,8,4,5579.438
+secp224r1,Ours (Ind.),0.05,9,1,4892.525
+secp224r1,Ours (MSM, Split),0.05,9,128,3596.910
+secp224r1,Ours (MSM, Adapt.),0.05,9,4,5579.694
+secp224r1,Ours (Ind.),0.05,10,1,4886.450
+secp224r1,Ours (MSM, Split),0.05,10,128,3677.801
+secp224r1,Ours (MSM, Adapt.),0.05,10,4,5578.928
+secp224r1,Ours (Ind.),0.05,11,1,4891.152
+secp224r1,Ours (MSM, Split),0.05,11,128,3574.777
+secp224r1,Ours (MSM, Adapt.),0.05,11,4,5578.673
+secp224r1,Ours (Ind.),0.05,12,1,4891.348
+secp224r1,Ours (MSM, Split),0.05,12,128,3645.927
+secp224r1,Ours (MSM, Adapt.),0.05,12,4,5578.418
+secp224r1,Ours (Ind.),0.05,13,1,4887.233
+secp224r1,Ours (MSM, Split),0.05,13,128,3587.286
+secp224r1,Ours (MSM, Adapt.),0.05,13,4,5579.438
+secp224r1,Ours (Ind.),0.05,14,1,4891.740
+secp224r1,Ours (MSM, Split),0.05,14,128,3649.198
+secp224r1,Ours (MSM, Adapt.),0.05,14,4,5578.928
+secp224r1,Ours (Ind.),0.05,15,1,4891.152
+secp224r1,Ours (MSM, Split),0.05,15,128,3642.117
+secp224r1,Ours (MSM, Adapt.),0.05,15,4,5653.383
+secp224r1,Ours (Ind.),0.05,16,1,4890.564
+secp224r1,Ours (MSM, Split),0.05,16,128,4022.818
+secp224r1,Ours (MSM, Adapt.),0.05,16,4,5649.718
+secp224r1,Ours (Ind.),0.05,17,1,4897.435
+secp224r1,Ours (MSM, Split),0.05,17,128,3835.995
+secp224r1,Ours (MSM, Adapt.),0.05,17,4,5581.480
+secp224r1,Ours (Ind.),0.05,18,1,4895.077
+secp224r1,Ours (MSM, Split),0.05,18,128,3922.703
+secp224r1,Ours (MSM, Adapt.),0.05,18,4,5652.073
+secp224r1,Ours (Ind.),0.05,19,1,4897.631
+secp224r1,Ours (MSM, Split),0.05,19,128,4063.281
+secp224r1,Ours (MSM, Adapt.),0.05,19,4,5737.127
+secp224r1,Ours (Ind.),0.05,20,1,4896.845
+secp224r1,Ours (MSM, Split),0.05,20,128,3739.578
+secp224r1,Ours (MSM, Adapt.),0.05,20,4,5584.035
+secp224r1,Ours (Ind.),0.05,21,1,4897.435
+secp224r1,Ours (MSM, Split),0.05,21,128,3677.911
+secp224r1,Ours (MSM, Adapt.),0.05,21,4,5579.438
+secp224r1,Ours (Ind.),0.05,22,1,4894.291
+secp224r1,Ours (MSM, Split),0.05,22,128,3587.919
+secp224r1,Ours (MSM, Adapt.),0.05,22,4,5583.268
+secp224r1,Ours (Ind.),0.05,23,1,4895.666
+secp224r1,Ours (MSM, Split),0.05,23,128,3710.575
+secp224r1,Ours (MSM, Adapt.),0.05,23,4,5580.459
+secp224r1,Ours (Ind.),0.05,24,1,4898.615
+secp224r1,Ours (MSM, Split),0.05,24,128,3701.569
+secp224r1,Ours (MSM, Adapt.),0.05,24,4,5582.502
+secp224r1,Ours (Ind.),0.05,25,1,4890.564
+secp224r1,Ours (MSM, Split),0.05,25,128,3693.165
+secp224r1,Ours (MSM, Adapt.),0.05,25,4,5657.840
+secp224r1,Ours (Ind.),0.05,26,1,4887.037
+secp224r1,Ours (MSM, Split),0.05,26,128,3819.303
+secp224r1,Ours (MSM, Adapt.),0.05,26,4,5571.031
+secp224r1,Ours (Ind.),0.05,27,1,4895.273
+secp224r1,Ours (MSM, Split),0.05,27,128,3935.357
+secp224r1,Ours (MSM, Adapt.),0.05,27,4,5653.645
+secp224r1,Ours (Ind.),0.05,28,1,4896.845
+secp224r1,Ours (MSM, Split),0.05,28,128,3823.852
+secp224r1,Ours (MSM, Adapt.),0.05,28,4,5584.546
+secp224r1,Ours (Ind.),0.05,29,1,4897.042
+secp224r1,Ours (MSM, Split),0.05,29,128,3957.313
+secp224r1,Ours (MSM, Adapt.),0.05,29,4,5579.438
+secp224r1,Ours (Ind.),0.10,0,1,4697.521
+secp224r1,Ours (MSM, Split),0.10,0,128,3303.079
+secp224r1,Ours (MSM, Adapt.),0.10,0,2,5053.834
+secp224r1,Ours (Ind.),0.10,1,1,4697.329
+secp224r1,Ours (MSM, Split),0.10,1,128,3170.315
+secp224r1,Ours (MSM, Adapt.),0.10,1,2,5049.396
+secp224r1,Ours (Ind.),0.10,2,1,4674.987
+secp224r1,Ours (MSM, Split),0.10,2,128,3119.490
+secp224r1,Ours (MSM, Adapt.),0.10,2,2,4999.131
+secp224r1,Ours (Ind.),0.10,3,1,4687.755
+secp224r1,Ours (MSM, Split),0.10,3,128,3106.849
+secp224r1,Ours (MSM, Adapt.),0.10,3,2,5010.457
+secp224r1,Ours (Ind.),0.10,4,1,4692.154
+secp224r1,Ours (MSM, Split),0.10,4,128,3132.064
+secp224r1,Ours (MSM, Adapt.),0.10,4,2,5015.483
+secp224r1,Ours (Ind.),0.10,5,1,4691.388
+secp224r1,Ours (MSM, Split),0.10,5,128,3099.062
+secp224r1,Ours (MSM, Adapt.),0.10,5,2,5047.402
+secp224r1,Ours (Ind.),0.10,6,1,4692.154
+secp224r1,Ours (MSM, Split),0.10,6,128,3067.076
+secp224r1,Ours (MSM, Adapt.),0.10,6,2,5016.795
+secp224r1,Ours (Ind.),0.10,7,1,4690.623
+secp224r1,Ours (MSM, Split),0.10,7,128,3120.082
+secp224r1,Ours (MSM, Adapt.),0.10,7,2,5015.701
+secp224r1,Ours (Ind.),0.10,8,1,4693.494
+secp224r1,Ours (MSM, Split),0.10,8,128,3107.940
+secp224r1,Ours (MSM, Adapt.),0.10,8,2,5016.795
+secp224r1,Ours (Ind.),0.10,9,1,4691.771
+secp224r1,Ours (MSM, Split),0.10,9,128,3108.864
+secp224r1,Ours (MSM, Adapt.),0.10,9,2,5046.294
+secp224r1,Ours (Ind.),0.10,10,1,4691.771
+secp224r1,Ours (MSM, Split),0.10,10,128,3038.550
+secp224r1,Ours (MSM, Adapt.),0.10,10,2,5014.608
+secp224r1,Ours (Ind.),0.10,11,1,4695.411
+secp224r1,Ours (MSM, Split),0.10,11,128,3141.561
+secp224r1,Ours (MSM, Adapt.),0.10,11,2,5049.175
+secp224r1,Ours (Ind.),0.10,12,1,4696.369
+secp224r1,Ours (MSM, Split),0.10,12,128,3093.394
+secp224r1,Ours (MSM, Adapt.),0.10,12,2,5044.081
+secp224r1,Ours (Ind.),0.10,13,1,4696.370
+secp224r1,Ours (MSM, Split),0.10,13,128,3089.654
+secp224r1,Ours (MSM, Adapt.),0.10,13,2,5018.766
+secp224r1,Ours (Ind.),0.10,14,1,4695.986
+secp224r1,Ours (MSM, Split),0.10,14,128,3152.672
+secp224r1,Ours (MSM, Adapt.),0.10,14,2,5007.620
+secp224r1,Ours (Ind.),0.10,15,1,4345.854
+secp224r1,Ours (MSM, Split),0.10,15,128,2947.358
+secp224r1,Ours (MSM, Adapt.),0.10,15,2,3413.577
+secp224r1,Ours (Ind.),0.10,16,1,4678.410
+secp224r1,Ours (MSM, Split),0.10,16,128,3098.478
+secp224r1,Ours (MSM, Adapt.),0.10,16,2,5003.045
+secp224r1,Ours (Ind.),0.10,17,1,4688.710
+secp224r1,Ours (MSM, Split),0.10,17,128,3140.875
+secp224r1,Ours (MSM, Adapt.),0.10,17,2,5050.727
+secp224r1,Ours (Ind.),0.10,18,1,4694.261
+secp224r1,Ours (MSM, Split),0.10,18,128,3236.428
+secp224r1,Ours (MSM, Adapt.),0.10,18,2,5050.283
+secp224r1,Ours (Ind.),0.10,19,1,4682.220
+secp224r1,Ours (MSM, Split),0.10,19,128,2945.999
+secp224r1,Ours (MSM, Adapt.),0.10,19,2,4854.369
+secp224r1,Ours (Ind.),0.10,20,1,4648.906
+secp224r1,Ours (MSM, Split),0.10,20,128,3096.809
+secp224r1,Ours (MSM, Adapt.),0.10,20,2,4999.565
+secp224r1,Ours (Ind.),0.10,21,1,4656.625
+secp224r1,Ours (MSM, Split),0.10,21,128,3034.781
+secp224r1,Ours (MSM, Adapt.),0.10,21,2,4995.222
+secp224r1,Ours (Ind.),0.10,22,1,4663.423
+secp224r1,Ours (MSM, Split),0.10,22,128,3294.374
+secp224r1,Ours (MSM, Adapt.),0.10,22,2,5000.000
+secp224r1,Ours (Ind.),0.10,23,1,4685.654
+secp224r1,Ours (MSM, Split),0.10,23,128,3176.269
+secp224r1,Ours (MSM, Adapt.),0.10,23,2,5005.005
+secp224r1,Ours (Ind.),0.10,24,1,4686.609
+secp224r1,Ours (MSM, Split),0.10,24,128,3132.747
+secp224r1,Ours (MSM, Adapt.),0.10,24,2,5006.530
+secp224r1,Ours (Ind.),0.10,25,1,4686.800
+secp224r1,Ours (MSM, Split),0.10,25,128,3023.769
+secp224r1,Ours (MSM, Adapt.),0.10,25,2,5009.365
+secp224r1,Ours (Ind.),0.10,26,1,4696.945
+secp224r1,Ours (MSM, Split),0.10,26,128,3087.911
+secp224r1,Ours (MSM, Adapt.),0.10,26,2,5017.452
+secp224r1,Ours (Ind.),0.10,27,1,4698.096
+secp224r1,Ours (MSM, Split),0.10,27,128,3185.684
+secp224r1,Ours (MSM, Adapt.),0.10,27,2,5018.985
+secp224r1,Ours (Ind.),0.10,28,1,4698.480
+secp224r1,Ours (MSM, Split),0.10,28,128,3046.761
+secp224r1,Ours (MSM, Adapt.),0.10,28,2,5018.328
+secp224r1,Ours (Ind.),0.10,29,1,4696.945
+secp224r1,Ours (MSM, Split),0.10,29,128,3180.574
+secp224r1,Ours (MSM, Adapt.),0.10,29,2,5017.452
+secp224r1,Ours (Ind.),0.15,0,1,4518.697
+secp224r1,Ours (MSM, Split),0.15,0,128,2817.265
+secp224r1,Ours (MSM, Adapt.),0.15,0,2,4707.610
+secp224r1,Ours (Ind.),0.15,1,1,4369.788
+secp224r1,Ours (MSM, Split),0.15,1,128,3036.888
+secp224r1,Ours (MSM, Adapt.),0.15,1,2,4677.509
+secp224r1,Ours (Ind.),0.15,2,1,4512.710
+secp224r1,Ours (MSM, Split),0.15,2,128,2958.660
+secp224r1,Ours (MSM, Adapt.),0.15,2,2,4673.098
+secp224r1,Ours (Ind.),0.15,3,1,4514.205
+secp224r1,Ours (MSM, Split),0.15,3,128,2713.198
+secp224r1,Ours (MSM, Adapt.),0.15,3,2,4668.094
+secp224r1,Ours (Ind.),0.15,4,1,4485.781
+secp224r1,Ours (MSM, Split),0.15,4,128,2833.303
+secp224r1,Ours (MSM, Adapt.),0.15,4,2,4762.945
+secp224r1,Ours (Ind.),0.15,5,1,4514.953
+secp224r1,Ours (MSM, Split),0.15,5,128,2733.954
+secp224r1,Ours (MSM, Adapt.),0.15,5,2,4682.734
+secp224r1,Ours (Ind.),0.15,6,1,4516.076
+secp224r1,Ours (MSM, Split),0.15,6,128,2769.661
+secp224r1,Ours (MSM, Adapt.),0.15,6,2,4711.069
+secp224r1,Ours (Ind.),0.15,7,1,4512.523
+secp224r1,Ours (MSM, Split),0.15,7,128,2756.563
+secp224r1,Ours (MSM, Adapt.),0.15,7,2,4680.120
+secp224r1,Ours (Ind.),0.15,8,1,4514.766
+secp224r1,Ours (MSM, Split),0.15,8,128,2768.887
+secp224r1,Ours (MSM, Adapt.),0.15,8,2,4678.915
+secp224r1,Ours (Ind.),0.15,9,1,4512.150
+secp224r1,Ours (MSM, Split),0.15,9,128,2866.384
+secp224r1,Ours (MSM, Adapt.),0.15,9,2,4656.528
+secp224r1,Ours (Ind.),0.15,10,1,4506.553
+secp224r1,Ours (MSM, Split),0.15,10,128,2756.214
+secp224r1,Ours (MSM, Adapt.),0.15,10,2,4669.494
+secp224r1,Ours (Ind.),0.15,11,1,4512.150
+secp224r1,Ours (MSM, Split),0.15,11,128,2727.796
+secp224r1,Ours (MSM, Adapt.),0.15,11,2,4694.027
+secp224r1,Ours (Ind.),0.15,12,1,4509.723
+secp224r1,Ours (MSM, Split),0.15,12,128,2741.931
+secp224r1,Ours (MSM, Adapt.),0.15,12,2,4667.694
+secp224r1,Ours (Ind.),0.15,13,1,4515.327
+secp224r1,Ours (MSM, Split),0.15,13,128,2749.540
+secp224r1,Ours (MSM, Adapt.),0.15,13,2,4706.390
+secp224r1,Ours (Ind.),0.15,14,1,4514.953
+secp224r1,Ours (MSM, Split),0.15,14,128,2742.897
+secp224r1,Ours (MSM, Adapt.),0.15,14,2,4680.120
+secp224r1,Ours (Ind.),0.15,15,1,4510.096
+secp224r1,Ours (MSM, Split),0.15,15,128,2782.600
+secp224r1,Ours (MSM, Adapt.),0.15,15,2,4708.830
+secp224r1,Ours (Ind.),0.15,16,1,4522.634
+secp224r1,Ours (MSM, Split),0.15,16,128,2900.247
+secp224r1,Ours (MSM, Adapt.),0.15,16,2,4743.049
+secp224r1,Ours (Ind.),0.15,17,1,4502.458
+secp224r1,Ours (MSM, Split),0.15,17,128,2765.655
+secp224r1,Ours (MSM, Adapt.),0.15,17,2,4675.904
+secp224r1,Ours (Ind.),0.15,18,1,4510.843
+secp224r1,Ours (MSM, Split),0.15,18,128,2828.010
+secp224r1,Ours (MSM, Adapt.),0.15,18,2,4674.099
+secp224r1,Ours (Ind.),0.15,19,1,4513.458
+secp224r1,Ours (MSM, Split),0.15,19,128,2827.277
+secp224r1,Ours (MSM, Adapt.),0.15,19,2,4705.171
+secp224r1,Ours (Ind.),0.15,20,1,4459.172
+secp224r1,Ours (MSM, Split),0.15,20,128,2776.221
+secp224r1,Ours (MSM, Adapt.),0.15,20,2,4675.102
+secp224r1,Ours (Ind.),0.15,21,1,4500.413
+secp224r1,Ours (MSM, Split),0.15,21,128,2805.663
+secp224r1,Ours (MSM, Adapt.),0.15,21,2,4690.189
+secp224r1,Ours (Ind.),0.15,22,1,4520.758
+secp224r1,Ours (MSM, Split),0.15,22,128,2774.031
+secp224r1,Ours (MSM, Adapt.),0.15,22,2,4682.131
+secp224r1,Ours (Ind.),0.15,23,1,4521.696
+secp224r1,Ours (MSM, Split),0.15,23,128,2900.016
+secp224r1,Ours (MSM, Adapt.),0.15,23,2,4712.495
+secp224r1,Ours (Ind.),0.15,24,1,4520.571
+secp224r1,Ours (MSM, Split),0.15,24,128,2844.616
+secp224r1,Ours (MSM, Adapt.),0.15,24,2,4773.792
+secp224r1,Ours (Ind.),0.15,25,1,4521.883
+secp224r1,Ours (MSM, Split),0.15,25,128,2755.587
+secp224r1,Ours (MSM, Adapt.),0.15,25,2,4652.950
+secp224r1,Ours (Ind.),0.15,26,1,4520.946
+secp224r1,Ours (MSM, Split),0.15,26,128,2864.953
+secp224r1,Ours (MSM, Adapt.),0.15,26,2,4682.332
+secp224r1,Ours (Ind.),0.15,27,1,4522.071
+secp224r1,Ours (MSM, Split),0.15,27,128,2844.616
+secp224r1,Ours (MSM, Adapt.),0.15,27,2,4712.902
+secp224r1,Ours (Ind.),0.15,28,1,4522.634
+secp224r1,Ours (MSM, Split),0.15,28,128,2801.480
+secp224r1,Ours (MSM, Adapt.),0.15,28,2,4683.136
+secp224r1,Ours (Ind.),0.15,29,1,4522.634
+secp224r1,Ours (MSM, Split),0.15,29,128,2739.038
+secp224r1,Ours (MSM, Adapt.),0.15,29,2,4680.924
+secp224r1,Ours (Ind.),0.20,0,1,4309.252
+secp224r1,Ours (MSM, Split),0.20,0,128,2507.066
+secp224r1,Ours (MSM, Adapt.),0.20,0,1,4307.069
+secp224r1,Ours (Ind.),0.20,1,1,4307.614
+secp224r1,Ours (MSM, Split),0.20,1,128,2457.950
+secp224r1,Ours (MSM, Adapt.),0.20,1,1,4305.069
+secp224r1,Ours (Ind.),0.20,2,1,4307.069
+secp224r1,Ours (MSM, Split),0.20,2,128,2466.449
+secp224r1,Ours (MSM, Adapt.),0.20,2,1,4306.705
+secp224r1,Ours (Ind.),0.20,3,1,4307.251
+secp224r1,Ours (MSM, Split),0.20,3,128,2422.688
+secp224r1,Ours (MSM, Adapt.),0.20,3,1,4306.523
+secp224r1,Ours (Ind.),0.20,4,1,4306.341
+secp224r1,Ours (MSM, Split),0.20,4,128,2422.055
+secp224r1,Ours (MSM, Adapt.),0.20,4,1,4275.654
+secp224r1,Ours (Ind.),0.20,5,1,4298.900
+secp224r1,Ours (MSM, Split),0.20,5,128,2471.469
+secp224r1,Ours (MSM, Adapt.),0.20,5,1,4298.538
+secp224r1,Ours (Ind.),0.20,6,1,4302.890
+secp224r1,Ours (MSM, Split),0.20,6,128,2529.135
+secp224r1,Ours (MSM, Adapt.),0.20,6,1,4302.164
+secp224r1,Ours (Ind.),0.20,7,1,4299.987
+secp224r1,Ours (MSM, Split),0.20,7,128,2476.449
+secp224r1,Ours (MSM, Adapt.),0.20,7,1,4294.556
+secp224r1,Ours (Ind.),0.20,8,1,4297.994
+secp224r1,Ours (MSM, Split),0.20,8,128,2526.504
+secp224r1,Ours (MSM, Adapt.),0.20,8,1,4295.822
+secp224r1,Ours (Ind.),0.20,9,1,4302.708
+secp224r1,Ours (MSM, Split),0.20,9,128,2458.068
+secp224r1,Ours (MSM, Adapt.),0.20,9,1,4303.253
+secp224r1,Ours (Ind.),0.20,10,1,4302.708
+secp224r1,Ours (MSM, Split),0.20,10,128,2594.562
+secp224r1,Ours (MSM, Adapt.),0.20,10,1,4303.797
+secp224r1,Ours (Ind.),0.20,11,1,4302.708
+secp224r1,Ours (MSM, Split),0.20,11,128,2450.863
+secp224r1,Ours (MSM, Adapt.),0.20,11,1,4298.538
+secp224r1,Ours (Ind.),0.20,12,1,4300.169
+secp224r1,Ours (MSM, Split),0.20,12,128,2520.012
+secp224r1,Ours (MSM, Adapt.),0.20,12,1,4299.262
+secp224r1,Ours (Ind.),0.20,13,1,4300.350
+secp224r1,Ours (MSM, Split),0.20,13,128,2493.644
+secp224r1,Ours (MSM, Adapt.),0.20,13,1,4302.345
+secp224r1,Ours (Ind.),0.20,14,1,4301.801
+secp224r1,Ours (MSM, Split),0.20,14,128,2600.449
+secp224r1,Ours (MSM, Adapt.),0.20,14,1,4295.279
+secp224r1,Ours (Ind.),0.20,15,1,4297.632
+secp224r1,Ours (MSM, Split),0.20,15,128,2487.805
+secp224r1,Ours (MSM, Adapt.),0.20,15,1,4297.994
+secp224r1,Ours (Ind.),0.20,16,1,4302.345
+secp224r1,Ours (MSM, Split),0.20,16,128,2549.873
+secp224r1,Ours (MSM, Adapt.),0.20,16,1,4301.801
+secp224r1,Ours (Ind.),0.20,17,1,4300.713
+secp224r1,Ours (MSM, Split),0.20,17,128,2488.898
+secp224r1,Ours (MSM, Adapt.),0.20,17,1,4299.625
+secp224r1,Ours (Ind.),0.20,18,1,4297.270
+secp224r1,Ours (MSM, Split),0.20,18,128,2426.203
+secp224r1,Ours (MSM, Adapt.),0.20,18,1,4298.900
+secp224r1,Ours (Ind.),0.20,19,1,4145.836
+secp224r1,Ours (MSM, Split),0.20,19,128,2530.892
+secp224r1,Ours (MSM, Adapt.),0.20,19,1,4304.342
+secp224r1,Ours (Ind.),0.20,20,1,4298.900
+secp224r1,Ours (MSM, Split),0.20,20,128,2477.954
+secp224r1,Ours (MSM, Adapt.),0.20,20,1,4298.538
+secp224r1,Ours (Ind.),0.20,21,1,4302.890
+secp224r1,Ours (MSM, Split),0.20,21,128,2534.728
+secp224r1,Ours (MSM, Adapt.),0.20,21,1,4303.434
+secp224r1,Ours (Ind.),0.20,22,1,4299.444
+secp224r1,Ours (MSM, Split),0.20,22,128,2595.816
+secp224r1,Ours (MSM, Adapt.),0.20,22,1,4284.274
+secp224r1,Ours (Ind.),0.20,23,1,4286.615
+secp224r1,Ours (MSM, Split),0.20,23,128,2438.325
+secp224r1,Ours (MSM, Adapt.),0.20,23,1,4220.806
+secp224r1,Ours (Ind.),0.20,24,1,4289.319
+secp224r1,Ours (MSM, Split),0.20,24,128,2503.190
+secp224r1,Ours (MSM, Adapt.),0.20,24,1,4288.237
+secp224r1,Ours (Ind.),0.20,25,1,4301.801
+secp224r1,Ours (MSM, Split),0.20,25,128,2559.791
+secp224r1,Ours (MSM, Adapt.),0.20,25,1,4299.262
+secp224r1,Ours (Ind.),0.20,26,1,4299.987
+secp224r1,Ours (MSM, Split),0.20,26,128,2414.944
+secp224r1,Ours (MSM, Adapt.),0.20,26,1,4297.451
+secp224r1,Ours (Ind.),0.20,27,1,4301.619
+secp224r1,Ours (MSM, Split),0.20,27,128,2439.083
+secp224r1,Ours (MSM, Adapt.),0.20,27,1,4301.982
+secp224r1,Ours (Ind.),0.20,28,1,4300.169
+secp224r1,Ours (MSM, Split),0.20,28,128,2470.930
+secp224r1,Ours (MSM, Adapt.),0.20,28,1,4281.217
+secp224r1,Ours (Ind.),0.20,29,1,4293.110
+secp224r1,Ours (MSM, Split),0.20,29,128,2447.334
+secp224r1,Ours (MSM, Adapt.),0.20,29,1,4296.184
+secp224r1,BAEC (MSM, Split),0.00,0,128,28331.120
+secp224r1,BAEC (MSM, Split),0.00,1,128,28699.552
+secp224r1,BAEC (MSM, Split),0.00,2,128,28590.574
+secp224r1,BAEC (MSM, Split),0.00,3,128,28431.808
+secp224r1,BAEC (MSM, Split),0.00,4,128,28571.429
+secp224r1,BAEC (MSM, Split),0.00,5,128,28648.165
+secp224r1,BAEC (MSM, Split),0.00,6,128,28100.988
+secp224r1,BAEC (MSM, Split),0.00,7,128,28584.189
+secp224r1,BAEC (MSM, Split),0.00,8,128,28596.962
+secp224r1,BAEC (MSM, Split),0.00,9,128,28603.352
+secp224r1,BAEC (MSM, Split),0.00,10,128,28545.941
+secp224r1,BAEC (MSM, Split),0.00,11,128,28609.745
+secp224r1,BAEC (MSM, Split),0.00,12,128,28648.165
+secp224r1,BAEC (MSM, Split),0.00,13,128,28571.429
+secp224r1,BAEC (MSM, Split),0.00,14,128,28616.141
+secp224r1,BAEC (MSM, Split),0.00,15,128,28539.576
+secp224r1,BAEC (MSM, Split),0.00,16,128,28693.118
+secp224r1,BAEC (MSM, Split),0.00,17,128,28667.413
+secp224r1,BAEC (MSM, Split),0.00,18,128,28731.762
+secp224r1,BAEC (MSM, Split),0.00,19,128,28693.118
+secp224r1,BAEC (MSM, Split),0.00,20,128,28667.413
+secp224r1,BAEC (MSM, Split),0.00,21,128,28705.988
+secp224r1,BAEC (MSM, Split),0.00,22,128,28680.260
+secp224r1,BAEC (MSM, Split),0.00,23,128,28673.835
+secp224r1,BAEC (MSM, Split),0.00,24,128,28667.413
+secp224r1,BAEC (MSM, Split),0.00,25,128,28699.552
+secp224r1,BAEC (MSM, Split),0.00,26,128,28712.427
+secp224r1,BAEC (MSM, Split),0.00,27,128,28680.260
+secp224r1,BAEC (MSM, Split),0.00,28,128,28712.427
+secp224r1,BAEC (MSM, Split),0.00,29,128,28680.260
+secp224r1,BAEC (MSM, Split),0.05,0,128,7215.519
+secp224r1,BAEC (MSM, Split),0.05,1,128,6985.799
+secp224r1,BAEC (MSM, Split),0.05,2,128,8213.276
+secp224r1,BAEC (MSM, Split),0.05,3,128,7692.793
+secp224r1,BAEC (MSM, Split),0.05,4,128,7124.920
+secp224r1,BAEC (MSM, Split),0.05,5,128,6408.236
+secp224r1,BAEC (MSM, Split),0.05,6,128,6841.249
+secp224r1,BAEC (MSM, Split),0.05,7,128,6752.643
+secp224r1,BAEC (MSM, Split),0.05,8,128,7408.757
+secp224r1,BAEC (MSM, Split),0.05,9,128,7009.077
+secp224r1,BAEC (MSM, Split),0.05,10,128,6735.122
+secp224r1,BAEC (MSM, Split),0.05,11,128,6489.362
+secp224r1,BAEC (MSM, Split),0.05,12,128,7305.827
+secp224r1,BAEC (MSM, Split),0.05,13,128,7036.161
+secp224r1,BAEC (MSM, Split),0.05,14,128,8058.656
+secp224r1,BAEC (MSM, Split),0.05,15,128,6361.788
+secp224r1,BAEC (MSM, Split),0.05,16,128,7381.413
+secp224r1,BAEC (MSM, Split),0.05,17,128,6482.121
+secp224r1,BAEC (MSM, Split),0.05,18,128,8173.109
+secp224r1,BAEC (MSM, Split),0.05,19,128,8574.039
+secp224r1,BAEC (MSM, Split),0.05,20,128,6729.921
+secp224r1,BAEC (MSM, Split),0.05,21,128,7422.731
+secp224r1,BAEC (MSM, Split),0.05,22,128,6891.487
+secp224r1,BAEC (MSM, Split),0.05,23,128,7221.499
+secp224r1,BAEC (MSM, Split),0.05,24,128,6467.002
+secp224r1,BAEC (MSM, Split),0.05,25,128,6541.204
+secp224r1,BAEC (MSM, Split),0.05,26,128,6908.658
+secp224r1,BAEC (MSM, Split),0.05,27,128,7383.200
+secp224r1,BAEC (MSM, Split),0.05,28,128,6674.691
+secp224r1,BAEC (MSM, Split),0.05,29,128,6643.071
+secp224r1,BAEC (MSM, Split),0.10,0,128,5446.623
+secp224r1,BAEC (MSM, Split),0.10,1,128,5485.594
+secp224r1,BAEC (MSM, Split),0.10,2,128,1933.228
+secp224r1,BAEC (MSM, Split),0.10,3,128,5197.975
+secp224r1,BAEC (MSM, Split),0.10,4,128,5443.272
+secp224r1,BAEC (MSM, Split),0.10,5,128,5111.565
+secp224r1,BAEC (MSM, Split),0.10,6,128,5036.570
+secp224r1,BAEC (MSM, Split),0.10,7,128,5495.031
+secp224r1,BAEC (MSM, Split),0.10,8,128,5145.644
+secp224r1,BAEC (MSM, Split),0.10,9,128,5195.627
+secp224r1,BAEC (MSM, Split),0.10,10,128,5287.356
+secp224r1,BAEC (MSM, Split),0.10,11,128,5263.399
+secp224r1,BAEC (MSM, Split),0.10,12,128,5353.818
+secp224r1,BAEC (MSM, Split),0.10,13,128,5282.742
+secp224r1,BAEC (MSM, Split),0.10,14,128,5251.381
+secp224r1,BAEC (MSM, Split),0.10,15,128,5271.360
+secp224r1,BAEC (MSM, Split),0.10,16,128,4866.695
+secp224r1,BAEC (MSM, Split),0.10,17,128,5416.353
+secp224r1,BAEC (MSM, Split),0.10,18,128,5182.982
+secp224r1,BAEC (MSM, Split),0.10,19,128,5054.723
+secp224r1,BAEC (MSM, Split),0.10,20,128,5103.626
+secp224r1,BAEC (MSM, Split),0.10,21,128,5151.176
+secp224r1,BAEC (MSM, Split),0.10,22,128,5316.444
+secp224r1,BAEC (MSM, Split),0.10,23,128,4896.951
+secp224r1,BAEC (MSM, Split),0.10,24,128,5422.738
+secp224r1,BAEC (MSM, Split),0.10,25,128,5227.035
+secp224r1,BAEC (MSM, Split),0.10,26,128,5478.799
+secp224r1,BAEC (MSM, Split),0.10,27,128,5002.828
+secp224r1,BAEC (MSM, Split),0.10,28,128,5421.204
+secp224r1,BAEC (MSM, Split),0.10,29,128,5394.755
+secp224r1,BAEC (MSM, Split),0.15,0,128,4287.962
+secp224r1,BAEC (MSM, Split),0.15,1,128,4694.431
+secp224r1,BAEC (MSM, Split),0.15,2,128,4450.796
+secp224r1,BAEC (MSM, Split),0.15,3,128,4323.681
+secp224r1,BAEC (MSM, Split),0.15,4,128,4600.127
+secp224r1,BAEC (MSM, Split),0.15,5,128,4144.172
+secp224r1,BAEC (MSM, Split),0.15,6,128,4522.446
+secp224r1,BAEC (MSM, Split),0.15,7,128,4514.953
+secp224r1,BAEC (MSM, Split),0.15,8,128,4260.808
+secp224r1,BAEC (MSM, Split),0.15,9,128,4221.043
+secp224r1,BAEC (MSM, Split),0.15,10,128,4276.019
+secp224r1,BAEC (MSM, Split),0.15,11,128,4206.383
+secp224r1,BAEC (MSM, Split),0.15,12,128,4494.104
+secp224r1,BAEC (MSM, Split),0.15,13,128,4409.920
+secp224r1,BAEC (MSM, Split),0.15,14,128,4448.435
+secp224r1,BAEC (MSM, Split),0.15,15,128,4321.453
+secp224r1,BAEC (MSM, Split),0.15,16,128,4462.093
+secp224r1,BAEC (MSM, Split),0.15,17,128,4651.560
+secp224r1,BAEC (MSM, Split),0.15,18,128,4465.932
+secp224r1,BAEC (MSM, Split),0.15,19,128,4284.928
+secp224r1,BAEC (MSM, Split),0.15,20,128,4511.403
+secp224r1,BAEC (MSM, Split),0.15,21,128,4345.746
+secp224r1,BAEC (MSM, Split),0.15,22,128,4588.701
+secp224r1,BAEC (MSM, Split),0.15,23,128,4290.663
+secp224r1,BAEC (MSM, Split),0.15,24,128,4239.431
+secp224r1,BAEC (MSM, Split),0.15,25,128,4359.826
+secp224r1,BAEC (MSM, Split),0.15,26,128,4540.532
+secp224r1,BAEC (MSM, Split),0.15,27,128,4346.959
+secp224r1,BAEC (MSM, Split),0.15,28,128,4680.321
+secp224r1,BAEC (MSM, Split),0.15,29,128,4386.848
+secp224r1,BAEC (MSM, Split),0.20,0,128,3721.270
+secp224r1,BAEC (MSM, Split),0.20,1,128,3648.069
+secp224r1,BAEC (MSM, Split),0.20,2,128,3837.472
+secp224r1,BAEC (MSM, Split),0.20,3,128,3742.845
+secp224r1,BAEC (MSM, Split),0.20,4,128,3651.072
+secp224r1,BAEC (MSM, Split),0.20,5,128,3776.799
+secp224r1,BAEC (MSM, Split),0.20,6,128,3826.818
+secp224r1,BAEC (MSM, Split),0.20,7,128,3729.706
+secp224r1,BAEC (MSM, Split),0.20,8,128,3686.703
+secp224r1,BAEC (MSM, Split),0.20,9,128,3691.773
+secp224r1,BAEC (MSM, Split),0.20,10,128,3794.502
+secp224r1,BAEC (MSM, Split),0.20,11,128,3697.528
+secp224r1,BAEC (MSM, Split),0.20,12,128,3719.099
+secp224r1,BAEC (MSM, Split),0.20,13,128,3808.102
+secp224r1,BAEC (MSM, Split),0.20,14,128,3675.411
+secp224r1,BAEC (MSM, Split),0.20,15,128,3817.937
+secp224r1,BAEC (MSM, Split),0.20,16,128,3716.524
+secp224r1,BAEC (MSM, Split),0.20,17,128,3660.637
+secp224r1,BAEC (MSM, Split),0.20,18,128,3823.662
+secp224r1,BAEC (MSM, Split),0.20,19,128,3935.489
+secp224r1,BAEC (MSM, Split),0.20,20,128,3771.492
+secp224r1,BAEC (MSM, Split),0.20,21,128,3688.436
+secp224r1,BAEC (MSM, Split),0.20,22,128,3608.576
+secp224r1,BAEC (MSM, Split),0.20,23,128,3751.241
+secp224r1,BAEC (MSM, Split),0.20,24,128,3656.700
+secp224r1,BAEC (MSM, Split),0.20,25,128,3675.146
+secp224r1,BAEC (MSM, Split),0.20,26,128,3739.963
+secp224r1,BAEC (MSM, Split),0.20,27,128,3826.531
+secp224r1,BAEC (MSM, Split),0.20,28,128,3644.289
+secp224r1,BAEC (MSM, Split),0.20,29,128,3714.088
+secp224r1,BAME (MSM, Split),0.00,0,128,17797.553
+secp224r1,BAME (MSM, Split),0.00,1,128,17817.372
+secp224r1,BAME (MSM, Split),0.00,2,128,17802.503
+secp224r1,BAME (MSM, Split),0.00,3,128,17800.028
+secp224r1,BAME (MSM, Split),0.00,4,128,17802.503
+secp224r1,BAME (MSM, Split),0.00,5,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,6,128,17802.503
+secp224r1,BAME (MSM, Split),0.00,7,128,17797.553
+secp224r1,BAME (MSM, Split),0.00,8,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,9,128,17807.457
+secp224r1,BAME (MSM, Split),0.00,10,128,17802.503
+secp224r1,BAME (MSM, Split),0.00,11,128,17782.717
+secp224r1,BAME (MSM, Split),0.00,12,128,17797.553
+secp224r1,BAME (MSM, Split),0.00,13,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,14,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,15,128,17800.028
+secp224r1,BAME (MSM, Split),0.00,16,128,17809.935
+secp224r1,BAME (MSM, Split),0.00,17,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,18,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,19,128,17775.309
+secp224r1,BAME (MSM, Split),0.00,20,128,17792.605
+secp224r1,BAME (MSM, Split),0.00,21,128,17790.132
+secp224r1,BAME (MSM, Split),0.00,22,128,17782.717
+secp224r1,BAME (MSM, Split),0.00,23,128,17767.907
+secp224r1,BAME (MSM, Split),0.00,24,128,17809.935
+secp224r1,BAME (MSM, Split),0.00,25,128,17797.553
+secp224r1,BAME (MSM, Split),0.00,26,128,17817.372
+secp224r1,BAME (MSM, Split),0.00,27,128,17795.078
+secp224r1,BAME (MSM, Split),0.00,28,128,17782.717
+secp224r1,BAME (MSM, Split),0.00,29,128,17792.605
+secp224r1,BAME (MSM, Split),0.05,0,128,4944.476
+secp224r1,BAME (MSM, Split),0.05,1,128,4850.123
+secp224r1,BAME (MSM, Split),0.05,2,128,4772.149
+secp224r1,BAME (MSM, Split),0.05,3,128,4495.376
+secp224r1,BAME (MSM, Split),0.05,4,128,4604.642
+secp224r1,BAME (MSM, Split),0.05,5,128,5067.918
+secp224r1,BAME (MSM, Split),0.05,6,128,4884.494
+secp224r1,BAME (MSM, Split),0.05,7,128,4534.136
+secp224r1,BAME (MSM, Split),0.05,8,128,4665.214
+secp224r1,BAME (MSM, Split),0.05,9,128,5254.770
+secp224r1,BAME (MSM, Split),0.05,10,128,4641.254
+secp224r1,BAME (MSM, Split),0.05,11,128,4725.385
+secp224r1,BAME (MSM, Split),0.05,12,128,4512.335
+secp224r1,BAME (MSM, Split),0.05,13,128,5334.733
+secp224r1,BAME (MSM, Split),0.05,14,128,4409.904
+secp224r1,BAME (MSM, Split),0.05,15,128,4493.885
+secp224r1,BAME (MSM, Split),0.05,16,128,4607.425
+secp224r1,BAME (MSM, Split),0.05,17,128,4850.509
+secp224r1,BAME (MSM, Split),0.05,18,128,4549.692
+secp224r1,BAME (MSM, Split),0.05,19,128,4664.322
+secp224r1,BAME (MSM, Split),0.05,20,128,4711.516
+secp224r1,BAME (MSM, Split),0.05,21,128,4770.283
+secp224r1,BAME (MSM, Split),0.05,22,128,4734.554
+secp224r1,BAME (MSM, Split),0.05,23,128,4581.988
+secp224r1,BAME (MSM, Split),0.05,24,128,4963.991
+secp224r1,BAME (MSM, Split),0.05,25,128,4799.559
+secp224r1,BAME (MSM, Split),0.05,26,128,4541.225
+secp224r1,BAME (MSM, Split),0.05,27,128,4610.733
+secp224r1,BAME (MSM, Split),0.05,28,128,4609.862
+secp224r1,BAME (MSM, Split),0.05,29,128,4613.348
+secp224r1,BAME (MSM, Split),0.10,0,128,3441.774
+secp224r1,BAME (MSM, Split),0.10,1,128,3365.525
+secp224r1,BAME (MSM, Split),0.10,2,128,3330.052
+secp224r1,BAME (MSM, Split),0.10,3,128,3475.895
+secp224r1,BAME (MSM, Split),0.10,4,128,3367.003
+secp224r1,BAME (MSM, Split),0.10,5,128,3466.152
+secp224r1,BAME (MSM, Split),0.10,6,128,3646.279
+secp224r1,BAME (MSM, Split),0.10,7,128,3317.659
+secp224r1,BAME (MSM, Split),0.10,8,128,3369.272
+secp224r1,BAME (MSM, Split),0.10,9,128,3641.545
+secp224r1,BAME (MSM, Split),0.10,10,128,3851.435
+secp224r1,BAME (MSM, Split),0.10,11,128,3563.019
+secp224r1,BAME (MSM, Split),0.10,12,128,3646.395
+secp224r1,BAME (MSM, Split),0.10,13,128,3743.246
+secp224r1,BAME (MSM, Split),0.10,14,128,3292.393
+secp224r1,BAME (MSM, Split),0.10,15,128,3476.106
+secp224r1,BAME (MSM, Split),0.10,16,128,3284.682
+secp224r1,BAME (MSM, Split),0.10,17,128,3490.454
+secp224r1,BAME (MSM, Split),0.10,18,128,3429.049
+secp224r1,BAME (MSM, Split),0.10,19,128,3776.931
+secp224r1,BAME (MSM, Split),0.10,20,128,3400.958
+secp224r1,BAME (MSM, Split),0.10,21,128,3403.877
+secp224r1,BAME (MSM, Split),0.10,22,128,3382.850
+secp224r1,BAME (MSM, Split),0.10,23,128,3508.986
+secp224r1,BAME (MSM, Split),0.10,24,128,3479.787
+secp224r1,BAME (MSM, Split),0.10,25,128,3444.558
+secp224r1,BAME (MSM, Split),0.10,26,128,3481.894
+secp224r1,BAME (MSM, Split),0.10,27,128,3461.874
+secp224r1,BAME (MSM, Split),0.10,28,128,3409.529
+secp224r1,BAME (MSM, Split),0.10,29,128,3794.127
+secp224r1,BAME (MSM, Split),0.15,0,128,2945.787
+secp224r1,BAME (MSM, Split),0.15,1,128,2885.735
+secp224r1,BAME (MSM, Split),0.15,2,128,2931.447
+secp224r1,BAME (MSM, Split),0.15,3,128,2941.573
+secp224r1,BAME (MSM, Split),0.15,4,128,3035.282
+secp224r1,BAME (MSM, Split),0.15,5,128,3119.723
+secp224r1,BAME (MSM, Split),0.15,6,128,3129.396
+secp224r1,BAME (MSM, Split),0.15,7,128,2995.905
+secp224r1,BAME (MSM, Split),0.15,8,128,2949.533
+secp224r1,BAME (MSM, Split),0.15,9,128,2954.330
+secp224r1,BAME (MSM, Split),0.15,10,128,3043.503
+secp224r1,BAME (MSM, Split),0.15,11,128,2926.882
+secp224r1,BAME (MSM, Split),0.15,12,128,2887.723
+secp224r1,BAME (MSM, Split),0.15,13,128,3003.913
+secp224r1,BAME (MSM, Split),0.15,14,128,3032.326
+secp224r1,BAME (MSM, Split),0.15,15,128,2965.422
+secp224r1,BAME (MSM, Split),0.15,16,128,2962.923
+secp224r1,BAME (MSM, Split),0.15,17,128,2897.010
+secp224r1,BAME (MSM, Split),0.15,18,128,2824.639
+secp224r1,BAME (MSM, Split),0.15,19,128,3139.582
+secp224r1,BAME (MSM, Split),0.15,20,128,3082.928
+secp224r1,BAME (MSM, Split),0.15,21,128,3094.569
+secp224r1,BAME (MSM, Split),0.15,22,128,2873.715
+secp224r1,BAME (MSM, Split),0.15,23,128,2981.482
+secp224r1,BAME (MSM, Split),0.15,24,128,3078.922
+secp224r1,BAME (MSM, Split),0.15,25,128,3109.754
+secp224r1,BAME (MSM, Split),0.15,26,128,2906.434
+secp224r1,BAME (MSM, Split),0.15,27,128,2892.474
+secp224r1,BAME (MSM, Split),0.15,28,128,3058.791
+secp224r1,BAME (MSM, Split),0.15,29,128,3041.634
+secp224r1,BAME (MSM, Split),0.20,0,128,2473.987
+secp224r1,BAME (MSM, Split),0.20,1,128,2694.207
+secp224r1,BAME (MSM, Split),0.20,2,128,2723.123
+secp224r1,BAME (MSM, Split),0.20,3,128,2527.818
+secp224r1,BAME (MSM, Split),0.20,4,128,2564.231
+secp224r1,BAME (MSM, Split),0.20,5,128,2512.315
+secp224r1,BAME (MSM, Split),0.20,6,128,2647.631
+secp224r1,BAME (MSM, Split),0.20,7,128,2654.936
+secp224r1,BAME (MSM, Split),0.20,8,128,2483.141
+secp224r1,BAME (MSM, Split),0.20,9,128,2552.680
+secp224r1,BAME (MSM, Split),0.20,10,128,2518.829
+secp224r1,BAME (MSM, Split),0.20,11,128,2517.586
+secp224r1,BAME (MSM, Split),0.20,12,128,2557.930
+secp224r1,BAME (MSM, Split),0.20,13,128,2410.778
+secp224r1,BAME (MSM, Split),0.20,14,128,2538.956
+secp224r1,BAME (MSM, Split),0.20,15,128,2549.554
+secp224r1,BAME (MSM, Split),0.20,16,128,2483.383
+secp224r1,BAME (MSM, Split),0.20,17,128,2395.716
+secp224r1,BAME (MSM, Split),0.20,18,128,2347.040
+secp224r1,BAME (MSM, Split),0.20,19,128,2335.700
+secp224r1,BAME (MSM, Split),0.20,20,128,2323.409
+secp224r1,BAME (MSM, Split),0.20,21,128,2472.188
+secp224r1,BAME (MSM, Split),0.20,22,128,2410.094
+secp224r1,BAME (MSM, Split),0.20,23,128,2365.163
+secp224r1,BAME (MSM, Split),0.20,24,128,2387.305
+secp224r1,BAME (MSM, Split),0.20,25,128,2318.656
+secp224r1,BAME (MSM, Split),0.20,26,128,2422.803
+secp224r1,BAME (MSM, Split),0.20,27,128,2498.102
+secp224r1,BAME (MSM, Split),0.20,28,128,2592.979
+secp224r1,BAME (MSM, Split),0.20,29,128,2393.636
+secp224r1,PPT-CLAMA (Ind.),0.00,0,1,4357.298
+secp224r1,PPT-CLAMA (Ind.),0.00,1,1,4358.782
+secp224r1,PPT-CLAMA (Ind.),0.00,2,1,4361.604
+secp224r1,PPT-CLAMA (Ind.),0.00,3,1,4365.770
+secp224r1,PPT-CLAMA (Ind.),0.00,4,1,4363.388
+secp224r1,PPT-CLAMA (Ind.),0.00,5,1,4357.595
+secp224r1,PPT-CLAMA (Ind.),0.00,6,1,4358.189
+secp224r1,PPT-CLAMA (Ind.),0.00,7,1,4359.376
+secp224r1,PPT-CLAMA (Ind.),0.00,8,1,4358.337
+secp224r1,PPT-CLAMA (Ind.),0.00,9,1,4339.719
+secp224r1,PPT-CLAMA (Ind.),0.00,10,1,4360.119
+secp224r1,PPT-CLAMA (Ind.),0.00,11,1,4359.525
+secp224r1,PPT-CLAMA (Ind.),0.00,12,1,4358.782
+secp224r1,PPT-CLAMA (Ind.),0.00,13,1,4351.373
+secp224r1,PPT-CLAMA (Ind.),0.00,14,1,4351.669
+secp224r1,PPT-CLAMA (Ind.),0.00,15,1,4359.079
+secp224r1,PPT-CLAMA (Ind.),0.00,16,1,4354.334
+secp224r1,PPT-CLAMA (Ind.),0.00,17,1,4350.782
+secp224r1,PPT-CLAMA (Ind.),0.00,18,1,4345.464
+secp224r1,PPT-CLAMA (Ind.),0.00,19,1,4354.186
+secp224r1,PPT-CLAMA (Ind.),0.00,20,1,4353.297
+secp224r1,PPT-CLAMA (Ind.),0.00,21,1,4332.814
+secp224r1,PPT-CLAMA (Ind.),0.00,22,1,4312.668
+secp224r1,PPT-CLAMA (Ind.),0.00,23,1,4353.445
+secp224r1,PPT-CLAMA (Ind.),0.00,24,1,4349.747
+secp224r1,PPT-CLAMA (Ind.),0.00,25,1,4347.826
+secp224r1,PPT-CLAMA (Ind.),0.00,26,1,4358.337
+secp224r1,PPT-CLAMA (Ind.),0.00,27,1,4358.931
+secp224r1,PPT-CLAMA (Ind.),0.00,28,1,4356.409
+secp224r1,PPT-CLAMA (Ind.),0.00,29,1,4354.186
+secp224r1,PPT-CLAMA (Ind.),0.05,0,1,4209.800
+secp224r1,PPT-CLAMA (Ind.),0.05,1,1,4148.249
+secp224r1,PPT-CLAMA (Ind.),0.05,2,1,4207.332
+secp224r1,PPT-CLAMA (Ind.),0.05,3,1,4207.332
+secp224r1,PPT-CLAMA (Ind.),0.05,4,1,4208.928
+secp224r1,PPT-CLAMA (Ind.),0.05,5,1,4212.998
+secp224r1,PPT-CLAMA (Ind.),0.05,6,1,4211.253
+secp224r1,PPT-CLAMA (Ind.),0.05,7,1,4208.348
+secp224r1,PPT-CLAMA (Ind.),0.05,8,1,4114.949
+secp224r1,PPT-CLAMA (Ind.),0.05,9,1,4205.736
+secp224r1,PPT-CLAMA (Ind.),0.05,10,1,4216.784
+secp224r1,PPT-CLAMA (Ind.),0.05,11,1,4199.222
+secp224r1,PPT-CLAMA (Ind.),0.05,12,1,4202.260
+secp224r1,PPT-CLAMA (Ind.),0.05,13,1,4154.889
+secp224r1,PPT-CLAMA (Ind.),0.05,14,1,4209.509
+secp224r1,PPT-CLAMA (Ind.),0.05,15,1,4209.945
+secp224r1,PPT-CLAMA (Ind.),0.05,16,1,4214.162
+secp224r1,PPT-CLAMA (Ind.),0.05,17,1,4211.835
+secp224r1,PPT-CLAMA (Ind.),0.05,18,1,4212.125
+secp224r1,PPT-CLAMA (Ind.),0.05,19,1,4213.144
+secp224r1,PPT-CLAMA (Ind.),0.05,20,1,4213.289
+secp224r1,PPT-CLAMA (Ind.),0.05,21,1,4211.253
+secp224r1,PPT-CLAMA (Ind.),0.05,22,1,4216.638
+secp224r1,PPT-CLAMA (Ind.),0.05,23,1,4219.117
+secp224r1,PPT-CLAMA (Ind.),0.05,24,1,4219.701
+secp224r1,PPT-CLAMA (Ind.),0.05,25,1,4215.036
+secp224r1,PPT-CLAMA (Ind.),0.05,26,1,4173.366
+secp224r1,PPT-CLAMA (Ind.),0.05,27,1,4204.722
+secp224r1,PPT-CLAMA (Ind.),0.05,28,1,4201.102
+secp224r1,PPT-CLAMA (Ind.),0.05,29,1,4212.125
+secp224r1,PPT-CLAMA (Ind.),0.10,0,1,4031.269
+secp224r1,PPT-CLAMA (Ind.),0.10,1,1,4029.291
+secp224r1,PPT-CLAMA (Ind.),0.10,2,1,4011.441
+secp224r1,PPT-CLAMA (Ind.),0.10,3,1,4033.107
+secp224r1,PPT-CLAMA (Ind.),0.10,4,1,4037.921
+secp224r1,PPT-CLAMA (Ind.),0.10,5,1,4035.796
+secp224r1,PPT-CLAMA (Ind.),0.10,6,1,4037.780
+secp224r1,PPT-CLAMA (Ind.),0.10,7,1,4038.489
+secp224r1,PPT-CLAMA (Ind.),0.10,8,1,4036.646
+secp224r1,PPT-CLAMA (Ind.),0.10,9,1,4033.389
+secp224r1,PPT-CLAMA (Ind.),0.10,10,1,4032.541
+secp224r1,PPT-CLAMA (Ind.),0.10,11,1,3791.625
+secp224r1,PPT-CLAMA (Ind.),0.10,12,1,4026.329
+secp224r1,PPT-CLAMA (Ind.),0.10,13,1,4026.611
+secp224r1,PPT-CLAMA (Ind.),0.10,14,1,4032.258
+secp224r1,PPT-CLAMA (Ind.),0.10,15,1,4032.682
+secp224r1,PPT-CLAMA (Ind.),0.10,16,1,4025.342
+secp224r1,PPT-CLAMA (Ind.),0.10,17,1,4028.585
+secp224r1,PPT-CLAMA (Ind.),0.10,18,1,4031.269
+secp224r1,PPT-CLAMA (Ind.),0.10,19,1,4029.432
+secp224r1,PPT-CLAMA (Ind.),0.10,20,1,4025.342
+secp224r1,PPT-CLAMA (Ind.),0.10,21,1,4027.457
+secp224r1,PPT-CLAMA (Ind.),0.10,22,1,4028.727
+secp224r1,PPT-CLAMA (Ind.),0.10,23,1,4029.574
+secp224r1,PPT-CLAMA (Ind.),0.10,24,1,4008.365
+secp224r1,PPT-CLAMA (Ind.),0.10,25,1,4031.269
+secp224r1,PPT-CLAMA (Ind.),0.10,26,1,4030.280
+secp224r1,PPT-CLAMA (Ind.),0.10,27,1,4030.280
+secp224r1,PPT-CLAMA (Ind.),0.10,28,1,4031.975
+secp224r1,PPT-CLAMA (Ind.),0.10,29,1,4039.907
+secp224r1,PPT-CLAMA (Ind.),0.15,0,1,3878.727
+secp224r1,PPT-CLAMA (Ind.),0.15,1,1,3875.418
+secp224r1,PPT-CLAMA (Ind.),0.15,2,1,3818.666
+secp224r1,PPT-CLAMA (Ind.),0.15,3,1,3873.214
+secp224r1,PPT-CLAMA (Ind.),0.15,4,1,3871.014
+secp224r1,PPT-CLAMA (Ind.),0.15,5,1,3874.591
+secp224r1,PPT-CLAMA (Ind.),0.15,6,1,3869.502
+secp224r1,PPT-CLAMA (Ind.),0.15,7,1,3871.976
+secp224r1,PPT-CLAMA (Ind.),0.15,8,1,3874.316
+secp224r1,PPT-CLAMA (Ind.),0.15,9,1,3874.040
+secp224r1,PPT-CLAMA (Ind.),0.15,10,1,3873.903
+secp224r1,PPT-CLAMA (Ind.),0.15,11,1,3827.382
+secp224r1,PPT-CLAMA (Ind.),0.15,12,1,3871.976
+secp224r1,PPT-CLAMA (Ind.),0.15,13,1,3879.004
+secp224r1,PPT-CLAMA (Ind.),0.15,14,1,3877.348
+secp224r1,PPT-CLAMA (Ind.),0.15,15,1,3866.894
+secp224r1,PPT-CLAMA (Ind.),0.15,16,1,3868.266
+secp224r1,PPT-CLAMA (Ind.),0.15,17,1,3862.235
+secp224r1,PPT-CLAMA (Ind.),0.15,18,1,3861.141
+secp224r1,PPT-CLAMA (Ind.),0.15,19,1,3874.316
+secp224r1,PPT-CLAMA (Ind.),0.15,20,1,3879.832
+secp224r1,PPT-CLAMA (Ind.),0.15,21,1,3875.142
+secp224r1,PPT-CLAMA (Ind.),0.15,22,1,3875.969
+secp224r1,PPT-CLAMA (Ind.),0.15,23,1,3877.900
+secp224r1,PPT-CLAMA (Ind.),0.15,24,1,3877.348
+secp224r1,PPT-CLAMA (Ind.),0.15,25,1,3876.934
+secp224r1,PPT-CLAMA (Ind.),0.15,26,1,3877.486
+secp224r1,PPT-CLAMA (Ind.),0.15,27,1,3810.123
+secp224r1,PPT-CLAMA (Ind.),0.15,28,1,3872.389
+secp224r1,PPT-CLAMA (Ind.),0.15,29,1,3873.077
+secp224r1,PPT-CLAMA (Ind.),0.20,0,1,2861.230
+secp224r1,PPT-CLAMA (Ind.),0.20,1,1,3660.900
+secp224r1,PPT-CLAMA (Ind.),0.20,2,1,3668.537
+secp224r1,PPT-CLAMA (Ind.),0.20,3,1,3680.849
+secp224r1,PPT-CLAMA (Ind.),0.20,4,1,3683.241
+secp224r1,PPT-CLAMA (Ind.),0.20,5,1,3678.061
+secp224r1,PPT-CLAMA (Ind.),0.20,6,1,3531.734
+secp224r1,PPT-CLAMA (Ind.),0.20,7,1,3687.502
+secp224r1,PPT-CLAMA (Ind.),0.20,8,1,3690.037
+secp224r1,PPT-CLAMA (Ind.),0.20,9,1,3685.770
+secp224r1,PPT-CLAMA (Ind.),0.20,10,1,3692.174
+secp224r1,PPT-CLAMA (Ind.),0.20,11,1,3691.506
+secp224r1,PPT-CLAMA (Ind.),0.20,12,1,3689.903
+secp224r1,PPT-CLAMA (Ind.),0.20,13,1,3668.801
+secp224r1,PPT-CLAMA (Ind.),0.20,14,1,3657.356
+secp224r1,PPT-CLAMA (Ind.),0.20,15,1,3660.769
+secp224r1,PPT-CLAMA (Ind.),0.20,16,1,3664.188
+secp224r1,PPT-CLAMA (Ind.),0.20,17,1,3664.715
+secp224r1,PPT-CLAMA (Ind.),0.20,18,1,3585.363
+secp224r1,PPT-CLAMA (Ind.),0.20,19,1,3677.001
+secp224r1,PPT-CLAMA (Ind.),0.20,20,1,3682.045
+secp224r1,PPT-CLAMA (Ind.),0.20,21,1,3681.247
+secp224r1,PPT-CLAMA (Ind.),0.20,22,1,3684.039
+secp224r1,PPT-CLAMA (Ind.),0.20,23,1,3686.969
+secp224r1,PPT-CLAMA (Ind.),0.20,24,1,3686.703
+secp224r1,PPT-CLAMA (Ind.),0.20,25,1,3687.769
+secp224r1,PPT-CLAMA (Ind.),0.20,26,1,3689.770
+secp224r1,PPT-CLAMA (Ind.),0.20,27,1,3660.112
+secp224r1,PPT-CLAMA (Ind.),0.20,28,1,3684.971
+secp224r1,PPT-CLAMA (Ind.),0.20,29,1,3683.640
+secp256r1,Ours (Ind.),0.00,0,1,7105.979
+secp256r1,Ours (MSM, Split),0.00,0,128,9324.009
+secp256r1,Ours (MSM, Adapt.),0.00,0,32,9346.477
+secp256r1,Ours (Ind.),0.00,1,1,7098.885
+secp256r1,Ours (MSM, Split),0.00,1,128,9317.901
+secp256r1,Ours (MSM, Adapt.),0.00,1,32,9345.112
+secp256r1,Ours (Ind.),0.00,2,1,7103.613
+secp256r1,Ours (MSM, Split),0.00,2,128,9324.689
+secp256r1,Ours (MSM, Adapt.),0.00,2,32,9345.112
+secp256r1,Ours (Ind.),0.00,3,1,7086.309
+secp256r1,Ours (MSM, Split),0.00,3,128,9308.414
+secp256r1,Ours (MSM, Adapt.),0.00,3,32,9332.167
+secp256r1,Ours (Ind.),0.00,4,1,7105.190
+secp256r1,Ours (MSM, Split),0.00,4,128,9319.936
+secp256r1,Ours (MSM, Adapt.),0.00,4,32,9353.307
+secp256r1,Ours (Ind.),0.00,5,1,7100.854
+secp256r1,Ours (MSM, Split),0.00,5,128,9314.510
+secp256r1,Ours (MSM, Adapt.),0.00,5,32,9354.674
+secp256r1,Ours (Ind.),0.00,6,1,7098.492
+secp256r1,Ours (MSM, Split),0.00,6,128,9317.222
+secp256r1,Ours (MSM, Adapt.),0.00,6,32,9349.208
+secp256r1,Ours (Ind.),0.00,7,1,7103.613
+secp256r1,Ours (MSM, Split),0.00,7,128,9319.257
+secp256r1,Ours (MSM, Adapt.),0.00,7,32,9344.430
+secp256r1,Ours (Ind.),0.00,8,1,7102.430
+secp256r1,Ours (MSM, Split),0.00,8,128,9299.622
+secp256r1,Ours (MSM, Adapt.),0.00,8,32,9349.890
+secp256r1,Ours (Ind.),0.00,9,1,7106.374
+secp256r1,Ours (MSM, Split),0.00,9,128,9330.806
+secp256r1,Ours (MSM, Adapt.),0.00,9,32,9344.430
+secp256r1,Ours (Ind.),0.00,10,1,7093.378
+secp256r1,Ours (MSM, Split),0.00,10,128,9313.833
+secp256r1,Ours (MSM, Adapt.),0.00,10,32,9356.725
+secp256r1,Ours (Ind.),0.00,11,1,7104.007
+secp256r1,Ours (MSM, Split),0.00,11,128,9317.901
+secp256r1,Ours (MSM, Adapt.),0.00,11,32,9341.020
+secp256r1,Ours (Ind.),0.00,12,1,7103.219
+secp256r1,Ours (MSM, Split),0.00,12,128,9322.651
+secp256r1,Ours (MSM, Adapt.),0.00,12,32,9351.940
+secp256r1,Ours (Ind.),0.00,13,1,7103.613
+secp256r1,Ours (MSM, Split),0.00,13,128,9316.544
+secp256r1,Ours (MSM, Adapt.),0.00,13,32,9350.573
+secp256r1,Ours (Ind.),0.00,14,1,7105.979
+secp256r1,Ours (MSM, Split),0.00,14,128,9324.009
+secp256r1,Ours (MSM, Adapt.),0.00,14,32,9351.940
+secp256r1,Ours (Ind.),0.00,15,1,7100.854
+secp256r1,Ours (MSM, Split),0.00,15,128,9325.368
+secp256r1,Ours (MSM, Adapt.),0.00,15,32,9357.409
+secp256r1,Ours (Ind.),0.00,16,1,7098.492
+secp256r1,Ours (MSM, Split),0.00,16,128,9328.086
+secp256r1,Ours (MSM, Adapt.),0.00,16,32,9350.573
+secp256r1,Ours (Ind.),0.00,17,1,7107.163
+secp256r1,Ours (MSM, Split),0.00,17,128,9318.579
+secp256r1,Ours (MSM, Adapt.),0.00,17,32,9356.725
+secp256r1,Ours (Ind.),0.00,18,1,7101.642
+secp256r1,Ours (MSM, Split),0.00,18,128,9319.936
+secp256r1,Ours (MSM, Adapt.),0.00,18,32,9351.940
+secp256r1,Ours (Ind.),0.00,19,1,7097.704
+secp256r1,Ours (MSM, Split),0.00,19,128,9336.251
+secp256r1,Ours (MSM, Adapt.),0.00,19,32,9355.357
+secp256r1,Ours (Ind.),0.00,20,1,7102.036
+secp256r1,Ours (MSM, Split),0.00,20,128,9341.020
+secp256r1,Ours (MSM, Adapt.),0.00,20,32,9356.725
+secp256r1,Ours (Ind.),0.00,21,1,7107.952
+secp256r1,Ours (MSM, Split),0.00,21,128,9338.294
+secp256r1,Ours (MSM, Adapt.),0.00,21,32,9361.515
+secp256r1,Ours (Ind.),0.00,22,1,7099.279
+secp256r1,Ours (MSM, Split),0.00,22,128,9337.613
+secp256r1,Ours (MSM, Adapt.),0.00,22,32,9342.384
+secp256r1,Ours (Ind.),0.00,23,1,7104.007
+secp256r1,Ours (MSM, Split),0.00,23,128,9338.294
+secp256r1,Ours (MSM, Adapt.),0.00,23,32,9359.462
+secp256r1,Ours (Ind.),0.00,24,1,7109.136
+secp256r1,Ours (MSM, Split),0.00,24,128,9330.806
+secp256r1,Ours (MSM, Adapt.),0.00,24,32,9342.384
+secp256r1,Ours (Ind.),0.00,25,1,7104.796
+secp256r1,Ours (MSM, Split),0.00,25,128,9334.889
+secp256r1,Ours (MSM, Adapt.),0.00,25,32,9356.041
+secp256r1,Ours (Ind.),0.00,26,1,7107.163
+secp256r1,Ours (MSM, Split),0.00,26,128,9331.486
+secp256r1,Ours (MSM, Adapt.),0.00,26,32,9356.725
+secp256r1,Ours (Ind.),0.00,27,1,7102.036
+secp256r1,Ours (MSM, Split),0.00,27,128,9339.657
+secp256r1,Ours (MSM, Adapt.),0.00,27,32,9356.041
+secp256r1,Ours (Ind.),0.00,28,1,7100.854
+secp256r1,Ours (MSM, Split),0.00,28,128,9337.613
+secp256r1,Ours (MSM, Adapt.),0.00,28,32,9356.725
+secp256r1,Ours (Ind.),0.00,29,1,7105.585
+secp256r1,Ours (MSM, Split),0.00,29,128,9341.702
+secp256r1,Ours (MSM, Adapt.),0.00,29,32,9358.777
+secp256r1,Ours (Ind.),0.05,0,1,6865.504
+secp256r1,Ours (MSM, Split),0.05,0,128,5574.340
+secp256r1,Ours (MSM, Adapt.),0.05,0,4,7926.195
+secp256r1,Ours (Ind.),0.05,1,1,6852.778
+secp256r1,Ours (MSM, Split),0.05,1,128,5554.038
+secp256r1,Ours (MSM, Adapt.),0.05,1,4,8034.773
+secp256r1,Ours (Ind.),0.05,2,1,6865.117
+secp256r1,Ours (MSM, Split),0.05,2,128,5431.637
+secp256r1,Ours (MSM, Adapt.),0.05,2,4,8023.676
+secp256r1,Ours (Ind.),0.05,3,1,6851.623
+secp256r1,Ours (MSM, Split),0.05,3,128,5376.344
+secp256r1,Ours (MSM, Adapt.),0.05,3,4,7917.965
+secp256r1,Ours (Ind.),0.05,4,1,6851.238
+secp256r1,Ours (MSM, Split),0.05,4,128,5633.283
+secp256r1,Ours (MSM, Adapt.),0.05,4,4,7910.264
+secp256r1,Ours (Ind.),0.05,5,1,6751.148
+secp256r1,Ours (MSM, Split),0.05,5,128,5212.561
+secp256r1,Ours (MSM, Adapt.),0.05,5,4,7927.741
+secp256r1,Ours (Ind.),0.05,6,1,6858.942
+secp256r1,Ours (MSM, Split),0.05,6,128,5241.450
+secp256r1,Ours (MSM, Adapt.),0.05,6,4,7916.423
+secp256r1,Ours (Ind.),0.05,7,1,6837.032
+secp256r1,Ours (MSM, Split),0.05,7,128,5657.840
+secp256r1,Ours (MSM, Adapt.),0.05,7,4,7903.090
+secp256r1,Ours (Ind.),0.05,8,1,6861.642
+secp256r1,Ours (MSM, Split),0.05,8,128,5826.170
+secp256r1,Ours (MSM, Adapt.),0.05,8,4,8036.891
+secp256r1,Ours (Ind.),0.05,9,1,6337.662
+secp256r1,Ours (MSM, Split),0.05,9,128,5570.522
+secp256r1,Ours (MSM, Adapt.),0.05,9,4,7917.451
+secp256r1,Ours (Ind.),0.05,10,1,6850.854
+secp256r1,Ours (MSM, Split),0.05,10,128,5530.873
+secp256r1,Ours (MSM, Adapt.),0.05,10,4,7904.626
+secp256r1,Ours (Ind.),0.05,11,1,6861.256
+secp256r1,Ours (MSM, Split),0.05,11,128,5377.529
+secp256r1,Ours (MSM, Adapt.),0.05,11,4,7924.651
+secp256r1,Ours (Ind.),0.05,12,1,6862.800
+secp256r1,Ours (MSM, Split),0.05,12,128,5780.073
+secp256r1,Ours (MSM, Adapt.),0.05,12,4,8035.303
+secp256r1,Ours (Ind.),0.05,13,1,6861.256
+secp256r1,Ours (MSM, Split),0.05,13,128,5561.380
+secp256r1,Ours (MSM, Adapt.),0.05,13,4,7928.771
+secp256r1,Ours (Ind.),0.05,14,1,6868.983
+secp256r1,Ours (MSM, Split),0.05,14,128,5399.903
+secp256r1,Ours (MSM, Adapt.),0.05,14,4,7931.348
+secp256r1,Ours (Ind.),0.05,15,1,6868.209
+secp256r1,Ours (MSM, Split),0.05,15,128,5545.707
+secp256r1,Ours (MSM, Adapt.),0.05,15,4,8028.429
+secp256r1,Ours (Ind.),0.05,16,1,6859.713
+secp256r1,Ours (MSM, Split),0.05,16,128,5438.659
+secp256r1,Ours (MSM, Adapt.),0.05,16,4,7917.965
+secp256r1,Ours (Ind.),0.05,17,1,6865.504
+secp256r1,Ours (MSM, Split),0.05,17,128,5617.978
+secp256r1,Ours (MSM, Adapt.),0.05,17,4,7925.681
+secp256r1,Ours (Ind.),0.05,18,1,6867.049
+secp256r1,Ours (MSM, Split),0.05,18,128,5476.500
+secp256r1,Ours (MSM, Adapt.),0.05,18,4,7923.107
+secp256r1,Ours (Ind.),0.05,19,1,6863.186
+secp256r1,Ours (MSM, Split),0.05,19,128,5833.971
+secp256r1,Ours (MSM, Adapt.),0.05,19,4,7917.965
+secp256r1,Ours (Ind.),0.05,20,1,6865.504
+secp256r1,Ours (MSM, Split),0.05,20,128,5514.623
+secp256r1,Ours (MSM, Adapt.),0.05,20,4,7927.741
+secp256r1,Ours (Ind.),0.05,21,1,6825.175
+secp256r1,Ours (MSM, Split),0.05,21,128,5432.846
+secp256r1,Ours (MSM, Adapt.),0.05,21,4,7908.213
+secp256r1,Ours (Ind.),0.05,22,1,6853.163
+secp256r1,Ours (MSM, Split),0.05,22,128,5710.007
+secp256r1,Ours (MSM, Adapt.),0.05,22,4,7907.188
+secp256r1,Ours (Ind.),0.05,23,1,6860.871
+secp256r1,Ours (MSM, Split),0.05,23,128,5522.861
+secp256r1,Ours (MSM, Adapt.),0.05,23,4,7921.564
+secp256r1,Ours (Ind.),0.05,24,1,6857.785
+secp256r1,Ours (MSM, Split),0.05,24,128,5431.153
+secp256r1,Ours (MSM, Adapt.),0.05,24,4,7923.107
+secp256r1,Ours (Ind.),0.05,25,1,6863.186
+secp256r1,Ours (MSM, Split),0.05,25,128,5787.476
+secp256r1,Ours (MSM, Adapt.),0.05,25,4,8024.204
+secp256r1,Ours (Ind.),0.05,26,1,6868.596
+secp256r1,Ours (MSM, Split),0.05,26,128,5534.386
+secp256r1,Ours (MSM, Adapt.),0.05,26,4,7925.166
+secp256r1,Ours (Ind.),0.05,27,1,6867.823
+secp256r1,Ours (MSM, Split),0.05,27,128,5851.038
+secp256r1,Ours (MSM, Adapt.),0.05,27,4,8037.420
+secp256r1,Ours (Ind.),0.05,28,1,6871.691
+secp256r1,Ours (MSM, Split),0.05,28,128,5414.281
+secp256r1,Ours (MSM, Adapt.),0.05,28,4,7936.508
+secp256r1,Ours (Ind.),0.05,29,1,6868.983
+secp256r1,Ours (MSM, Split),0.05,29,128,5428.737
+secp256r1,Ours (MSM, Adapt.),0.05,29,4,7931.348
+secp256r1,Ours (Ind.),0.10,0,1,6580.830
+secp256r1,Ours (MSM, Split),0.10,0,128,4651.727
+secp256r1,Ours (MSM, Adapt.),0.10,0,2,7167.342
+secp256r1,Ours (Ind.),0.10,1,1,6559.060
+secp256r1,Ours (MSM, Split),0.10,1,128,4660.021
+secp256r1,Ours (MSM, Adapt.),0.10,1,2,7151.741
+secp256r1,Ours (Ind.),0.10,2,1,6578.947
+secp256r1,Ours (MSM, Split),0.10,2,128,4566.754
+secp256r1,Ours (MSM, Adapt.),0.10,2,2,7163.770
+secp256r1,Ours (Ind.),0.10,3,1,6584.221
+secp256r1,Ours (MSM, Split),0.10,3,128,4566.029
+secp256r1,Ours (MSM, Adapt.),0.10,3,2,7167.789
+secp256r1,Ours (Ind.),0.10,4,1,6584.975
+secp256r1,Ours (MSM, Split),0.10,4,128,4909.914
+secp256r1,Ours (MSM, Adapt.),0.10,4,2,7215.460
+secp256r1,Ours (Ind.),0.10,5,1,6581.583
+secp256r1,Ours (MSM, Split),0.10,5,128,4779.121
+secp256r1,Ours (MSM, Adapt.),0.10,5,2,7253.690
+secp256r1,Ours (Ind.),0.10,6,1,6565.051
+secp256r1,Ours (MSM, Split),0.10,6,128,4851.502
+secp256r1,Ours (MSM, Adapt.),0.10,6,2,7152.631
+secp256r1,Ours (Ind.),0.10,7,1,6577.442
+secp256r1,Ours (MSM, Split),0.10,7,128,4718.142
+secp256r1,Ours (MSM, Adapt.),0.10,7,2,7201.904
+secp256r1,Ours (Ind.),0.10,8,1,6564.676
+secp256r1,Ours (MSM, Split),0.10,8,128,4722.599
+secp256r1,Ours (MSM, Adapt.),0.10,8,2,6875.112
+secp256r1,Ours (Ind.),0.10,9,1,6532.235
+secp256r1,Ours (MSM, Split),0.10,9,128,4550.671
+secp256r1,Ours (MSM, Adapt.),0.10,9,2,7165.109
+secp256r1,Ours (Ind.),0.10,10,1,6563.552
+secp256r1,Ours (MSM, Split),0.10,10,128,4572.201
+secp256r1,Ours (MSM, Adapt.),0.10,10,2,7156.192
+secp256r1,Ours (Ind.),0.10,11,1,6577.818
+secp256r1,Ours (MSM, Split),0.10,11,128,4447.538
+secp256r1,Ours (MSM, Adapt.),0.10,11,2,7147.741
+secp256r1,Ours (Ind.),0.10,12,1,6557.564
+secp256r1,Ours (MSM, Split),0.10,12,128,4452.187
+secp256r1,Ours (MSM, Adapt.),0.10,12,2,7160.202
+secp256r1,Ours (Ind.),0.10,13,1,6567.301
+secp256r1,Ours (MSM, Split),0.10,13,128,4582.038
+secp256r1,Ours (MSM, Adapt.),0.10,13,2,7143.301
+secp256r1,Ours (Ind.),0.10,14,1,6545.993
+secp256r1,Ours (MSM, Split),0.10,14,128,4750.299
+secp256r1,Ours (MSM, Adapt.),0.10,14,2,7183.459
+secp256r1,Ours (Ind.),0.10,15,1,6577.818
+secp256r1,Ours (MSM, Split),0.10,15,128,4686.609
+secp256r1,Ours (MSM, Adapt.),0.10,15,2,7208.675
+secp256r1,Ours (Ind.),0.10,16,1,6579.324
+secp256r1,Ours (MSM, Split),0.10,16,128,4598.161
+secp256r1,Ours (MSM, Adapt.),0.10,16,2,7155.301
+secp256r1,Ours (Ind.),0.10,17,1,6576.314
+secp256r1,Ours (MSM, Split),0.10,17,128,4706.171
+secp256r1,Ours (MSM, Adapt.),0.10,17,2,7205.062
+secp256r1,Ours (Ind.),0.10,18,1,6577.818
+secp256r1,Ours (MSM, Split),0.10,18,128,4703.476
+secp256r1,Ours (MSM, Adapt.),0.10,18,2,7252.318
+secp256r1,Ours (Ind.),0.10,19,1,6574.434
+secp256r1,Ours (MSM, Split),0.10,19,128,4516.889
+secp256r1,Ours (MSM, Adapt.),0.10,19,2,7158.419
+secp256r1,Ours (Ind.),0.10,20,1,6578.571
+secp256r1,Ours (MSM, Split),0.10,20,128,4667.587
+secp256r1,Ours (MSM, Adapt.),0.10,20,2,7161.093
+secp256r1,Ours (Ind.),0.10,21,1,6576.314
+secp256r1,Ours (MSM, Split),0.10,21,128,4617.918
+secp256r1,Ours (MSM, Adapt.),0.10,21,2,7148.185
+secp256r1,Ours (Ind.),0.10,22,1,6576.314
+secp256r1,Ours (MSM, Split),0.10,22,128,4466.193
+secp256r1,Ours (MSM, Adapt.),0.10,22,2,7150.852
+secp256r1,Ours (Ind.),0.10,23,1,6575.938
+secp256r1,Ours (MSM, Split),0.10,23,128,4592.468
+secp256r1,Ours (MSM, Adapt.),0.10,23,2,7206.417
+secp256r1,Ours (Ind.),0.10,24,1,6573.682
+secp256r1,Ours (MSM, Split),0.10,24,128,4709.255
+secp256r1,Ours (MSM, Adapt.),0.10,24,2,7250.032
+secp256r1,Ours (Ind.),0.10,25,1,6577.442
+secp256r1,Ours (MSM, Split),0.10,25,128,4682.982
+secp256r1,Ours (MSM, Adapt.),0.10,25,2,7202.806
+secp256r1,Ours (Ind.),0.10,26,1,6572.180
+secp256r1,Ours (MSM, Split),0.10,26,128,4465.499
+secp256r1,Ours (MSM, Adapt.),0.10,26,2,7148.629
+secp256r1,Ours (Ind.),0.10,27,1,6571.804
+secp256r1,Ours (MSM, Split),0.10,27,128,4675.557
+secp256r1,Ours (MSM, Adapt.),0.10,27,2,7157.973
+secp256r1,Ours (Ind.),0.10,28,1,6565.426
+secp256r1,Ours (MSM, Split),0.10,28,128,4364.492
+secp256r1,Ours (MSM, Adapt.),0.10,28,2,7159.756
+secp256r1,Ours (Ind.),0.10,29,1,6578.571
+secp256r1,Ours (MSM, Split),0.10,29,128,4558.969
+secp256r1,Ours (MSM, Adapt.),0.10,29,2,7155.301
+secp256r1,Ours (Ind.),0.15,0,1,6319.207
+secp256r1,Ours (MSM, Split),0.15,0,128,4118.959
+secp256r1,Ours (MSM, Adapt.),0.15,0,2,6676.467
+secp256r1,Ours (Ind.),0.15,1,1,6325.808
+secp256r1,Ours (MSM, Split),0.15,1,128,4158.242
+secp256r1,Ours (MSM, Adapt.),0.15,1,2,6672.788
+secp256r1,Ours (Ind.),0.15,2,1,6314.448
+secp256r1,Ours (MSM, Split),0.15,2,128,4078.578
+secp256r1,Ours (MSM, Adapt.),0.15,2,2,6679.331
+secp256r1,Ours (Ind.),0.15,3,1,6322.506
+secp256r1,Ours (MSM, Split),0.15,3,128,4108.711
+secp256r1,Ours (MSM, Adapt.),0.15,3,2,6676.467
+secp256r1,Ours (Ind.),0.15,4,1,6325.074
+secp256r1,Ours (MSM, Split),0.15,4,128,4065.041
+secp256r1,Ours (MSM, Adapt.),0.15,4,2,6629.767
+secp256r1,Ours (Ind.),0.15,5,1,6318.841
+secp256r1,Ours (MSM, Split),0.15,5,128,4011.187
+secp256r1,Ours (MSM, Adapt.),0.15,5,2,6635.013
+secp256r1,Ours (Ind.),0.15,6,1,6327.277
+secp256r1,Ours (MSM, Split),0.15,6,128,4207.844
+secp256r1,Ours (MSM, Adapt.),0.15,6,2,6724.244
+secp256r1,Ours (Ind.),0.15,7,1,6315.546
+secp256r1,Ours (MSM, Split),0.15,7,128,4106.235
+secp256r1,Ours (MSM, Adapt.),0.15,7,2,6637.438
+secp256r1,Ours (Ind.),0.15,8,1,6321.039
+secp256r1,Ours (MSM, Split),0.15,8,128,4152.856
+secp256r1,Ours (MSM, Adapt.),0.15,8,2,6721.342
+secp256r1,Ours (Ind.),0.15,9,1,6321.772
+secp256r1,Ours (MSM, Split),0.15,9,128,3784.065
+secp256r1,Ours (MSM, Adapt.),0.15,9,2,6624.932
+secp256r1,Ours (Ind.),0.15,10,1,6282.059
+secp256r1,Ours (MSM, Split),0.15,10,128,4000.147
+secp256r1,Ours (MSM, Adapt.),0.15,10,2,6658.115
+secp256r1,Ours (Ind.),0.15,11,1,6296.938
+secp256r1,Ours (MSM, Split),0.15,11,128,4141.967
+secp256r1,Ours (MSM, Adapt.),0.15,11,2,6708.105
+secp256r1,Ours (Ind.),0.15,12,1,6298.758
+secp256r1,Ours (MSM, Split),0.15,12,128,4115.848
+secp256r1,Ours (MSM, Adapt.),0.15,12,2,6668.706
+secp256r1,Ours (Ind.),0.15,13,1,6305.681
+secp256r1,Ours (MSM, Split),0.15,13,128,4121.918
+secp256r1,Ours (MSM, Adapt.),0.15,13,2,6707.280
+secp256r1,Ours (Ind.),0.15,14,1,6314.814
+secp256r1,Ours (MSM, Split),0.15,14,128,4286.950
+secp256r1,Ours (MSM, Adapt.),0.15,14,2,6803.570
+secp256r1,Ours (Ind.),0.15,15,1,6323.973
+secp256r1,Ours (MSM, Split),0.15,15,128,4134.426
+secp256r1,Ours (MSM, Adapt.),0.15,15,2,6673.197
+secp256r1,Ours (Ind.),0.15,16,1,6322.506
+secp256r1,Ours (MSM, Split),0.15,16,128,4150.958
+secp256r1,Ours (MSM, Adapt.),0.15,16,2,6666.667
+secp256r1,Ours (Ind.),0.15,17,1,6300.942
+secp256r1,Ours (MSM, Split),0.15,17,128,4105.307
+secp256r1,Ours (MSM, Adapt.),0.15,17,2,6609.265
+secp256r1,Ours (Ind.),0.15,18,1,6315.180
+secp256r1,Ours (MSM, Split),0.15,18,128,4239.925
+secp256r1,Ours (MSM, Adapt.),0.15,18,2,6716.372
+secp256r1,Ours (Ind.),0.15,19,1,6320.673
+secp256r1,Ours (MSM, Split),0.15,19,128,4231.202
+secp256r1,Ours (MSM, Adapt.),0.15,19,2,6764.304
+secp256r1,Ours (Ind.),0.15,20,1,6326.542
+secp256r1,Ours (MSM, Split),0.15,20,128,4070.506
+secp256r1,Ours (MSM, Adapt.),0.15,20,2,6673.197
+secp256r1,Ours (Ind.),0.15,21,1,6319.207
+secp256r1,Ours (MSM, Split),0.15,21,128,3954.720
+secp256r1,Ours (MSM, Adapt.),0.15,21,2,6696.566
+secp256r1,Ours (Ind.),0.15,22,1,6252.151
+secp256r1,Ours (MSM, Split),0.15,22,128,4052.647
+secp256r1,Ours (MSM, Adapt.),0.15,22,2,6664.221
+secp256r1,Ours (Ind.),0.15,23,1,6304.951
+secp256r1,Ours (MSM, Split),0.15,23,128,4404.752
+secp256r1,Ours (MSM, Adapt.),0.15,23,2,6861.387
+secp256r1,Ours (Ind.),0.15,24,1,6329.849
+secp256r1,Ours (MSM, Split),0.15,24,128,4189.729
+secp256r1,Ours (MSM, Adapt.),0.15,24,2,6683.836
+secp256r1,Ours (Ind.),0.15,25,1,6328.012
+secp256r1,Ours (MSM, Split),0.15,25,128,4148.114
+secp256r1,Ours (MSM, Adapt.),0.15,25,2,6681.378
+secp256r1,Ours (Ind.),0.15,26,1,6327.644
+secp256r1,Ours (MSM, Split),0.15,26,128,4130.822
+secp256r1,Ours (MSM, Adapt.),0.15,26,2,6681.378
+secp256r1,Ours (Ind.),0.15,27,1,6330.584
+secp256r1,Ours (MSM, Split),0.15,27,128,4222.678
+secp256r1,Ours (MSM, Adapt.),0.15,27,2,6685.476
+secp256r1,Ours (Ind.),0.15,28,1,6323.239
+secp256r1,Ours (MSM, Split),0.15,28,128,4192.146
+secp256r1,Ours (MSM, Adapt.),0.15,28,2,6759.690
+secp256r1,Ours (Ind.),0.15,29,1,6327.644
+secp256r1,Ours (MSM, Split),0.15,29,128,4229.232
+secp256r1,Ours (MSM, Adapt.),0.15,29,2,6759.690
+secp256r1,Ours (Ind.),0.20,0,1,6019.475
+secp256r1,Ours (MSM, Split),0.20,0,128,3775.261
+secp256r1,Ours (MSM, Adapt.),0.20,0,2,6136.077
+secp256r1,Ours (Ind.),0.20,1,1,6020.541
+secp256r1,Ours (MSM, Split),0.20,1,128,3668.141
+secp256r1,Ours (MSM, Adapt.),0.20,1,2,6121.347
+secp256r1,Ours (Ind.),0.20,2,1,6021.607
+secp256r1,Ours (MSM, Split),0.20,2,128,3724.123
+secp256r1,Ours (MSM, Adapt.),0.20,2,2,6129.808
+secp256r1,Ours (Ind.),0.20,3,1,6022.318
+secp256r1,Ours (MSM, Split),0.20,3,128,3744.768
+secp256r1,Ours (MSM, Adapt.),0.20,3,2,6214.965
+secp256r1,Ours (Ind.),0.20,4,1,6018.054
+secp256r1,Ours (MSM, Split),0.20,4,128,3729.979
+secp256r1,Ours (MSM, Adapt.),0.20,4,2,6251.915
+secp256r1,Ours (Ind.),0.20,5,1,6023.029
+secp256r1,Ours (MSM, Split),0.20,5,128,3642.857
+secp256r1,Ours (MSM, Adapt.),0.20,5,2,6174.708
+secp256r1,Ours (Ind.),0.20,6,1,6021.962
+secp256r1,Ours (MSM, Split),0.20,6,128,3664.978
+secp256r1,Ours (MSM, Adapt.),0.20,6,2,6122.449
+secp256r1,Ours (Ind.),0.20,7,1,6023.385
+secp256r1,Ours (MSM, Split),0.20,7,128,3780.718
+secp256r1,Ours (MSM, Adapt.),0.20,7,2,6248.086
+secp256r1,Ours (Ind.),0.20,8,1,6021.607
+secp256r1,Ours (MSM, Split),0.20,8,128,3679.786
+secp256r1,Ours (MSM, Adapt.),0.20,8,2,6166.495
+secp256r1,Ours (Ind.),0.20,9,1,6019.830
+secp256r1,Ours (MSM, Split),0.20,9,128,3622.802
+secp256r1,Ours (MSM, Adapt.),0.20,9,2,6096.468
+secp256r1,Ours (Ind.),0.20,10,1,6017.344
+secp256r1,Ours (MSM, Split),0.20,10,128,3760.369
+secp256r1,Ours (MSM, Adapt.),0.20,10,2,6131.650
+secp256r1,Ours (Ind.),0.20,11,1,5866.452
+secp256r1,Ours (MSM, Split),0.20,11,128,3885.418
+secp256r1,Ours (MSM, Adapt.),0.20,11,2,6116.942
+secp256r1,Ours (Ind.),0.20,12,1,6013.087
+secp256r1,Ours (MSM, Split),0.20,12,128,3754.693
+secp256r1,Ours (MSM, Adapt.),0.20,12,2,6130.913
+secp256r1,Ours (Ind.),0.20,13,1,6020.185
+secp256r1,Ours (MSM, Split),0.20,13,128,3783.242
+secp256r1,Ours (MSM, Adapt.),0.20,13,2,6245.025
+secp256r1,Ours (Ind.),0.20,14,1,6015.925
+secp256r1,Ours (MSM, Split),0.20,14,128,3571.304
+secp256r1,Ours (MSM, Adapt.),0.20,14,2,6053.772
+secp256r1,Ours (Ind.),0.20,15,1,6019.830
+secp256r1,Ours (MSM, Split),0.20,15,128,3603.094
+secp256r1,Ours (MSM, Adapt.),0.20,15,2,6129.808
+secp256r1,Ours (Ind.),0.20,16,1,6015.925
+secp256r1,Ours (MSM, Split),0.20,16,128,3622.545
+secp256r1,Ours (MSM, Adapt.),0.20,16,2,6121.714
+secp256r1,Ours (Ind.),0.20,17,1,6016.989
+secp256r1,Ours (MSM, Split),0.20,17,128,3695.251
+secp256r1,Ours (MSM, Adapt.),0.20,17,2,6127.598
+secp256r1,Ours (Ind.),0.20,18,1,6021.251
+secp256r1,Ours (MSM, Split),0.20,18,128,3705.991
+secp256r1,Ours (MSM, Adapt.),0.20,18,2,6092.098
+secp256r1,Ours (Ind.),0.20,19,1,6025.164
+secp256r1,Ours (MSM, Split),0.20,19,128,3736.401
+secp256r1,Ours (MSM, Adapt.),0.20,19,2,6167.987
+secp256r1,Ours (Ind.),0.20,20,1,6022.318
+secp256r1,Ours (MSM, Split),0.20,20,128,3678.061
+secp256r1,Ours (MSM, Adapt.),0.20,20,2,6130.545
+secp256r1,Ours (Ind.),0.20,21,1,5912.015
+secp256r1,Ours (MSM, Split),0.20,21,128,3612.026
+secp256r1,Ours (MSM, Adapt.),0.20,21,2,6152.361
+secp256r1,Ours (Ind.),0.20,22,1,6010.253
+secp256r1,Ours (MSM, Split),0.20,22,128,3647.286
+secp256r1,Ours (MSM, Adapt.),0.20,22,2,6114.375
+secp256r1,Ours (Ind.),0.20,23,1,6014.151
+secp256r1,Ours (MSM, Split),0.20,23,128,3764.810
+secp256r1,Ours (MSM, Adapt.),0.20,23,2,6246.938
+secp256r1,Ours (Ind.),0.20,24,1,6016.989
+secp256r1,Ours (MSM, Split),0.20,24,128,3608.320
+secp256r1,Ours (MSM, Adapt.),0.20,24,2,6129.808
+secp256r1,Ours (Ind.),0.20,25,1,6015.925
+secp256r1,Ours (MSM, Split),0.20,25,128,3694.983
+secp256r1,Ours (MSM, Adapt.),0.20,25,2,6170.972
+secp256r1,Ours (Ind.),0.20,26,1,6023.029
+secp256r1,Ours (MSM, Split),0.20,26,128,3747.520
+secp256r1,Ours (MSM, Adapt.),0.20,26,2,6129.439
+secp256r1,Ours (Ind.),0.20,27,1,6018.409
+secp256r1,Ours (MSM, Split),0.20,27,128,3701.150
+secp256r1,Ours (MSM, Adapt.),0.20,27,2,6164.259
+secp256r1,Ours (Ind.),0.20,28,1,6012.024
+secp256r1,Ours (MSM, Split),0.20,28,128,3733.119
+secp256r1,Ours (MSM, Adapt.),0.20,28,2,6117.308
+secp256r1,Ours (Ind.),0.20,29,1,5997.178
+secp256r1,Ours (MSM, Split),0.20,29,128,3543.143
+secp256r1,Ours (MSM, Adapt.),0.20,29,2,6076.854
+secp256r1,BAEC (MSM, Split),0.00,0,128,41223.832
+secp256r1,BAEC (MSM, Split),0.00,1,128,41170.794
+secp256r1,BAEC (MSM, Split),0.00,2,128,41157.556
+secp256r1,BAEC (MSM, Split),0.00,3,128,41131.106
+secp256r1,BAEC (MSM, Split),0.00,4,128,41210.560
+secp256r1,BAEC (MSM, Split),0.00,5,128,41210.560
+secp256r1,BAEC (MSM, Split),0.00,6,128,41223.832
+secp256r1,BAEC (MSM, Split),0.00,7,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,8,128,41210.560
+secp256r1,BAEC (MSM, Split),0.00,9,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,10,128,41223.833
+secp256r1,BAEC (MSM, Split),0.00,11,128,41237.113
+secp256r1,BAEC (MSM, Split),0.00,12,128,41170.794
+secp256r1,BAEC (MSM, Split),0.00,13,128,41237.113
+secp256r1,BAEC (MSM, Split),0.00,14,128,41184.041
+secp256r1,BAEC (MSM, Split),0.00,15,128,41237.113
+secp256r1,BAEC (MSM, Split),0.00,16,128,41170.794
+secp256r1,BAEC (MSM, Split),0.00,17,128,41144.327
+secp256r1,BAEC (MSM, Split),0.00,18,128,41170.795
+secp256r1,BAEC (MSM, Split),0.00,19,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,20,128,41210.560
+secp256r1,BAEC (MSM, Split),0.00,21,128,41117.893
+secp256r1,BAEC (MSM, Split),0.00,22,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,23,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,24,128,41197.296
+secp256r1,BAEC (MSM, Split),0.00,25,128,41184.041
+secp256r1,BAEC (MSM, Split),0.00,26,128,41223.832
+secp256r1,BAEC (MSM, Split),0.00,27,128,41170.795
+secp256r1,BAEC (MSM, Split),0.00,28,128,41250.403
+secp256r1,BAEC (MSM, Split),0.00,29,128,41197.296
+secp256r1,BAEC (MSM, Split),0.05,0,128,10578.340
+secp256r1,BAEC (MSM, Split),0.05,1,128,10202.375
+secp256r1,BAEC (MSM, Split),0.05,2,128,10541.778
+secp256r1,BAEC (MSM, Split),0.05,3,128,10210.059
+secp256r1,BAEC (MSM, Split),0.05,4,128,10729.048
+secp256r1,BAEC (MSM, Split),0.05,5,128,12286.002
+secp256r1,BAEC (MSM, Split),0.05,6,128,11035.730
+secp256r1,BAEC (MSM, Split),0.05,7,128,10473.002
+secp256r1,BAEC (MSM, Split),0.05,8,128,9713.376
+secp256r1,BAEC (MSM, Split),0.05,9,128,10540.867
+secp256r1,BAEC (MSM, Split),0.05,10,128,10456.844
+secp256r1,BAEC (MSM, Split),0.05,11,128,10105.193
+secp256r1,BAEC (MSM, Split),0.05,12,128,10164.126
+secp256r1,BAEC (MSM, Split),0.05,13,128,10475.700
+secp256r1,BAEC (MSM, Split),0.05,14,128,10315.380
+secp256r1,BAEC (MSM, Split),0.05,15,128,9892.961
+secp256r1,BAEC (MSM, Split),0.05,16,128,10435.378
+secp256r1,BAEC (MSM, Split),0.05,17,128,10545.423
+secp256r1,BAEC (MSM, Split),0.05,18,128,10806.980
+secp256r1,BAEC (MSM, Split),0.05,19,128,10468.509
+secp256r1,BAEC (MSM, Split),0.05,20,128,13424.296
+secp256r1,BAEC (MSM, Split),0.05,21,128,10943.667
+secp256r1,BAEC (MSM, Split),0.05,22,128,10450.574
+secp256r1,BAEC (MSM, Split),0.05,23,128,10474.800
+secp256r1,BAEC (MSM, Split),0.05,24,128,10673.666
+secp256r1,BAEC (MSM, Split),0.05,25,128,12088.783
+secp256r1,BAEC (MSM, Split),0.05,26,128,11616.835
+secp256r1,BAEC (MSM, Split),0.05,27,128,11172.161
+secp256r1,BAEC (MSM, Split),0.05,28,128,10613.310
+secp256r1,BAEC (MSM, Split),0.05,29,128,10830.004
+secp256r1,BAEC (MSM, Split),0.10,0,128,7867.013
+secp256r1,BAEC (MSM, Split),0.10,1,128,8216.046
+secp256r1,BAEC (MSM, Split),0.10,2,128,7836.991
+secp256r1,BAEC (MSM, Split),0.10,3,128,8063.385
+secp256r1,BAEC (MSM, Split),0.10,4,128,9076.559
+secp256r1,BAEC (MSM, Split),0.10,5,128,7819.937
+secp256r1,BAEC (MSM, Split),0.10,6,128,8015.054
+secp256r1,BAEC (MSM, Split),0.10,7,128,7726.418
+secp256r1,BAEC (MSM, Split),0.10,8,128,8040.833
+secp256r1,BAEC (MSM, Split),0.10,9,128,8030.165
+secp256r1,BAEC (MSM, Split),0.10,10,128,7779.732
+secp256r1,BAEC (MSM, Split),0.10,11,128,7751.938
+secp256r1,BAEC (MSM, Split),0.10,12,128,9072.263
+secp256r1,BAEC (MSM, Split),0.10,13,128,7802.429
+secp256r1,BAEC (MSM, Split),0.10,14,128,8061.689
+secp256r1,BAEC (MSM, Split),0.10,15,128,7745.151
+secp256r1,BAEC (MSM, Split),0.10,16,128,7791.328
+secp256r1,BAEC (MSM, Split),0.10,17,128,7776.576
+secp256r1,BAEC (MSM, Split),0.10,18,128,7756.121
+secp256r1,BAEC (MSM, Split),0.10,19,128,8868.667
+secp256r1,BAEC (MSM, Split),0.10,20,128,8375.819
+secp256r1,BAEC (MSM, Split),0.10,21,128,8409.506
+secp256r1,BAEC (MSM, Split),0.10,22,128,7882.651
+secp256r1,BAEC (MSM, Split),0.10,23,128,7450.599
+secp256r1,BAEC (MSM, Split),0.10,24,128,7516.831
+secp256r1,BAEC (MSM, Split),0.10,25,128,7632.068
+secp256r1,BAEC (MSM, Split),0.10,26,128,7823.129
+secp256r1,BAEC (MSM, Split),0.10,27,128,7892.389
+secp256r1,BAEC (MSM, Split),0.10,28,128,8006.126
+secp256r1,BAEC (MSM, Split),0.10,29,128,8064.516
+secp256r1,BAEC (MSM, Split),0.15,0,128,6810.372
+secp256r1,BAEC (MSM, Split),0.15,1,128,6808.245
+secp256r1,BAEC (MSM, Split),0.15,2,128,6551.662
+secp256r1,BAEC (MSM, Split),0.15,3,128,6854.915
+secp256r1,BAEC (MSM, Split),0.15,4,128,6863.548
+secp256r1,BAEC (MSM, Split),0.15,5,128,7762.980
+secp256r1,BAEC (MSM, Split),0.15,6,128,6951.974
+secp256r1,BAEC (MSM, Split),0.15,7,128,6821.453
+secp256r1,BAEC (MSM, Split),0.15,8,128,6561.917
+secp256r1,BAEC (MSM, Split),0.15,9,128,6491.573
+secp256r1,BAEC (MSM, Split),0.15,10,128,6607.262
+secp256r1,BAEC (MSM, Split),0.15,11,128,6478.455
+secp256r1,BAEC (MSM, Split),0.15,12,128,6702.330
+secp256r1,BAEC (MSM, Split),0.15,13,128,6388.840
+secp256r1,BAEC (MSM, Split),0.15,14,128,6781.137
+secp256r1,BAEC (MSM, Split),0.15,15,128,7105.143
+secp256r1,BAEC (MSM, Split),0.15,16,128,6612.072
+secp256r1,BAEC (MSM, Split),0.15,17,128,6401.973
+secp256r1,BAEC (MSM, Split),0.15,18,128,6560.732
+secp256r1,BAEC (MSM, Split),0.15,19,128,6586.103
+secp256r1,BAEC (MSM, Split),0.15,20,128,7011.901
+secp256r1,BAEC (MSM, Split),0.15,21,128,7035.889
+secp256r1,BAEC (MSM, Split),0.15,22,128,7105.606
+secp256r1,BAEC (MSM, Split),0.15,23,128,6438.275
+secp256r1,BAEC (MSM, Split),0.15,24,128,6566.661
+secp256r1,BAEC (MSM, Split),0.15,25,128,6803.995
+secp256r1,BAEC (MSM, Split),0.15,26,128,7491.409
+secp256r1,BAEC (MSM, Split),0.15,27,128,6751.734
+secp256r1,BAEC (MSM, Split),0.15,28,128,6737.545
+secp256r1,BAEC (MSM, Split),0.15,29,128,7036.798
+secp256r1,BAEC (MSM, Split),0.20,0,128,6006.713
+secp256r1,BAEC (MSM, Split),0.20,1,128,5720.695
+secp256r1,BAEC (MSM, Split),0.20,2,128,5958.640
+secp256r1,BAEC (MSM, Split),0.20,3,128,6011.315
+secp256r1,BAEC (MSM, Split),0.20,4,128,5775.437
+secp256r1,BAEC (MSM, Split),0.20,5,128,6145.319
+secp256r1,BAEC (MSM, Split),0.20,6,128,5749.070
+secp256r1,BAEC (MSM, Split),0.20,7,128,6008.483
+secp256r1,BAEC (MSM, Split),0.20,8,128,5847.283
+secp256r1,BAEC (MSM, Split),0.20,9,128,5636.916
+secp256r1,BAEC (MSM, Split),0.20,10,128,5745.184
+secp256r1,BAEC (MSM, Split),0.20,11,128,5826.574
+secp256r1,BAEC (MSM, Split),0.20,12,128,5871.179
+secp256r1,BAEC (MSM, Split),0.20,13,128,5672.024
+secp256r1,BAEC (MSM, Split),0.20,14,128,5336.403
+secp256r1,BAEC (MSM, Split),0.20,15,128,5815.611
+secp256r1,BAEC (MSM, Split),0.20,16,128,5916.817
+secp256r1,BAEC (MSM, Split),0.20,17,128,5586.898
+secp256r1,BAEC (MSM, Split),0.20,18,128,5813.953
+secp256r1,BAEC (MSM, Split),0.20,19,128,5817.269
+secp256r1,BAEC (MSM, Split),0.20,20,128,6058.806
+secp256r1,BAEC (MSM, Split),0.20,21,128,5708.529
+secp256r1,BAEC (MSM, Split),0.20,22,128,5757.182
+secp256r1,BAEC (MSM, Split),0.20,23,128,5810.641
+secp256r1,BAEC (MSM, Split),0.20,24,128,5627.586
+secp256r1,BAEC (MSM, Split),0.20,25,128,5770.210
+secp256r1,BAEC (MSM, Split),0.20,26,128,5878.624
+secp256r1,BAEC (MSM, Split),0.20,27,128,5823.247
+secp256r1,BAEC (MSM, Split),0.20,28,128,5811.304
+secp256r1,BAEC (MSM, Split),0.20,29,128,5658.807
+secp256r1,BAME (MSM, Split),0.00,0,128,25296.443
+secp256r1,BAME (MSM, Split),0.00,1,128,25326.474
+secp256r1,BAME (MSM, Split),0.00,2,128,25311.449
+secp256r1,BAME (MSM, Split),0.00,3,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,4,128,25311.449
+secp256r1,BAME (MSM, Split),0.00,5,128,25326.474
+secp256r1,BAME (MSM, Split),0.00,6,128,25306.445
+secp256r1,BAME (MSM, Split),0.00,7,128,25306.445
+secp256r1,BAME (MSM, Split),0.00,8,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,9,128,25316.456
+secp256r1,BAME (MSM, Split),0.00,10,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,11,128,25326.474
+secp256r1,BAME (MSM, Split),0.00,12,128,25311.449
+secp256r1,BAME (MSM, Split),0.00,13,128,25296.443
+secp256r1,BAME (MSM, Split),0.00,14,128,25316.456
+secp256r1,BAME (MSM, Split),0.00,15,128,25316.456
+secp256r1,BAME (MSM, Split),0.00,16,128,25301.443
+secp256r1,BAME (MSM, Split),0.00,17,128,25306.445
+secp256r1,BAME (MSM, Split),0.00,18,128,25311.449
+secp256r1,BAME (MSM, Split),0.00,19,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,20,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,21,128,25306.445
+secp256r1,BAME (MSM, Split),0.00,22,128,25316.456
+secp256r1,BAME (MSM, Split),0.00,23,128,25306.445
+secp256r1,BAME (MSM, Split),0.00,24,128,25311.449
+secp256r1,BAME (MSM, Split),0.00,25,128,25291.444
+secp256r1,BAME (MSM, Split),0.00,26,128,25351.555
+secp256r1,BAME (MSM, Split),0.00,27,128,25301.443
+secp256r1,BAME (MSM, Split),0.00,28,128,25321.464
+secp256r1,BAME (MSM, Split),0.00,29,128,25306.445
+secp256r1,BAME (MSM, Split),0.05,0,128,7994.758
+secp256r1,BAME (MSM, Split),0.05,1,128,6595.308
+secp256r1,BAME (MSM, Split),0.05,2,128,7208.272
+secp256r1,BAME (MSM, Split),0.05,3,128,6763.874
+secp256r1,BAME (MSM, Split),0.05,4,128,7366.260
+secp256r1,BAME (MSM, Split),0.05,5,128,6858.171
+secp256r1,BAME (MSM, Split),0.05,6,128,6791.360
+secp256r1,BAME (MSM, Split),0.05,7,128,7841.625
+secp256r1,BAME (MSM, Split),0.05,8,128,6982.601
+secp256r1,BAME (MSM, Split),0.05,9,128,7242.505
+secp256r1,BAME (MSM, Split),0.05,10,128,7187.887
+secp256r1,BAME (MSM, Split),0.05,11,128,7090.962
+secp256r1,BAME (MSM, Split),0.05,12,128,7497.542
+secp256r1,BAME (MSM, Split),0.05,13,128,7309.328
+secp256r1,BAME (MSM, Split),0.05,14,128,6949.587
+secp256r1,BAME (MSM, Split),0.05,15,128,6976.611
+secp256r1,BAME (MSM, Split),0.05,16,128,7191.700
+secp256r1,BAME (MSM, Split),0.05,17,128,6753.017
+secp256r1,BAME (MSM, Split),0.05,18,128,6924.343
+secp256r1,BAME (MSM, Split),0.05,19,128,7081.495
+secp256r1,BAME (MSM, Split),0.05,20,128,7833.066
+secp256r1,BAME (MSM, Split),0.05,21,128,6747.041
+secp256r1,BAME (MSM, Split),0.05,22,128,6683.467
+secp256r1,BAME (MSM, Split),0.05,23,128,7547.170
+secp256r1,BAME (MSM, Split),0.05,24,128,7317.658
+secp256r1,BAME (MSM, Split),0.05,25,128,7015.123
+secp256r1,BAME (MSM, Split),0.05,26,128,7188.310
+secp256r1,BAME (MSM, Split),0.05,27,128,7477.781
+secp256r1,BAME (MSM, Split),0.05,28,128,6874.789
+secp256r1,BAME (MSM, Split),0.05,29,128,7385.435
+secp256r1,BAME (MSM, Split),0.10,0,128,5661.120
+secp256r1,BAME (MSM, Split),0.10,1,128,5402.358
+secp256r1,BAME (MSM, Split),0.10,2,128,5523.800
+secp256r1,BAME (MSM, Split),0.10,3,128,5246.111
+secp256r1,BAME (MSM, Split),0.10,4,128,5204.797
+secp256r1,BAME (MSM, Split),0.10,5,128,5117.935
+secp256r1,BAME (MSM, Split),0.10,6,128,5327.527
+secp256r1,BAME (MSM, Split),0.10,7,128,5419.926
+secp256r1,BAME (MSM, Split),0.10,8,128,5776.572
+secp256r1,BAME (MSM, Split),0.10,9,128,5301.494
+secp256r1,BAME (MSM, Split),0.10,10,128,5291.736
+secp256r1,BAME (MSM, Split),0.10,11,128,5201.502
+secp256r1,BAME (MSM, Split),0.10,12,128,5246.350
+secp256r1,BAME (MSM, Split),0.10,13,128,5456.961
+secp256r1,BAME (MSM, Split),0.10,14,128,5254.741
+secp256r1,BAME (MSM, Split),0.10,15,128,5705.214
+secp256r1,BAME (MSM, Split),0.10,16,128,5629.804
+secp256r1,BAME (MSM, Split),0.10,17,128,5196.801
+secp256r1,BAME (MSM, Split),0.10,18,128,5203.620
+secp256r1,BAME (MSM, Split),0.10,19,128,5776.282
+secp256r1,BAME (MSM, Split),0.10,20,128,5280.801
+secp256r1,BAME (MSM, Split),0.10,21,128,5338.657
+secp256r1,BAME (MSM, Split),0.10,22,128,5453.338
+secp256r1,BAME (MSM, Split),0.10,23,128,5295.878
+secp256r1,BAME (MSM, Split),0.10,24,128,5251.142
+secp256r1,BAME (MSM, Split),0.10,25,128,5212.346
+secp256r1,BAME (MSM, Split),0.10,26,128,5446.107
+secp256r1,BAME (MSM, Split),0.10,27,128,5225.610
+secp256r1,BAME (MSM, Split),0.10,28,128,5471.501
+secp256r1,BAME (MSM, Split),0.10,29,128,5562.811
+secp256r1,BAME (MSM, Split),0.15,0,128,4349.908
+secp256r1,BAME (MSM, Split),0.15,1,128,4394.453
+secp256r1,BAME (MSM, Split),0.15,2,128,4601.292
+secp256r1,BAME (MSM, Split),0.15,3,128,4510.656
+secp256r1,BAME (MSM, Split),0.15,4,128,4633.566
+secp256r1,BAME (MSM, Split),0.15,5,128,4583.298
+secp256r1,BAME (MSM, Split),0.15,6,128,4650.171
+secp256r1,BAME (MSM, Split),0.15,7,128,4473.997
+secp256r1,BAME (MSM, Split),0.15,8,128,4337.273
+secp256r1,BAME (MSM, Split),0.15,9,128,4605.374
+secp256r1,BAME (MSM, Split),0.15,10,128,4706.187
+secp256r1,BAME (MSM, Split),0.15,11,128,4381.557
+secp256r1,BAME (MSM, Split),0.15,12,128,4522.822
+secp256r1,BAME (MSM, Split),0.15,13,128,5005.281
+secp256r1,BAME (MSM, Split),0.15,14,128,4419.218
+secp256r1,BAME (MSM, Split),0.15,15,128,4501.156
+secp256r1,BAME (MSM, Split),0.15,16,128,4404.752
+secp256r1,BAME (MSM, Split),0.15,17,128,4716.573
+secp256r1,BAME (MSM, Split),0.15,18,128,4483.198
+secp256r1,BAME (MSM, Split),0.15,19,128,4556.666
+secp256r1,BAME (MSM, Split),0.15,20,128,4825.998
+secp256r1,BAME (MSM, Split),0.15,21,128,4729.876
+secp256r1,BAME (MSM, Split),0.15,22,128,4591.987
+secp256r1,BAME (MSM, Split),0.15,23,128,4399.952
+secp256r1,BAME (MSM, Split),0.15,24,128,4473.447
+secp256r1,BAME (MSM, Split),0.15,25,128,4470.511
+secp256r1,BAME (MSM, Split),0.15,26,128,4366.287
+secp256r1,BAME (MSM, Split),0.15,27,128,4685.149
+secp256r1,BAME (MSM, Split),0.15,28,128,4588.701
+secp256r1,BAME (MSM, Split),0.15,29,128,4644.622
+secp256r1,BAME (MSM, Split),0.20,0,128,3779.318
+secp256r1,BAME (MSM, Split),0.20,1,128,3651.856
+secp256r1,BAME (MSM, Split),0.20,2,128,3888.974
+secp256r1,BAME (MSM, Split),0.20,3,128,3772.050
+secp256r1,BAME (MSM, Split),0.20,4,128,3809.808
+secp256r1,BAME (MSM, Split),0.20,5,128,3951.038
+secp256r1,BAME (MSM, Split),0.20,6,128,3814.225
+secp256r1,BAME (MSM, Split),0.20,7,128,3777.498
+secp256r1,BAME (MSM, Split),0.20,8,128,3975.988
+secp256r1,BAME (MSM, Split),0.20,9,128,3918.706
+secp256r1,BAME (MSM, Split),0.20,10,128,3908.196
+secp256r1,BAME (MSM, Split),0.20,11,128,3776.519
+secp256r1,BAME (MSM, Split),0.20,12,128,3841.085
+secp256r1,BAME (MSM, Split),0.20,13,128,3721.405
+secp256r1,BAME (MSM, Split),0.20,14,128,3871.849
+secp256r1,BAME (MSM, Split),0.20,15,128,4032.896
+secp256r1,BAME (MSM, Split),0.20,16,128,3874.202
+secp256r1,BAME (MSM, Split),0.20,17,128,3879.802
+secp256r1,BAME (MSM, Split),0.20,18,128,3787.316
+secp256r1,BAME (MSM, Split),0.20,19,128,3929.576
+secp256r1,BAME (MSM, Split),0.20,20,128,4287.336
+secp256r1,BAME (MSM, Split),0.20,21,128,3927.155
+secp256r1,BAME (MSM, Split),0.20,22,128,4011.326
+secp256r1,BAME (MSM, Split),0.20,23,128,3764.393
+secp256r1,BAME (MSM, Split),0.20,24,128,3929.576
+secp256r1,BAME (MSM, Split),0.20,25,128,3787.597
+secp256r1,BAME (MSM, Split),0.20,26,128,4068.608
+secp256r1,BAME (MSM, Split),0.20,27,128,3958.398
+secp256r1,BAME (MSM, Split),0.20,28,128,3893.873
+secp256r1,BAME (MSM, Split),0.20,29,128,3844.559
+secp256r1,PPT-CLAMA (Ind.),0.00,0,1,5485.558
+secp256r1,PPT-CLAMA (Ind.),0.00,1,1,5486.263
+secp256r1,PPT-CLAMA (Ind.),0.00,2,1,5486.498
+secp256r1,PPT-CLAMA (Ind.),0.00,3,1,5484.852
+secp256r1,PPT-CLAMA (Ind.),0.00,4,1,5125.125
+secp256r1,PPT-CLAMA (Ind.),0.00,5,1,5486.968
+secp256r1,PPT-CLAMA (Ind.),0.00,6,1,5488.615
+secp256r1,PPT-CLAMA (Ind.),0.00,7,1,5485.793
+secp256r1,PPT-CLAMA (Ind.),0.00,8,1,5486.498
+secp256r1,PPT-CLAMA (Ind.),0.00,9,1,5487.909
+secp256r1,PPT-CLAMA (Ind.),0.00,10,1,5487.204
+secp256r1,PPT-CLAMA (Ind.),0.00,11,1,5485.322
+secp256r1,PPT-CLAMA (Ind.),0.00,12,1,5486.263
+secp256r1,PPT-CLAMA (Ind.),0.00,13,1,5476.639
+secp256r1,PPT-CLAMA (Ind.),0.00,14,1,5485.087
+secp256r1,PPT-CLAMA (Ind.),0.00,15,1,5486.733
+secp256r1,PPT-CLAMA (Ind.),0.00,16,1,5487.909
+secp256r1,PPT-CLAMA (Ind.),0.00,17,1,5485.322
+secp256r1,PPT-CLAMA (Ind.),0.00,18,1,5484.852
+secp256r1,PPT-CLAMA (Ind.),0.00,19,1,5486.028
+secp256r1,PPT-CLAMA (Ind.),0.00,20,1,5478.748
+secp256r1,PPT-CLAMA (Ind.),0.00,21,1,5486.028
+secp256r1,PPT-CLAMA (Ind.),0.00,22,1,5486.968
+secp256r1,PPT-CLAMA (Ind.),0.00,23,1,5488.615
+secp256r1,PPT-CLAMA (Ind.),0.00,24,1,5488.145
+secp256r1,PPT-CLAMA (Ind.),0.00,25,1,5487.204
+secp256r1,PPT-CLAMA (Ind.),0.00,26,1,5487.439
+secp256r1,PPT-CLAMA (Ind.),0.00,27,1,5488.145
+secp256r1,PPT-CLAMA (Ind.),0.00,28,1,5488.145
+secp256r1,PPT-CLAMA (Ind.),0.00,29,1,5489.086
+secp256r1,PPT-CLAMA (Ind.),0.05,0,1,5299.509
+secp256r1,PPT-CLAMA (Ind.),0.05,1,1,5189.943
+secp256r1,PPT-CLAMA (Ind.),0.05,2,1,5295.369
+secp256r1,PPT-CLAMA (Ind.),0.05,3,1,5302.503
+secp256r1,PPT-CLAMA (Ind.),0.05,4,1,5301.121
+secp256r1,PPT-CLAMA (Ind.),0.05,5,1,5299.509
+secp256r1,PPT-CLAMA (Ind.),0.05,6,1,5302.964
+secp256r1,PPT-CLAMA (Ind.),0.05,7,1,5301.121
+secp256r1,PPT-CLAMA (Ind.),0.05,8,1,5295.599
+secp256r1,PPT-CLAMA (Ind.),0.05,9,1,5294.679
+secp256r1,PPT-CLAMA (Ind.),0.05,10,1,5297.668
+secp256r1,PPT-CLAMA (Ind.),0.05,11,1,5296.518
+secp256r1,PPT-CLAMA (Ind.),0.05,12,1,5297.438
+secp256r1,PPT-CLAMA (Ind.),0.05,13,1,5298.128
+secp256r1,PPT-CLAMA (Ind.),0.05,14,1,5298.128
+secp256r1,PPT-CLAMA (Ind.),0.05,15,1,5296.288
+secp256r1,PPT-CLAMA (Ind.),0.05,16,1,5293.071
+secp256r1,PPT-CLAMA (Ind.),0.05,17,1,5097.990
+secp256r1,PPT-CLAMA (Ind.),0.05,18,1,5284.817
+secp256r1,PPT-CLAMA (Ind.),0.05,19,1,5294.450
+secp256r1,PPT-CLAMA (Ind.),0.05,20,1,5301.351
+secp256r1,PPT-CLAMA (Ind.),0.05,21,1,5302.964
+secp256r1,PPT-CLAMA (Ind.),0.05,22,1,5301.121
+secp256r1,PPT-CLAMA (Ind.),0.05,23,1,5195.469
+secp256r1,PPT-CLAMA (Ind.),0.05,24,1,5296.058
+secp256r1,PPT-CLAMA (Ind.),0.05,25,1,5296.748
+secp256r1,PPT-CLAMA (Ind.),0.05,26,1,5298.819
+secp256r1,PPT-CLAMA (Ind.),0.05,27,1,5296.978
+secp256r1,PPT-CLAMA (Ind.),0.05,28,1,5187.737
+secp256r1,PPT-CLAMA (Ind.),0.05,29,1,5293.760
+secp256r1,PPT-CLAMA (Ind.),0.10,0,1,5073.231
+secp256r1,PPT-CLAMA (Ind.),0.10,1,1,5073.455
+secp256r1,PPT-CLAMA (Ind.),0.10,2,1,5074.798
+secp256r1,PPT-CLAMA (Ind.),0.10,3,1,5073.007
+secp256r1,PPT-CLAMA (Ind.),0.10,4,1,5070.994
+secp256r1,PPT-CLAMA (Ind.),0.10,5,1,5075.470
+secp256r1,PPT-CLAMA (Ind.),0.10,6,1,5074.798
+secp256r1,PPT-CLAMA (Ind.),0.10,7,1,5071.665
+secp256r1,PPT-CLAMA (Ind.),0.10,8,1,5070.547
+secp256r1,PPT-CLAMA (Ind.),0.10,9,1,5066.526
+secp256r1,PPT-CLAMA (Ind.),0.10,10,1,5068.982
+secp256r1,PPT-CLAMA (Ind.),0.10,11,1,5069.653
+secp256r1,PPT-CLAMA (Ind.),0.10,12,1,5071.665
+secp256r1,PPT-CLAMA (Ind.),0.10,13,1,5073.679
+secp256r1,PPT-CLAMA (Ind.),0.10,14,1,5074.574
+secp256r1,PPT-CLAMA (Ind.),0.10,15,1,5073.679
+secp256r1,PPT-CLAMA (Ind.),0.10,16,1,5071.665
+secp256r1,PPT-CLAMA (Ind.),0.10,17,1,5073.231
+secp256r1,PPT-CLAMA (Ind.),0.10,18,1,5071.665
+secp256r1,PPT-CLAMA (Ind.),0.10,19,1,5071.665
+secp256r1,PPT-CLAMA (Ind.),0.10,20,1,5016.795
+secp256r1,PPT-CLAMA (Ind.),0.10,21,1,4988.505
+secp256r1,PPT-CLAMA (Ind.),0.10,22,1,5070.323
+secp256r1,PPT-CLAMA (Ind.),0.10,23,1,5071.441
+secp256r1,PPT-CLAMA (Ind.),0.10,24,1,5071.889
+secp256r1,PPT-CLAMA (Ind.),0.10,25,1,5068.535
+secp256r1,PPT-CLAMA (Ind.),0.10,26,1,4973.618
+secp256r1,PPT-CLAMA (Ind.),0.10,27,1,4958.179
+secp256r1,PPT-CLAMA (Ind.),0.10,28,1,5068.982
+secp256r1,PPT-CLAMA (Ind.),0.10,29,1,5070.770
+secp256r1,PPT-CLAMA (Ind.),0.15,0,1,4873.687
+secp256r1,PPT-CLAMA (Ind.),0.15,1,1,4873.904
+secp256r1,PPT-CLAMA (Ind.),0.15,2,1,4875.212
+secp256r1,PPT-CLAMA (Ind.),0.15,3,1,4872.815
+secp256r1,PPT-CLAMA (Ind.),0.15,4,1,4873.469
+secp256r1,PPT-CLAMA (Ind.),0.15,5,1,4874.994
+secp256r1,PPT-CLAMA (Ind.),0.15,6,1,4874.122
+secp256r1,PPT-CLAMA (Ind.),0.15,7,1,4678.112
+secp256r1,PPT-CLAMA (Ind.),0.15,8,1,4858.697
+secp256r1,PPT-CLAMA (Ind.),0.15,9,1,4871.726
+secp256r1,PPT-CLAMA (Ind.),0.15,10,1,4873.687
+secp256r1,PPT-CLAMA (Ind.),0.15,11,1,4872.815
+secp256r1,PPT-CLAMA (Ind.),0.15,12,1,4864.334
+secp256r1,PPT-CLAMA (Ind.),0.15,13,1,4873.904
+secp256r1,PPT-CLAMA (Ind.),0.15,14,1,4864.117
+secp256r1,PPT-CLAMA (Ind.),0.15,15,1,4873.904
+secp256r1,PPT-CLAMA (Ind.),0.15,16,1,4875.649
+secp256r1,PPT-CLAMA (Ind.),0.15,17,1,4875.649
+secp256r1,PPT-CLAMA (Ind.),0.15,18,1,4876.085
+secp256r1,PPT-CLAMA (Ind.),0.15,19,1,4875.212
+secp256r1,PPT-CLAMA (Ind.),0.15,20,1,4872.597
+secp256r1,PPT-CLAMA (Ind.),0.15,21,1,4875.867
+secp256r1,PPT-CLAMA (Ind.),0.15,22,1,4876.957
+secp256r1,PPT-CLAMA (Ind.),0.15,23,1,4874.994
+secp256r1,PPT-CLAMA (Ind.),0.15,24,1,4853.720
+secp256r1,PPT-CLAMA (Ind.),0.15,25,1,4871.726
+secp256r1,PPT-CLAMA (Ind.),0.15,26,1,4869.767
+secp256r1,PPT-CLAMA (Ind.),0.15,27,1,4869.332
+secp256r1,PPT-CLAMA (Ind.),0.15,28,1,4868.462
+secp256r1,PPT-CLAMA (Ind.),0.15,29,1,4768.988
+secp256r1,PPT-CLAMA (Ind.),0.20,0,1,4632.994
+secp256r1,PPT-CLAMA (Ind.),0.20,1,1,4633.836
+secp256r1,PPT-CLAMA (Ind.),0.20,2,1,4628.999
+secp256r1,PPT-CLAMA (Ind.),0.20,3,1,4632.994
+secp256r1,PPT-CLAMA (Ind.),0.20,4,1,4630.681
+secp256r1,PPT-CLAMA (Ind.),0.20,5,1,4634.047
+secp256r1,PPT-CLAMA (Ind.),0.20,6,1,4635.100
+secp256r1,PPT-CLAMA (Ind.),0.20,7,1,4635.942
+secp256r1,PPT-CLAMA (Ind.),0.20,8,1,4636.574
+secp256r1,PPT-CLAMA (Ind.),0.20,9,1,4633.205
+secp256r1,PPT-CLAMA (Ind.),0.20,10,1,4634.678
+secp256r1,PPT-CLAMA (Ind.),0.20,11,1,4635.731
+secp256r1,PPT-CLAMA (Ind.),0.20,12,1,4634.468
+secp256r1,PPT-CLAMA (Ind.),0.20,13,1,4628.999
+secp256r1,PPT-CLAMA (Ind.),0.20,14,1,4637.628
+secp256r1,PPT-CLAMA (Ind.),0.20,15,1,4635.521
+secp256r1,PPT-CLAMA (Ind.),0.20,16,1,4618.101
+secp256r1,PPT-CLAMA (Ind.),0.20,17,1,4634.047
+secp256r1,PPT-CLAMA (Ind.),0.20,18,1,4633.626
+secp256r1,PPT-CLAMA (Ind.),0.20,19,1,4634.047
+secp256r1,PPT-CLAMA (Ind.),0.20,20,1,4633.205
+secp256r1,PPT-CLAMA (Ind.),0.20,21,1,4633.626
+secp256r1,PPT-CLAMA (Ind.),0.20,22,1,4630.470
+secp256r1,PPT-CLAMA (Ind.),0.20,23,1,1354.744
+secp256r1,PPT-CLAMA (Ind.),0.20,24,1,4603.927
+secp256r1,PPT-CLAMA (Ind.),0.20,25,1,4627.529
+secp256r1,PPT-CLAMA (Ind.),0.20,26,1,4626.690
+secp256r1,PPT-CLAMA (Ind.),0.20,27,1,4615.593
+secp256r1,PPT-CLAMA (Ind.),0.20,28,1,4600.604
+secp256r1,PPT-CLAMA (Ind.),0.20,29,1,4628.579
+secp160r1,ECroA (Split),0.00,0,128,481.067
+secp160r1,ECroA (Split),0.00,1,128,486.198
+secp160r1,ECroA (Split),0.00,2,128,478.523
+secp160r1,ECroA (Split),0.00,3,128,460.155
+secp160r1,ECroA (Split),0.00,4,128,504.461
+secp160r1,ECroA (Split),0.00,5,128,480.823
+secp160r1,ECroA (Split),0.00,6,128,473.198
+secp160r1,ECroA (Split),0.00,7,128,487.129
+secp160r1,ECroA (Split),0.00,8,128,487.001
+secp160r1,ECroA (Split),0.00,9,128,477.226
+secp160r1,ECroA (Split),0.05,0,128,379.880
+secp160r1,ECroA (Split),0.05,1,128,390.547
+secp160r1,ECroA (Split),0.05,2,128,396.088
+secp160r1,ECroA (Split),0.05,3,128,373.867
+secp160r1,ECroA (Split),0.05,4,128,391.557
+secp160r1,ECroA (Split),0.05,5,128,349.531
+secp160r1,ECroA (Split),0.05,6,128,374.539
+secp160r1,ECroA (Split),0.05,7,128,385.637
+secp160r1,ECroA (Split),0.05,8,128,361.830
+secp160r1,ECroA (Split),0.05,9,128,380.228
+secp160r1,ECroA (Split),0.10,0,128,324.245
+secp160r1,ECroA (Split),0.10,1,128,288.692
+secp160r1,ECroA (Split),0.10,2,128,296.096
+secp160r1,ECroA (Split),0.10,3,128,325.868
+secp160r1,ECroA (Split),0.10,4,128,319.676
+secp160r1,ECroA (Split),0.10,5,128,326.655
+secp160r1,ECroA (Split),0.10,6,128,296.850
+secp160r1,ECroA (Split),0.10,7,128,318.731
+secp160r1,ECroA (Split),0.10,8,128,307.766
+secp160r1,ECroA (Split),0.10,9,128,298.591
+secp160r1,ECroA (Split),0.15,0,128,278.979
+secp160r1,ECroA (Split),0.15,1,128,253.477
+secp160r1,ECroA (Split),0.15,2,128,259.268
+secp160r1,ECroA (Split),0.15,3,128,271.241
+secp160r1,ECroA (Split),0.15,4,128,267.441
+secp160r1,ECroA (Split),0.15,5,128,295.030
+secp160r1,ECroA (Split),0.15,6,128,262.426
+secp160r1,ECroA (Split),0.15,7,128,262.418
+secp160r1,ECroA (Split),0.15,8,128,255.491
+secp160r1,ECroA (Split),0.15,9,128,288.541
+secp160r1,ECroA (Split),0.20,0,128,239.362
+secp160r1,ECroA (Split),0.20,1,128,231.258
+secp160r1,ECroA (Split),0.20,2,128,246.605
+secp160r1,ECroA (Split),0.20,3,128,247.792
+secp160r1,ECroA (Split),0.20,4,128,227.688
+secp160r1,ECroA (Split),0.20,5,128,251.274
+secp160r1,ECroA (Split),0.20,6,128,244.010
+secp160r1,ECroA (Split),0.20,7,128,238.341
+secp160r1,ECroA (Split),0.20,8,128,243.195
+secp160r1,ECroA (Split),0.20,9,128,239.339
+secp160r1,TPPA (Split),0.00,0,128,273.085
+secp160r1,TPPA (Split),0.00,1,128,266.876
+secp160r1,TPPA (Split),0.00,2,128,279.773
+secp160r1,TPPA (Split),0.00,3,128,221.341
+secp160r1,TPPA (Split),0.00,4,128,281.332
+secp160r1,TPPA (Split),0.00,5,128,277.651
+secp160r1,TPPA (Split),0.00,6,128,268.548
+secp160r1,TPPA (Split),0.00,7,128,281.023
+secp160r1,TPPA (Split),0.00,8,128,277.626
+secp160r1,TPPA (Split),0.00,9,128,269.439
+secp160r1,TPPA (Split),0.05,0,128,239.572
+secp160r1,TPPA (Split),0.05,1,128,241.040
+secp160r1,TPPA (Split),0.05,2,128,238.728
+secp160r1,TPPA (Split),0.05,3,128,243.103
+secp160r1,TPPA (Split),0.05,4,128,241.926
+secp160r1,TPPA (Split),0.05,5,128,250.731
+secp160r1,TPPA (Split),0.05,6,128,238.468
+secp160r1,TPPA (Split),0.05,7,128,236.355
+secp160r1,TPPA (Split),0.05,8,128,241.023
+secp160r1,TPPA (Split),0.05,9,128,252.802
+secp160r1,TPPA (Split),0.10,0,128,226.278
+secp160r1,TPPA (Split),0.10,1,128,245.764
+secp160r1,TPPA (Split),0.10,2,128,229.511
+secp160r1,TPPA (Split),0.10,3,128,234.626
+secp160r1,TPPA (Split),0.10,4,128,221.624
+secp160r1,TPPA (Split),0.10,5,128,229.469
+secp160r1,TPPA (Split),0.10,6,128,220.679
+secp160r1,TPPA (Split),0.10,7,128,215.519
+secp160r1,TPPA (Split),0.10,8,128,225.183
+secp160r1,TPPA (Split),0.10,9,128,230.079
+secp160r1,TPPA (Split),0.15,0,128,212.552
+secp160r1,TPPA (Split),0.15,1,128,213.966
+secp160r1,TPPA (Split),0.15,2,128,208.513
+secp160r1,TPPA (Split),0.15,3,128,208.964
+secp160r1,TPPA (Split),0.15,4,128,204.538
+secp160r1,TPPA (Split),0.15,5,128,211.118
+secp160r1,TPPA (Split),0.15,6,128,214.541
+secp160r1,TPPA (Split),0.15,7,128,211.468
+secp160r1,TPPA (Split),0.15,8,128,216.116
+secp160r1,TPPA (Split),0.15,9,128,202.930
+secp160r1,TPPA (Split),0.20,0,128,188.223
+secp160r1,TPPA (Split),0.20,1,128,183.813
+secp160r1,TPPA (Split),0.20,2,128,186.763
+secp160r1,TPPA (Split),0.20,3,128,184.381
+secp160r1,TPPA (Split),0.20,4,128,190.561
+secp160r1,TPPA (Split),0.20,5,128,193.000
+secp160r1,TPPA (Split),0.20,6,128,184.823
+secp160r1,TPPA (Split),0.20,7,128,186.699
+secp160r1,TPPA (Split),0.20,8,128,195.425
+secp160r1,TPPA (Split),0.20,9,128,186.318
+secp224r1,ECroA (Split),0.00,0,128,117.446
+secp224r1,ECroA (Split),0.00,1,128,114.073
+secp224r1,ECroA (Split),0.00,2,128,113.260
+secp224r1,ECroA (Split),0.00,3,128,109.892
+secp224r1,ECroA (Split),0.00,4,128,110.230
+secp224r1,ECroA (Split),0.00,5,128,113.148
+secp224r1,ECroA (Split),0.00,6,128,111.903
+secp224r1,ECroA (Split),0.00,7,128,110.302
+secp224r1,ECroA (Split),0.00,8,128,111.885
+secp224r1,ECroA (Split),0.00,9,128,110.332
+secp224r1,ECroA (Split),0.05,0,128,85.614
+secp224r1,ECroA (Split),0.05,1,128,89.183
+secp224r1,ECroA (Split),0.05,2,128,83.432
+secp224r1,ECroA (Split),0.05,3,128,90.988
+secp224r1,ECroA (Split),0.05,4,128,85.222
+secp224r1,ECroA (Split),0.05,5,128,85.872
+secp224r1,ECroA (Split),0.05,6,128,87.309
+secp224r1,ECroA (Split),0.05,7,128,86.269
+secp224r1,ECroA (Split),0.05,8,128,88.799
+secp224r1,ECroA (Split),0.05,9,128,86.659
+secp224r1,ECroA (Split),0.10,0,128,72.693
+secp224r1,ECroA (Split),0.10,1,128,70.860
+secp224r1,ECroA (Split),0.10,2,128,71.931
+secp224r1,ECroA (Split),0.10,3,128,74.135
+secp224r1,ECroA (Split),0.10,4,128,71.826
+secp224r1,ECroA (Split),0.10,5,128,72.137
+secp224r1,ECroA (Split),0.10,6,128,70.328
+secp224r1,ECroA (Split),0.10,7,128,62.894
+secp224r1,ECroA (Split),0.10,8,128,71.899
+secp224r1,ECroA (Split),0.10,9,128,72.597
+secp224r1,ECroA (Split),0.15,0,128,65.117
+secp224r1,ECroA (Split),0.15,1,128,64.147
+secp224r1,ECroA (Split),0.15,2,128,60.308
+secp224r1,ECroA (Split),0.15,3,128,64.155
+secp224r1,ECroA (Split),0.15,4,128,61.344
+secp224r1,ECroA (Split),0.15,5,128,67.649
+secp224r1,ECroA (Split),0.15,6,128,64.934
+secp224r1,ECroA (Split),0.15,7,128,70.156
+secp224r1,ECroA (Split),0.15,8,128,67.071
+secp224r1,ECroA (Split),0.15,9,128,68.173
+secp224r1,ECroA (Split),0.20,0,128,59.838
+secp224r1,ECroA (Split),0.20,1,128,59.192
+secp224r1,ECroA (Split),0.20,2,128,60.074
+secp224r1,ECroA (Split),0.20,3,128,57.667
+secp224r1,ECroA (Split),0.20,4,128,58.869
+secp224r1,ECroA (Split),0.20,5,128,63.107
+secp224r1,ECroA (Split),0.20,6,128,58.074
+secp224r1,ECroA (Split),0.20,7,128,58.674
+secp224r1,ECroA (Split),0.20,8,128,59.091
+secp224r1,ECroA (Split),0.20,9,128,58.724
+secp224r1,TPPA (Split),0.00,0,128,66.053
+secp224r1,TPPA (Split),0.00,1,128,64.912
+secp224r1,TPPA (Split),0.00,2,128,65.787
+secp224r1,TPPA (Split),0.00,3,128,67.031
+secp224r1,TPPA (Split),0.00,4,128,65.728
+secp224r1,TPPA (Split),0.00,5,128,65.815
+secp224r1,TPPA (Split),0.00,6,128,64.619
+secp224r1,TPPA (Split),0.00,7,128,65.653
+secp224r1,TPPA (Split),0.00,8,128,66.536
+secp224r1,TPPA (Split),0.00,9,128,68.377
+secp224r1,TPPA (Split),0.05,0,128,59.110
+secp224r1,TPPA (Split),0.05,1,128,59.228
+secp224r1,TPPA (Split),0.05,2,128,59.396
+secp224r1,TPPA (Split),0.05,3,128,59.907
+secp224r1,TPPA (Split),0.05,4,128,58.342
+secp224r1,TPPA (Split),0.05,5,128,58.678
+secp224r1,TPPA (Split),0.05,6,128,58.175
+secp224r1,TPPA (Split),0.05,7,128,58.591
+secp224r1,TPPA (Split),0.05,8,128,59.910
+secp224r1,TPPA (Split),0.05,9,128,53.710
+secp224r1,TPPA (Split),0.10,0,128,52.956
+secp224r1,TPPA (Split),0.10,1,128,52.129
+secp224r1,TPPA (Split),0.10,2,128,52.448
+secp224r1,TPPA (Split),0.10,3,128,53.158
+secp224r1,TPPA (Split),0.10,4,128,52.589
+secp224r1,TPPA (Split),0.10,5,128,53.363
+secp224r1,TPPA (Split),0.10,6,128,52.189
+secp224r1,TPPA (Split),0.10,7,128,53.987
+secp224r1,TPPA (Split),0.10,8,128,52.357
+secp224r1,TPPA (Split),0.10,9,128,53.630
+secp224r1,TPPA (Split),0.15,0,128,47.869
+secp224r1,TPPA (Split),0.15,1,128,46.743
+secp224r1,TPPA (Split),0.15,2,128,44.735
+secp224r1,TPPA (Split),0.15,3,128,48.268
+secp224r1,TPPA (Split),0.15,4,128,48.260
+secp224r1,TPPA (Split),0.15,5,128,47.974
+secp224r1,TPPA (Split),0.15,6,128,49.213
+secp224r1,TPPA (Split),0.15,7,128,48.392
+secp224r1,TPPA (Split),0.15,8,128,48.654
+secp224r1,TPPA (Split),0.15,9,128,48.454
+secp224r1,TPPA (Split),0.20,0,128,43.601
+secp224r1,TPPA (Split),0.20,1,128,43.263
+secp224r1,TPPA (Split),0.20,2,128,43.190
+secp224r1,TPPA (Split),0.20,3,128,43.520
+secp224r1,TPPA (Split),0.20,4,128,42.999
+secp224r1,TPPA (Split),0.20,5,128,43.516
+secp224r1,TPPA (Split),0.20,6,128,45.013
+secp224r1,TPPA (Split),0.20,7,128,44.696
+secp224r1,TPPA (Split),0.20,8,128,44.482
+secp224r1,TPPA (Split),0.20,9,128,43.306
+secp256r1,ECroA (Split),0.00,0,128,47.767
+secp256r1,ECroA (Split),0.00,1,128,47.767
+secp256r1,ECroA (Split),0.00,2,128,47.877
+secp256r1,ECroA (Split),0.00,3,128,47.173
+secp256r1,ECroA (Split),0.00,4,128,47.914
+secp256r1,ECroA (Split),0.00,5,128,48.645
+secp256r1,ECroA (Split),0.00,6,128,47.900
+secp256r1,ECroA (Split),0.00,7,128,48.578
+secp256r1,ECroA (Split),0.00,8,128,47.798
+secp256r1,ECroA (Split),0.00,9,128,51.321
+secp256r1,ECroA (Split),0.05,0,128,38.055
+secp256r1,ECroA (Split),0.05,1,128,40.172
+secp256r1,ECroA (Split),0.05,2,128,41.450
+secp256r1,ECroA (Split),0.05,3,128,41.553
+secp256r1,ECroA (Split),0.05,4,128,40.508
+secp256r1,ECroA (Split),0.05,5,128,41.215
+secp256r1,ECroA (Split),0.05,6,128,41.258
+secp256r1,ECroA (Split),0.05,7,128,40.858
+secp256r1,ECroA (Split),0.05,8,128,40.076
+secp256r1,ECroA (Split),0.05,9,128,40.843
+secp256r1,ECroA (Split),0.10,0,128,33.171
+secp256r1,ECroA (Split),0.10,1,128,33.849
+secp256r1,ECroA (Split),0.10,2,128,33.930
+secp256r1,ECroA (Split),0.10,3,128,31.993
+secp256r1,ECroA (Split),0.10,4,128,33.263
+secp256r1,ECroA (Split),0.10,5,128,33.715
+secp256r1,ECroA (Split),0.10,6,128,33.135
+secp256r1,ECroA (Split),0.10,7,128,32.767
+secp256r1,ECroA (Split),0.10,8,128,33.740
+secp256r1,ECroA (Split),0.10,9,128,33.799
+secp256r1,ECroA (Split),0.15,0,128,26.578
+secp256r1,ECroA (Split),0.15,1,128,30.641
+secp256r1,ECroA (Split),0.15,2,128,30.060
+secp256r1,ECroA (Split),0.15,3,128,28.551
+secp256r1,ECroA (Split),0.15,4,128,29.617
+secp256r1,ECroA (Split),0.15,5,128,29.946
+secp256r1,ECroA (Split),0.15,6,128,30.251
+secp256r1,ECroA (Split),0.15,7,128,30.278
+secp256r1,ECroA (Split),0.15,8,128,29.766
+secp256r1,ECroA (Split),0.15,9,128,29.773
+secp256r1,ECroA (Split),0.20,0,128,23.813
+secp256r1,ECroA (Split),0.20,1,128,25.592
+secp256r1,ECroA (Split),0.20,2,128,25.924
+secp256r1,ECroA (Split),0.20,3,128,26.669
+secp256r1,ECroA (Split),0.20,4,128,26.251
+secp256r1,ECroA (Split),0.20,5,128,26.156
+secp256r1,ECroA (Split),0.20,6,128,25.702
+secp256r1,ECroA (Split),0.20,7,128,26.369
+secp256r1,ECroA (Split),0.20,8,128,25.527
+secp256r1,ECroA (Split),0.20,9,128,26.149
+secp256r1,TPPA (Split),0.00,0,128,29.112
+secp256r1,TPPA (Split),0.00,1,128,29.144
+secp256r1,TPPA (Split),0.00,2,128,29.170
+secp256r1,TPPA (Split),0.00,3,128,29.073
+secp256r1,TPPA (Split),0.00,4,128,29.093
+secp256r1,TPPA (Split),0.00,5,128,27.776
+secp256r1,TPPA (Split),0.00,6,128,29.296
+secp256r1,TPPA (Split),0.00,7,128,29.117
+secp256r1,TPPA (Split),0.00,8,128,29.325
+secp256r1,TPPA (Split),0.00,9,128,29.000
+secp256r1,TPPA (Split),0.05,0,128,26.330
+secp256r1,TPPA (Split),0.05,1,128,24.618
+secp256r1,TPPA (Split),0.05,2,128,25.926
+secp256r1,TPPA (Split),0.05,3,128,26.176
+secp256r1,TPPA (Split),0.05,4,128,25.194
+secp256r1,TPPA (Split),0.05,5,128,26.004
+secp256r1,TPPA (Split),0.05,6,128,26.029
+secp256r1,TPPA (Split),0.05,7,128,26.109
+secp256r1,TPPA (Split),0.05,8,128,25.747
+secp256r1,TPPA (Split),0.05,9,128,26.054
+secp256r1,TPPA (Split),0.10,0,128,23.386
+secp256r1,TPPA (Split),0.10,1,128,23.791
+secp256r1,TPPA (Split),0.10,2,128,19.861
+secp256r1,TPPA (Split),0.10,3,128,23.259
+secp256r1,TPPA (Split),0.10,4,128,23.347
+secp256r1,TPPA (Split),0.10,5,128,23.291
+secp256r1,TPPA (Split),0.10,6,128,22.230
+secp256r1,TPPA (Split),0.10,7,128,23.368
+secp256r1,TPPA (Split),0.10,8,128,23.469
+secp256r1,TPPA (Split),0.10,9,128,23.376
+secp256r1,TPPA (Split),0.15,0,128,21.543
+secp256r1,TPPA (Split),0.15,1,128,21.518
+secp256r1,TPPA (Split),0.15,2,128,20.388
+secp256r1,TPPA (Split),0.15,3,128,21.585
+secp256r1,TPPA (Split),0.15,4,128,21.376
+secp256r1,TPPA (Split),0.15,5,128,21.321
+secp256r1,TPPA (Split),0.15,6,128,21.629
+secp256r1,TPPA (Split),0.15,7,128,21.466
+secp256r1,TPPA (Split),0.15,8,128,21.467
+secp256r1,TPPA (Split),0.15,9,128,21.693
+secp256r1,TPPA (Split),0.20,0,128,18.738
+secp256r1,TPPA (Split),0.20,1,128,18.939
+secp256r1,TPPA (Split),0.20,2,128,19.149
+secp256r1,TPPA (Split),0.20,3,128,18.888
+secp256r1,TPPA (Split),0.20,4,128,19.258
+secp256r1,TPPA (Split),0.20,5,128,19.023
+secp256r1,TPPA (Split),0.20,6,128,18.400
+secp256r1,TPPA (Split),0.20,7,128,19.257
+secp256r1,TPPA (Split),0.20,8,128,19.551
+secp256r1,TPPA (Split),0.20,9,128,17.102
+secp256r1,ECroA (Split),0.10,9,128,40.484
+secp256r1,ECroA (Split),0.10,10,128,38.150
+secp256r1,ECroA (Split),0.10,11,128,39.858
+secp256r1,ECroA (Split),0.10,12,128,37.572
+secp256r1,ECroA (Split),0.10,13,128,36.354
+secp256r1,ECroA (Split),0.10,14,128,35.115
+secp256r1,ECroA (Split),0.10,15,128,41.142
+secp256r1,ECroA (Split),0.10,16,128,39.514
+secp256r1,ECroA (Split),0.10,17,128,40.483
+secp256r1,ECroA (Split),0.10,18,128,40.979
+secp256r1,ECroA (Split),0.10,19,128,39.352
+secp256r1,ECroA (Split),0.10,20,128,39.160
+secp256r1,ECroA (Split),0.10,21,128,39.490
+secp256r1,ECroA (Split),0.10,22,128,39.652
+secp256r1,ECroA (Split),0.10,23,128,38.755
+secp256r1,ECroA (Split),0.10,24,128,39.359
+secp256r1,ECroA (Split),0.10,25,128,38.803
+secp256r1,ECroA (Split),0.10,26,128,39.956
+secp256r1,ECroA (Split),0.10,27,128,40.629
+secp256r1,ECroA (Split),0.10,28,128,39.109
+secp256r1,ECroA (Split),0.10,29,128,40.264
+secp256r1,ECroA (Split),0.15,0,128,34.039
+secp256r1,ECroA (Split),0.15,1,128,31.869
+secp256r1,ECroA (Split),0.15,2,128,33.684
+secp256r1,ECroA (Split),0.15,3,128,34.465
+secp256r1,ECroA (Split),0.15,4,128,34.986
+secp256r1,ECroA (Split),0.15,5,128,34.287
+secp256r1,ECroA (Split),0.15,6,128,34.503
+secp256r1,ECroA (Split),0.15,7,128,33.854
+secp256r1,ECroA (Split),0.15,8,128,35.965
+secp256r1,ECroA (Split),0.15,9,128,34.138
+secp256r1,ECroA (Split),0.15,10,128,34.369
+secp256r1,ECroA (Split),0.15,11,128,34.304
+secp256r1,ECroA (Split),0.15,12,128,35.719
+secp256r1,ECroA (Split),0.15,13,128,34.341
+secp256r1,ECroA (Split),0.15,14,128,34.533
+secp256r1,ECroA (Split),0.15,15,128,33.031
+secp256r1,ECroA (Split),0.15,16,128,32.608
+secp256r1,ECroA (Split),0.15,17,128,33.356
+secp256r1,ECroA (Split),0.15,18,128,33.424
+secp256r1,ECroA (Split),0.15,19,128,35.687
+secp256r1,ECroA (Split),0.15,20,128,33.873
+secp256r1,ECroA (Split),0.15,21,128,34.441
+secp256r1,ECroA (Split),0.15,22,128,34.849
+secp256r1,ECroA (Split),0.15,23,128,34.681
+secp256r1,ECroA (Split),0.15,24,128,33.996
+secp256r1,ECroA (Split),0.15,25,128,35.152
+secp256r1,ECroA (Split),0.15,26,128,35.880
+secp256r1,ECroA (Split),0.15,27,128,34.428
+secp256r1,ECroA (Split),0.15,28,128,34.781
+secp256r1,ECroA (Split),0.15,29,128,34.412
+secp256r1,ECroA (Split),0.20,0,128,29.819
+secp256r1,ECroA (Split),0.20,1,128,29.414
+secp256r1,ECroA (Split),0.20,2,128,30.951
+secp256r1,ECroA (Split),0.20,3,128,29.893
+secp256r1,ECroA (Split),0.20,4,128,29.605
+secp256r1,ECroA (Split),0.20,5,128,29.530
+secp256r1,ECroA (Split),0.20,6,128,29.193
+secp256r1,ECroA (Split),0.20,7,128,30.405
+secp256r1,ECroA (Split),0.20,8,128,29.474
+secp256r1,ECroA (Split),0.20,9,128,31.064
+secp256r1,ECroA (Split),0.20,10,128,30.792
+secp256r1,ECroA (Split),0.20,11,128,29.727
+secp256r1,ECroA (Split),0.20,12,128,30.717
+secp256r1,ECroA (Split),0.20,13,128,29.718
+secp256r1,ECroA (Split),0.20,14,128,24.641
+secp256r1,ECroA (Split),0.20,15,128,26.732
+secp256r1,ECroA (Split),0.20,16,128,30.283
+secp256r1,ECroA (Split),0.20,17,128,29.766
+secp256r1,ECroA (Split),0.20,18,128,29.459
+secp256r1,ECroA (Split),0.20,19,128,30.025
+secp256r1,ECroA (Split),0.20,20,128,31.138
+secp256r1,ECroA (Split),0.20,21,128,30.835
+secp256r1,ECroA (Split),0.20,22,128,30.606
+secp256r1,ECroA (Split),0.20,23,128,30.836
+secp256r1,ECroA (Split),0.20,24,128,30.567
+secp256r1,ECroA (Split),0.20,25,128,29.894
+secp256r1,ECroA (Split),0.20,26,128,29.056
+secp256r1,ECroA (Split),0.20,27,128,29.694
+secp256r1,ECroA (Split),0.20,28,128,30.756
+secp256r1,ECroA (Split),0.20,29,128,30.616
+secp256r1,TPPA (Split),0.00,0,128,28.217
+secp256r1,TPPA (Split),0.00,1,128,29.439
+secp256r1,TPPA (Split),0.00,2,128,29.418
+secp256r1,TPPA (Split),0.00,3,128,28.843
+secp256r1,TPPA (Split),0.00,4,128,29.423
+secp256r1,TPPA (Split),0.00,5,128,28.685
+secp256r1,TPPA (Split),0.00,6,128,29.258
+secp256r1,TPPA (Split),0.00,7,128,27.050
+secp256r1,TPPA (Split),0.00,8,128,28.806
+secp256r1,TPPA (Split),0.00,9,128,29.025
+secp256r1,TPPA (Split),0.05,0,128,26.028
+secp256r1,TPPA (Split),0.05,1,128,26.124
+secp256r1,TPPA (Split),0.05,2,128,25.818
+secp256r1,TPPA (Split),0.05,3,128,26.221
+secp256r1,TPPA (Split),0.05,4,128,26.480
+secp256r1,ECroA (Split),0.10,10,128,21.911
+secp256r1,ECroA (Split),0.10,11,128,22.467
+secp256r1,ECroA (Split),0.10,12,128,22.889
+secp256r1,ECroA (Split),0.10,13,128,20.927
+secp256r1,ECroA (Split),0.10,14,128,23.091
+secp256r1,ECroA (Split),0.10,15,128,22.494
+secp256r1,ECroA (Split),0.10,16,128,22.495
+secp256r1,ECroA (Split),0.10,17,128,21.385
+secp256r1,ECroA (Split),0.10,18,128,21.404
+secp256r1,ECroA (Split),0.10,19,128,24.187
+secp256r1,ECroA (Split),0.10,20,128,22.217
+secp256r1,ECroA (Split),0.10,21,128,21.153
+secp256r1,ECroA (Split),0.10,22,128,22.998
+secp256r1,ECroA (Split),0.10,23,128,22.808
+secp256r1,ECroA (Split),0.10,24,128,21.545
+secp256r1,ECroA (Split),0.10,25,128,21.595
+secp256r1,ECroA (Split),0.10,26,128,22.124
+secp256r1,ECroA (Split),0.10,27,128,21.247
+secp256r1,ECroA (Split),0.10,28,128,21.877
+secp256r1,ECroA (Split),0.10,29,128,21.271
+secp256r1,ECroA (Split),0.15,0,128,19.522
+secp256r1,ECroA (Split),0.15,1,128,19.995
+secp256r1,ECroA (Split),0.15,2,128,19.058
+secp256r1,ECroA (Split),0.15,3,128,19.049
+secp256r1,ECroA (Split),0.15,4,128,18.791
+secp256r1,ECroA (Split),0.15,5,128,19.157
+secp256r1,ECroA (Split),0.15,6,128,19.955
+secp256r1,ECroA (Split),0.15,7,128,18.912
+secp256r1,ECroA (Split),0.15,8,128,19.437
+secp256r1,ECroA (Split),0.15,9,128,19.002
+secp256r1,ECroA (Split),0.15,10,128,19.904
+secp256r1,ECroA (Split),0.15,11,128,18.961
+secp256r1,ECroA (Split),0.15,12,128,18.982
+secp256r1,ECroA (Split),0.15,13,128,18.704
+secp256r1,ECroA (Split),0.15,14,128,19.980
+secp256r1,ECroA (Split),0.15,15,128,18.590
+secp256r1,ECroA (Split),0.15,16,128,19.382
+secp256r1,ECroA (Split),0.15,17,128,21.590
+secp256r1,ECroA (Split),0.15,18,128,21.982
+secp256r1,ECroA (Split),0.15,19,128,20.962
+secp256r1,ECroA (Split),0.15,20,128,22.310
+secp256r1,ECroA (Split),0.15,21,128,21.221
+secp256r1,ECroA (Split),0.15,22,128,21.598
+secp256r1,ECroA (Split),0.15,23,128,18.522
+secp256r1,ECroA (Split),0.15,24,128,21.197
+secp256r1,ECroA (Split),0.15,25,128,23.589
+secp256r1,ECroA (Split),0.15,26,128,22.697
+secp256r1,ECroA (Split),0.15,27,128,22.030
+secp256r1,ECroA (Split),0.15,28,128,22.103
+secp256r1,ECroA (Split),0.15,29,128,22.249
+secp256r1,ECroA (Split),0.20,0,128,18.805
+secp256r1,ECroA (Split),0.20,1,128,19.349
+secp256r1,ECroA (Split),0.20,2,128,19.021
+secp256r1,ECroA (Split),0.20,3,128,17.474
+secp256r1,ECroA (Split),0.20,4,128,18.468
+secp256r1,ECroA (Split),0.20,5,128,18.930
+secp256r1,ECroA (Split),0.20,6,128,19.010
+secp256r1,ECroA (Split),0.20,7,128,19.103
+secp256r1,ECroA (Split),0.20,8,128,19.206
+secp256r1,ECroA (Split),0.20,9,128,19.304
+secp256r1,ECroA (Split),0.20,10,128,19.033
+secp256r1,ECroA (Split),0.20,11,128,19.639
+secp256r1,ECroA (Split),0.20,12,128,19.132
+secp256r1,ECroA (Split),0.20,13,128,18.410
+secp256r1,ECroA (Split),0.20,14,128,19.356
+secp256r1,ECroA (Split),0.20,15,128,19.866
+secp256r1,ECroA (Split),0.20,16,128,18.931
+secp256r1,ECroA (Split),0.20,17,128,18.897
+secp256r1,ECroA (Split),0.20,18,128,19.377
+secp256r1,ECroA (Split),0.20,19,128,19.065
+secp256r1,ECroA (Split),0.20,20,128,18.966
+secp256r1,ECroA (Split),0.20,21,128,19.856
+secp256r1,ECroA (Split),0.20,22,128,18.189
+secp256r1,ECroA (Spli256r1,TPPA (Split),0.05,5,128,26.522
+secp256r1,TPPA (Split),0.05,6,128,26.492
+secp256r1,TPPA (Split),0.05,7,128,26.129
+secp256r1,TPPA (Split),0.05,8,128,26.311
+secp256r1,TPPA (Split),0.05,9,128,26.314
+secp256r1,TPPA (Split),0.10,0,128,23.638
+secp256r1,TPPA (Split),0.10,1,128,23.481
+secp256r1,TPPA (Split),0.10,2,128,23.994
+secp256r1,TPPA (Split),0.10,3,128,22.959
+secp256r1,TPPA (Split),0.10,4,128,23.630
+secp256r1,TPPA (Split),0.10,5,128,23.492
+secp256r1,TPPA (Split),0.10,6,128,22.941
+secp256r1,TPPA (Split),0.10,7,128,21.135
+secp256r1,TPPA (Split),0.10,8,128,23.245
+secp256r1,TPPA (Split),0.10,9,128,22.902
+secp256r1,TPPA (Split),0.15,0,128,21.098
+secp256r1,TPPA (Split),0.15,1,128,20.866
+secp256r1,TPPA (Split),0.15,2,128,21.040
+secp256r1,TPPA (Split),0.15,3,128,21.439
+secp256r1,TPPA (Split),0.15,4,128,21.470
+secp256r1,TPPA (Split),0.15,5,128,21.561
+secp256r1,TPPA (Split),0.15,6,128,21.167
+secp256r1,TPPA (Split),0.15,7,128,20.588
+secp256r1,TPPA (Split),0.15,8,128,21.415
+secp256r1,TPPA (Split),0.15,9,128,21.631
+secp256r1,TPPA (Split),0.20,0,128,18.981
+secp256r1,TPPA (Split),0.20,1,128,19.578
+secp256r1,TPPA (Split),0.20,2,128,19.177
+secp256r1,TPPA (Split),0.20,3,128,19.686
+secp256r1,TPPA (Split),0.20,4,128,19.559
+secp256r1,TPPA (Split),0.20,5,128,19.407
+secp256r1,TPPA (Split),0.20,6,128,19.824
+secp256r1,TPPA (Split),0.20,7,128,19.476
+secp256r1,TPPA (Split),0.20,8,128,19.483
+secp256r1,TPPA (Split),0.20,9,128,19.600
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                Split),0.00,15,128,29.414
+secp256r1,TPPA (Split),0.00,16,128,29.399
+secp256r1,TPPA (Split),0.00,17,128,29.408
+secp256r1,TPPA (Split),0.00,18,128,29.052
+secp256r1,TPPA (Split),0.00,19,128,29.394
+secp256r1,TPPA (Split),0.00,20,128,29.407
+secp256r1,TPPA (Split),0.00,21,128,29.397
+secp256r1,TPPA (Split),0.00,22,128,28.742
+secp256r1,TPPA (Split),0.00,23,128,29.338
+secp256r1,TPPA (Split),0.00,24,128,29.343
+secp256r1,TPPA (Split),0.00,25,128,29.075
+secp256r1,TPPA (Split),0.00,26,128,27.137
+secp256r1,TPPA (Split),0.00,27,128,28.514
+secp256r1,TPPA (Split),0.00,28,128,28.113
+secp256r1,TPPA (Split),0.00,29,128,28.598
+secp256r1,TPPA (Split),0.05,0,128,24.491
+secp256r1,TPPA (Split),0.05,1,128,25.916
+secp256r1,TPPA (Split),0.05,2,128,25.762
+secp256r1,TPPA (Split),0.05,3,128,26.043
+secp256r1,TPPA (Split),0.05,4,128,26.235
+secp256r1,TPPA (Split),0.05,5,128,26.098
+secp256r1,TPPA (Split),0.05,6,128,26.306
+secp256r1,TPPA (Split),0.05,7,128,24.938
+secp256r1,TPPA (Split),0.05,8,128,25.946
+secp256r1,TPPA (Split),0.05,9,128,26.051
+secp256r1,TPPA (Split),0.05,10,128,25.838
+secp256r1,TPPA (Split),0.05,11,128,26.039
+secp256r1,TPPA (Split),0.05,12,128,25.955
+secp256r1,TPPA (Split),0.05,13,128,26.086
+secp256r1,TPPA (Split),0.05,14,128,26.261
+secp256r1,TPPA (Split),0.05,15,128,25.751
+secp256r1,TPPA (Split),0.05,16,128,26.445
+secp256r1,TPPA (Split),0.05,17,128,26.169
+secp256r1,TPPA (Split),0.05,18,128,26.190
+secp256r1,TPPA (Split),0.05,19,128,26.397
+secp256r1,TPPA (Split),0.05,20,128,26.502
+secp256r1,TPPA (Split),0.05,21,128,26.569
+secp256r1,TPPA (Split),0.05,22,128,26.436
+secp256r1,TPPA (Split),0.05,23,128,26.210
+secp256r1,TPPA (Split),0.05,24,128,24.374
+secp256r1,TPPA (Split),0.05,25,128,25.206
+secp256r1,TPPA (Split),0.05,26,128,25.938
+secp256r1,TPPA (Split),0.05,27,128,25.827
+secp256r1,TPPA (Split),0.05,28,128,26.125
+secp256r1,TPPA (Split),0.05,29,128,26.156
+secp256r1,TPPA (Split),0.10,0,128,23.519
+secp256r1,TPPA (Split),0.10,1,128,23.422
+secp256r1,TPPA (Split),0.10,2,128,23.817
+secp256r1,TPPA (Split),0.10,3,128,23.171
+secp256r1,TPPA (Split),0.10,4,128,23.757
+secp256r1,TPPA (Split),0.10,5,128,23.805
+secp256r1,TPPA (Split),0.10,6,128,23.736
+secp256r1,TPPA (Split),0.10,7,128,23.814
+secp256r1,TPPA (Split),0.10,8,128,23.551
+secp256r1,TPPA (Split),0.10,9,128,23.678
+secp256r1,TPPA (Split),0.10,10,128,24.070
+secp256r1,TPPA (Split),0.10,11,128,23.792
+secp256r1,TPPA (Split),0.10,12,128,23.997
+secp256r1,TPPA (Split),0.10,13,128,23.928
+secp256r1,TPPA (Split),0.10,14,128,23.951
+secp256r1,TPPA (Split),0.10,15,128,23.690
+secp256r1,TPPA (Split),0.10,16,128,23.820
+secp256r1,TPPA (Split),0.10,17,128,23.945
+secp256r1,TPPA (Split),0.10,18,128,23.366
+secp256r1,TPPA (Split),0.10,19,128,23.935
+secp256r1,TPPA (Split),0.10,20,128,23.662
+secp256r1,TPPA (Split),0.10,21,128,24.294
+secp256r1,TPPA (Split),0.10,22,128,23.834
+secp256r1,TPPA (Split),0.10,23,128,23.163
+secp256r1,TPPA (Split),0.10,24,128,23.393
+secp256r1,TPPA (Split),0.10,25,128,23.435
+secp256r1,TPPA (Split),0.10,26,128,23.394
+secp256r1,TPPA (Split),0.10,27,128,24.001
+secp256r1,TPPA (Split),0.10,28,128,23.468
+secp256r1,TPPA (Split),0.10,29,128,23.442
+secp256r1,TPPA (Split),0.15,0,128,21.416
+secp256r1,TPPA (Split),0.15,1,128,21.289
+secp256r1,TPPA (Split),0.15,2,128,21.936
+secp256r1,TPPA (Split),0.15,3,128,21.840
+secp256r1,TPPA (Split),0.15,4,128,21.724
+secp256r1,TPPA (Split),0.15,5,128,21.599
+secp256r1,TPPA (Split),0.15,6,128,21.705
+secp256r1,TPPA (Split),0.15,7,128,21.384
+secp256r1,TPPA (Split),0.15,8,128,21.787
+secp256r1,TPPA (Split),0.15,9,128,21.753
+secp256r1,TPPA (Split),0.15,10,128,21.713
+secp256r1,TPPA (Split),0.15,11,128,21.803
+secp256r1,TPPA (Split),0.15,12,128,21.879
+secp256r1,TPPA (Split),0.15,13,128,21.941
+secp256r1,TPPA (Split),0.15,14,128,21.903
+secp256r1,TPPA (Split),0.15,15,128,21.880
+secp256r1,TPPA (Split),0.15,16,128,21.739
+secp256r1,TPPA (Split),0.15,17,128,21.547
+secp256r1,TPPA (Split),0.15,18,128,22.042
+secp256r1,TPPA (Split),0.15,19,128,22.265
+secp256r1,TPPA (Split),0.15,20,128,21.732
+secp256r1,TPPA (Split),0.15,21,128,21.801
+secp256r1,TPPA (Split),0.15,22,128,21.526
+secp256r1,TPPA (Split),0.15,23,128,20.814
+secp256r1,TPPA (Split),0.15,24,128,21.281
+secp256r1,TPPA (Split),0.15,25,128,21.635
+secp256r1,TPPA (Split),0.15,26,128,21.327
+secp256r1,TPPA (Split),0.15,27,128,21.719
+secp256r1,TPPA (Split),0.15,28,128,21.838
+secp256r1,TPPA (Split),0.15,29,128,21.811
+secp256r1,TPPA (Split),0.20,0,128,18.646
+secp256r1,TPPA (Split),0.20,1,128,19.099
+secp256r1,TPPA (Split),0.20,2,128,20.098
+secp256r1,TPPA (Split),0.20,3,128,19.886
+secp256r1,TPPA (Split),0.20,4,128,19.236
+secp256r1,TPPA (Split),0.20,5,128,19.980
+secp256r1,TPPA (Split),0.20,6,128,20.130
+secp256r1,TPPA (Split),0.20,7,128,19.975
+secp256r1,TPPA (Split),0.20,8,128,20.146
+secp256r1,TPPA (Split),0.20,9,128,19.940
+secp256r1,TPPA (Split),0.20,10,128,19.710
+secp256r1,TPPA (Split),0.20,11,128,19.750
+secp256r1,TPPA (Split),0.20,12,128,19.893
+secp256r1,TPPA (Split),0.20,13,128,19.964
+secp256r1,TPPA (Split),0.20,14,128,19.519
+secp256r1,TPPA (Split),0.20,15,128,20.038
+secp256r1,TPPA (Split),0.20,16,128,20.305
+secp256r1,TPPA (Split),0.20,17,128,19.754
+secp256r1,TPPA (Split),0.20,18,128,19.638
+secp256r1,TPPA (Split),0.20,19,128,19.956
+secp256r1,TPPA (Split),0.20,20,128,20.004
+secp256r1,TPPA (Split),0.20,21,128,19.784
+secp256r1,TPPA (Split),0.20,22,128,20.190
+secp256r1,TPPA (Split),0.20,23,128,20.101
+secp256r1,TPPA (Split),0.20,24,128,20.194
+secp256r1,TPPA (Split),0.20,25,128,20.230
+secp256r1,TPPA (Split),0.20,26,128,20.248
+secp256r1,TPPA (Split),0.20,27,128,20.097
+secp256r1,TPPA (Split),0.20,28,128,20.052
+secp256r1,TPPA (Split),0.20,29,128,20.410
+,28,128,20.044
+secp256r1,TPPA (Split),0.20,29,128,19.725

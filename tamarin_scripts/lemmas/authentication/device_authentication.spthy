@@ -1,0 +1,12 @@
+theory device_authentication
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma device_authentication:
+  "All eg pid c t ep sig ta #i.
+     AuthAccepted(eg,pid,c,t,ep,sig,ta) @ i
+     ==> (Ex d #j.
+          AuthSent(d,eg,pid,c,t,ep,sig,ta) @ j & j < i)"
+
+end

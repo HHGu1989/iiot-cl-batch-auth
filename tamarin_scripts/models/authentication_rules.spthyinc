@@ -1,0 +1,96 @@
+builtins: hashing, symmetric-encryption
+
+functions: h1/2, h2/2, h5/1, h6_key/2, h6_mac/2, sid/7, epk/1, combine/2,
+           cdh/2 [private], clsign/2 [private]
+
+/* Imports an uncompromised credential established by registration. */
+rule InitCredential:
+  [ Fr(~rid), Fr(~pid), Fr(~x), Fr(~dpart), Fr(~r), Fr(~ti), Fr(~dt) ]
+  --[ CredentialReady($D,~rid,~pid) ]->
+  [ !DevKey($D,~pid,~x,~dpart,epk(~x),epk(~r),~ti,~dt),
+    !Status(~pid,epk(~x),epk(~r),~ti,~dt),
+    !TraceRecord(~pid,~rid) ]
+
+rule InitTracingAuthority:
+  [ Fr(~trace_key) ]
+  --[ TracingAuthorityReady($RA) ]->
+  [ !TracingAuthority($RA,~trace_key) ]
+
+rule InitEG:
+  [ Fr(~esk), Fr(~pe), Fr(~re), Fr(~pide) ]
+  --[ EGReady($E,~pide) ]->
+  [ !EGState($E,~esk,epk(~pe),epk(~re),~pide),
+    Out(<'eg',~pide,epk(~pe),epk(~re),epk(~esk)>) ]
+
+rule DeviceAuth:
+  let YE  = epk(ESK)
+      T   = epk(~a)
+      E   = epk(~e)
+      C   = senc(<PID,P,R,TI,DT>,h1(cdh(E,YE),~ta))
+      M   = <PID,PIDe,P,R,PEG,REG,T,E,C,~ta>
+      Nu  = h5(M)
+      Sig = clsign(<M,Nu>,PID)
+  in
+  [ !DevKey(D,PID,X,DPart,P,R,TI,DT),
+    !EGState(EG,ESK,PEG,REG,PIDe), Fr(~a), Fr(~e), Fr(~ta) ]
+  --[ AuthSent(D,EG,PID,C,T,E,Sig,~ta) ]->
+  [ StSess(D,EG,PID,X,~e,~ta,C,T,E,Sig,YE),
+    Out(<'auth',C,T,E,Sig,~ta>) ]
+
+rule EGAccept:
+  let KEnc  = h1(cdh(E,epk(EGSk)),TA)
+      C     = Cipher
+      Plain = sdec(Cipher,KEnc)
+      PID   = fst(Plain)
+      P     = fst(snd(Plain))
+      R     = fst(snd(snd(Plain)))
+      TI    = fst(snd(snd(snd(Plain))))
+      DT    = snd(snd(snd(snd(Plain))))
+      M     = <PID,PIDe,P,R,PEG,REG,T,E,C,TA>
+      Nu    = h5(M)
+      Sig   = clsign(<M,Nu>,PID)
+      U     = combine(E,P)
+      B     = epk(~b)
+      SID   = sid(T,E,C,Sig,B,TA,~tr)
+      K     = h6_key(<cdh(U,epk(EGSk)),cdh(U,B)>,SID)
+      KMac  = h6_mac(<cdh(U,epk(EGSk)),cdh(U,B)>,SID)
+  in
+  [ In(<'auth',Cipher,T,E,Sig,TA>),
+    !EGState(EG,EGSk,PEG,REG,PIDe),
+    !Status(PID,P,R,TI,DT), Fr(~b), Fr(~tr) ]
+  --[ AuthAccepted(EG,PID,C,T,E,Sig,TA),
+      AuthenticationRequestUsed(EG,T,E,TA),
+      EGKeyEstablished(EG,PID,SID,K),
+      EGResponseSent(EG,PID,SID,K,B,~tr) ]->
+  [ PendingTrace(EG,PID),
+    Out(<'resp',B,h2(KMac,SID),~tr>) ]
+
+rule RATrace:
+  [ PendingTrace(EG,PID),
+    !TraceRecord(PID,RID),
+    !TracingAuthority(RA,TraceKey) ]
+  --[ TraceAuthorized(RA,TraceKey,EG,PID),
+      TraceResult(RA,EG,PID,RID) ]->
+  [ ]
+
+restriction UniqueAuthenticationRequest:
+  "All eg t e ta #i #j.
+     AuthenticationRequestUsed(eg,t,e,ta) @ i &
+     AuthenticationRequestUsed(eg,t,e,ta) @ j
+     ==> #i = #j"
+
+rule DeviceAcceptResponse:
+  let SID  = sid(T,E,C,SIG,B,TA,TR)
+      U    = combine(E,epk(X))
+      Z1   = cdh(U,YE)
+      Z2   = cdh(U,B)
+      K    = h6_key(<Z1,Z2>,SID)
+      KMac = h6_mac(<Z1,Z2>,SID)
+  in
+  [ StSess(D,EG,PID,X,ESec,TA,C,T,E,SIG,YE),
+    In(<'resp',B,h2(KMac,SID),TR>) ]
+  --[ KeyConfirmed(D,EG,PID,SID,K,B,TR),
+      DeviceKeyEstablished(D,EG,PID,SID,K),
+      AuthenticationResponseUsed(D,SID),
+      ProtocolCompleted(D,EG,PID,SID,K) ]->
+  [ ]

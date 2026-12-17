@@ -1,0 +1,13 @@
+theory session_key_agreement
+begin
+
+#include "../../models/authentication_rules.spthyinc"
+
+lemma session_key_agreement:
+  "All d e pid sid_value session_key #i.
+     DeviceKeyEstablished(d,e,pid,sid_value,session_key) @ i
+     ==> (Ex #j.
+          EGKeyEstablished(e,pid,sid_value,session_key) @ j
+          & j < i)"
+
+end

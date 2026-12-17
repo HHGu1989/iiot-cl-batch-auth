@@ -1,0 +1,49 @@
+/* Dedicated DH submodel for the forward secrecy of a completed session. */
+builtins: diffie-hellman, hashing
+
+functions: sid/3, esum/2
+
+/*
+ * U represents the protocol point E+P=(e+x)G with decoupled signing nonce ~a
+ * (T='g'^~a) and AKE ephemeral ~e (E='g'^~e). The two DH inputs U^y and U^b
+ * correspond to (e+x)Y_EG and (e+x)B. The public transcript T, E, P, U, Y_EG,
+ * B, and SID is available to the adversary.
+ */
+rule CompleteHonestSession:
+  let T   = 'g'^~a
+      EP  = 'g'^~ek
+      P   = 'g'^~x
+      U   = 'g'^esum(~ek,~x)
+      YE  = 'g'^~y
+      B   = 'g'^~b
+      SID = sid($D,$E,~s)
+      K   = h(<U^~y,U^~b>,SID)
+  in
+  [ Fr(~x), Fr(~y), Fr(~a), Fr(~ek), Fr(~b), Fr(~s) ]
+  --[ PFSSecret($D,$E,SID,K),
+      ProtocolCompleted($D,$E,SID,K) ]->
+  [ !DeviceStatic($D,~x),
+    !EGStatic($E,~y),
+    !DeviceEphemeral($D,SID,~ek),
+    !EGEphemeral($E,SID,~b),
+    Out(<T,EP,P,U,YE,B,SID>) ]
+
+rule RevealDeviceStatic:
+  [ !DeviceStatic(D,X) ]
+  --[ DeviceStaticRevealed(D) ]->
+  [ Out(X) ]
+
+rule RevealEGStatic:
+  [ !EGStatic(E,Y) ]
+  --[ EGStaticRevealed(E) ]->
+  [ Out(Y) ]
+
+rule RevealDeviceEphemeral:
+  [ !DeviceEphemeral(D,SID,A) ]
+  --[ DeviceEphemeralRevealed(D,SID) ]->
+  [ Out(A) ]
+
+rule RevealEGEphemeral:
+  [ !EGEphemeral(E,SID,B) ]
+  --[ EGEphemeralRevealed(E,SID) ]->
+  [ Out(B) ]
