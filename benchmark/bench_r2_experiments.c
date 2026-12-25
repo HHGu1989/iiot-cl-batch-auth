@@ -696,6 +696,53 @@ static void run_ppt_r2(FILE *f_lat, FILE *f_resp, FILE *f_inv,
             }
         }
     }
+
+    /* Pattern 3: Bursty / Oscillating stream (40 batches alternating 5 clean / 5 20%-burst) */
+    for (int tr = 0; tr < 40; tr++) {
+        double rho = ((tr / 5) % 2 == 0) ? 0.00 : 0.20;
+        GEN_PPT_REQS(MAXN);
+        int nbad = (int)lround(rho * MAXN);
+        for (int k = 0; k < nbad; ) {
+            int j = rand() % MAXN;
+            if (reqs[j].valid_truth) { reqs[j].valid_truth = 0; reqs[j].M4[qlen - 1] ^= 0x01; k++; }
+        }
+        double t0 = now_s(); int good = 0;
+        for (int i = 0; i < MAXN; i++) {
+            EC_POINT_mul(C.g, T1_arr[i], NULL, reqs[i].T2, inv_b, C.ctx);
+            unsigned char pay[512], mask[512]; H_mask("PPT_H2", T1_arr[i], NULL, 0, mask, reqs[i].m4len);
+            for (size_t k = 0; k < reqs[i].m4len; k++) pay[k] = reqs[i].M4[k] ^ mask[k];
+            BN_bin2bn(pay, qlen, sr_arr[i]);
+            const unsigned char *pida = pay + qlen, *taua = pay + qlen + (PIDLEN + TSLEN) + 2*C.ptlen;
+            const PptDev *D = &devs[reqs[i].dev];
+            p = buf; memcpy(p, pida, sizeof D->PID); p += sizeof D->PID; memcpy(p, PID_b, sizeof PID_b); p += sizeof PID_b;
+            p += pt2buf(T1_arr[i], p); p += pt2buf(reqs[i].T2, p); p += pt2buf(D->P, p); p += pt2buf(D->R, p);
+            p += pt2buf(P_b, p); p += pt2buf(R_b, p); p += pt2buf(P_pub, p); memcpy(p, taua, TSLEN); p += TSLEN;
+            Hq("PPT_H5", buf, p - buf, h5_arr[i]);
+            p = buf; p += pt2buf(T1_arr[i], p); p += pt2buf(reqs[i].T2, p); p += BN_bn2binpad(h5_arr[i], p, qlen); Hq("PPT_H6", buf, p - buf, h6_arr[i]);
+            p = buf; memcpy(p, pida, sizeof D->PID); p += sizeof D->PID; p += pt2buf(D->P, p); p += pt2buf(D->R, p); Hq("PPT_H4", buf, p - buf, ha_arr[i]);
+        }
+        batch_mod_inverse(h5_arr, invh5_arr, MAXN);
+        for (int i = 0; i < MAXN; i++) {
+            const PptDev *D = &devs[reqs[i].dev];
+            BN_mod_mul(sdiv, sr_arr[i], invh5_arr[i], C.q, C.ctx);
+            BN_sub(neg_sdiv, C.q, sdiv);
+            const EC_POINT *pts[3] = {T1_arr[i], D->P, P_pub};
+            const BIGNUM *scs[3] = {neg_sdiv, h6_arr[i], ha_arr[i]};
+            EC_POINTs_mul(C.g, R, NULL, 3, pts, scs, C.ctx);
+            EC_POINT_add(C.g, R, R, D->R, C.ctx);
+            int ok = EC_POINT_is_at_infinity(C.g, R);
+            assert(ok == reqs[i].valid_truth);
+            if (ok) {
+                good++;
+                rand_scalar(b); BN_mod_add(beta, b, x_b, C.q, C.ctx);
+                EC_POINT_mul(C.g, T3, NULL, T1_arr[i], beta, C.ctx); EC_POINT_mul(C.g, T4, NULL, D->P, beta, C.ctx);
+                unsigned char key[32], m5[32];
+                p = buf; p += pt2buf(T3, p); p += BN_bn2binpad(h5_arr[i], p, qlen); H("PPT_H7", buf, p - buf, key);
+                p = buf; memcpy(p, key, 32); p += 32; p += pt2buf(T4, p); H("PPT_H1", buf, p - buf, m5);
+            }
+        }
+        fprintf(f_inv, "%s,oscillating,PPT-CLAMA (Opt.),%.2f,%d,1,%.3f\n", C.name, rho, tr, good / (now_s() - t0));
+    }
     #undef GEN_PPT_REQS
 
     for (int i = 0; i < MAXN; i++) {
